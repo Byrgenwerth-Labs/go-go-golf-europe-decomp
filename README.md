@@ -88,6 +88,22 @@ build/bin/older check                does the Japanese release have the tests th
 
 </details>
 <details>
+<summary><b>What is missing</b></summary>
+
+The map and the figures count the code that this project decompiles: 688,080 of the 1,454,784 bytes of code in the executable (47%). The rest isn't here:
+
+| What | Functions | Bytes | |
+|---|---|---|---|
+| Libraries that come with the tools: Sony's, the C library, GCC's | 843 | 171,100 | part of every PS2 game |
+| RenderWare, with the libpng and zlib in it | 1338 | 362,340 | Criterion's library |
+| libpng and zlib | 259 | 152,588 | public source |
+| Programs for the vector units |  | 76,848 | **not decompiled**; not C |
+| Without a name: the space between functions, and small pieces of the libraries |  | 3,828 |  |
+
+[`config/left_out.csv`](config/left_out.csv) names every function of it.
+
+</details>
+<details>
 <summary><b>Compiler</b></summary>
 
 | | |

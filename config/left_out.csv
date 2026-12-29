@@ -1,0 +1,2441 @@
+address,size,name,file,what
+0x00100008,172,_start,,"Sony, C library, GCC"
+0x001000B8,8,_exit,,"Sony, C library, GCC"
+0x001000C0,8,_root,,"Sony, C library, GCC"
+0x0019E798,508,set_image,,RenderWare
+0x0019E998,436,RtCharsetSetColors,,RenderWare
+0x0019EB50,1772,rtCharsetPrintNoSubRaster,,RenderWare
+0x0019F240,376,RtCharsetCreate,,RenderWare
+0x0019F3B8,264,RtCharsetGetDesc,,RenderWare
+0x0019F4C0,96,RtCharsetPrint,,RenderWare
+0x0019F520,76,RtCharsetDestroy,,RenderWare
+0x0019F570,220,_rpBoneCreate,,RenderWare
+0x0019F650,496,RpBoneClumpInitialize,,RenderWare
+0x0019F840,1328,_rpBoneBuildBoneList,,RenderWare
+0x0019FD70,460,_rpBoneCalculatePlane,,RenderWare
+0x0019FF40,864,_rpBodyLinkBonesCalcPlaneCallback,,RenderWare
+0x001A02A0,428,_rpLinkVertices,,RenderWare
+0x001A0450,452,_rpLinkByProximity,,RenderWare
+0x001A0618,900,_rpBodyLinkBonesByHull,,RenderWare
+0x001A09A0,524,_rpBodyLinkBonesByProximity,,RenderWare
+0x001A0BB0,716,_rpBodyLinkBonesByMap,,RenderWare
+0x001A0E80,352,_rpBoneClumpSkinUpdateCallback,,RenderWare
+0x001A0FE0,852,RpBoneClumpSkinUpdate,,RenderWare
+0x001A1338,3284,RpBoneGenerateBodyParts,,RenderWare
+0x001A2010,192,RpBonePluginAttach,,RenderWare
+0x001A20D0,92,_findTaggedFrame,,RenderWare
+0x001A2130,32,_FrameGetAtomicCallBack,,RenderWare
+0x001A2150,96,_FrameGetSkinAtomicCallBack,,RenderWare
+0x001A21B0,136,_rpBoneFindTaggedFrame,,RenderWare
+0x001A2238,204,_rpBonesCreateCallback,,RenderWare
+0x001A2308,68,sortBones,,RenderWare
+0x001A2350,92,_rpBoneCountCallback,,RenderWare
+0x001A23B0,24,_rpBoneOpen,,RenderWare
+0x001A23C8,20,_rpBoneClose,,RenderWare
+0x001A23E0,20,_rpBoneGeomConstructor,,RenderWare
+0x001A23F8,188,_rpBoneGeomDestructor,,RenderWare
+0x001A24B8,8,_rpBoneGeomCopy,,RenderWare
+0x001A24C0,148,_rpBoneGeomWrite,,RenderWare
+0x001A2558,360,_rpBoneGeomRead,,RenderWare
+0x001A26C0,84,_rpBoneGeomGetSize,,RenderWare
+0x001A2718,20,_rpBoneFrameDataConstructor,,RenderWare
+0x001A2730,96,_rpBoneFrameDataDestructor,,RenderWare
+0x001A2790,92,_rpBoneFrameDataCopy,,RenderWare
+0x001A27F0,768,_rpAnimSequenceWrite,,RenderWare
+0x001A2AF0,584,_rpAnimSequenceRead,,RenderWare
+0x001A2D38,488,_rpAnimTranslateStateAddTime,,RenderWare
+0x001A2F20,1064,_rpAnimRotateStateAddTime,,RenderWare
+0x001A3348,384,_rpAnimFrameListGetSequenceDuration,,RenderWare
+0x001A34C8,448,_rpAnimClumpSequenceAddTime,,RenderWare
+0x001A3688,608,_rpAnimSetClumpFrameList,,RenderWare
+0x001A38E8,592,_rpAnimClumpInit,,RenderWare
+0x001A3B38,480,_rpAnimClumpDeinit,,RenderWare
+0x001A3D18,488,_rpAnimSequenceInit,,RenderWare
+0x001A3F00,328,_rpAnimFrameReadStream,,RenderWare
+0x001A4048,336,_rpAnimFrameWriteStream,,RenderWare
+0x001A4198,352,_rpAnimFrameSizeStream,,RenderWare
+0x001A42F8,428,_rpInterpInfoPosSpanTest,,RenderWare
+0x001A44A8,940,_rpInterpInfoOrientationSpanTest,,RenderWare
+0x001A4858,640,_rpAnimStateOptimizeCycle,,RenderWare
+0x001A4AD8,588,_rpAnimStateOptimize,,RenderWare
+0x001A4D28,624,_rpAnimTranslateOptimizeKeys,,RenderWare
+0x001A4F98,616,_rpAnimRotateOptimizeKeys,,RenderWare
+0x001A5200,444,_rpAnimAddSequencesFromFrames,,RenderWare
+0x001A53C0,552,_rpAnimFrameBuildSequenceNameList,,RenderWare
+0x001A55E8,320,_rpAnimDatabaseCopyEntry,,RenderWare
+0x001A5728,636,RpAnimClumpAddSequence,,RenderWare
+0x001A59A8,444,RpAnimFrameAddSequence,,RenderWare
+0x001A5B68,408,RpAnimFrameRemoveSequence,,RenderWare
+0x001A5D00,224,RpAnimPluginAttach,,RenderWare
+0x001A5DE0,420,RpAnimDatabaseDestroy,,RenderWare
+0x001A5F88,284,_rpAnimDatabaseEntryCreate,,RenderWare
+0x001A60A8,612,RpAnimDatabaseCopyClumpSequence,,RenderWare
+0x001A6310,472,RpAnimDatabaseCopySequenceToClump,,RenderWare
+0x001A64E8,336,RpAnimDatabaseStreamGetSize,,RenderWare
+0x001A6638,316,RpAnimDatabaseStreamWrite,,RenderWare
+0x001A6778,444,RpAnimDatabaseStreamRead,,RenderWare
+0x001A6938,16,_rpAnimSeqGetFrameTag,,RenderWare
+0x001A6948,20,_rpAnimSeqSetFrameTag,,RenderWare
+0x001A6960,368,RpAnimClumpRemoveSequence,,RenderWare
+0x001A6AD0,416,RpAnimClumpStartSequence,,RenderWare
+0x001A6C70,196,RpAnimClumpStopSequence,,RenderWare
+0x001A6D38,188,RpAnimClumpForAllSequences,,RenderWare
+0x001A6DF8,8,RpAnimClumpSequenceGetName,,RenderWare
+0x001A6E00,156,RpAnimClumpAddTime,,RenderWare
+0x001A6EA0,36,RpAnimFrameGetNumTranslationSequences,,RenderWare
+0x001A6EC8,132,RpAnimFrameGetTranslationSequence,,RenderWare
+0x001A6F50,32,RpAnimFrameGetNumRotationSequences,,RenderWare
+0x001A6F70,132,RpAnimFrameGetRotationSequence,,RenderWare
+0x001A6FF8,184,RpAnimFrameForAllSequences,,RenderWare
+0x001A70B0,136,RpAnimSequenceCreate,,RenderWare
+0x001A7138,172,RpAnimSequenceDestroy,,RenderWare
+0x001A71E8,8,RpAnimSequenceGetName,,RenderWare
+0x001A71F0,8,RpAnimSequenceGetType,,RenderWare
+0x001A71F8,8,RpAnimSequenceGetNumKeys,,RenderWare
+0x001A7200,8,RpAnimSequenceGetNumInterpolators,,RenderWare
+0x001A7208,92,RpAnimSequenceSetTranslateKey,,RenderWare
+0x001A7268,96,RpAnimSequenceSetRotateKey,,RenderWare
+0x001A72C8,60,RpAnimSequenceGetTranslateKey,,RenderWare
+0x001A7308,56,RpAnimSequenceGetRotateKey,,RenderWare
+0x001A7340,84,RpAnimSequenceSetInterpolator,,RenderWare
+0x001A7398,304,RpAnimClumpSequenceOptimize,,RenderWare
+0x001A74C8,100,RpAnimDatabaseCreate,,RenderWare
+0x001A7530,208,RpAnimDatabaseCopyAllClumpSequences,,RenderWare
+0x001A7600,392,RpAnimDatabaseCopyAllSequencesToClump,,RenderWare
+0x001A7788,256,RpAnimDatabaseCopyDatabaseSequence,,RenderWare
+0x001A7888,200,RpAnimDatabaseCopyAllDatabaseSequences,,RenderWare
+0x001A7950,140,RpAnimDatabaseContainsSequence,,RenderWare
+0x001A79E0,32,_rpAnimFrameCtor,,RenderWare
+0x001A7A00,272,_rpAnimFrameDtor,,RenderWare
+0x001A7B10,232,_rpAnimFrameCopy,,RenderWare
+0x001A7BF8,96,_rpAnimClumpSequenceDefaultCallBack,,RenderWare
+0x001A7C58,48,_rpAnimClumpCtor,,RenderWare
+0x001A7C88,48,_rpAnimClumpDtor,,RenderWare
+0x001A7CB8,152,_rpAnimClumpCopy,,RenderWare
+0x001A7D50,96,_rpAnimOpen,,RenderWare
+0x001A7DB0,76,_rpAnimClose,,RenderWare
+0x001A7E00,156,_rpAnimClumpReadStream,,RenderWare
+0x001A7EA0,88,_rpAnimClumpWriteStream,,RenderWare
+0x001A7EF8,44,_rpAnimClumpSizeStream,,RenderWare
+0x001A7F28,96,_rpAnimClumpFindSeqCallBack,,RenderWare
+0x001A7F88,260,_rpAnimCountFramesWithAnimCallback,,RenderWare
+0x001A8090,252,_rpAnimDatabaseCopyDBEntryToFrameHierarchy,,RenderWare
+0x001A8190,72,_rpAnimClumpAddSequenceCallback,,RenderWare
+0x001A81D8,84,_rpAnimClumpAddAllSequencesCallBack,,RenderWare
+0x001A8230,760,_rpWorldSectorStreamWrite,,RenderWare
+0x001A8528,924,_rpWorldSectorStreamRead,,RenderWare
+0x001A88C8,376,_rpPlaneSectorStreamGetSize,,RenderWare
+0x001A8A40,400,_rpPlaneSectorStreamWrite,,RenderWare
+0x001A8BD0,708,_rpPlaneSectorStreamRead,,RenderWare
+0x001A8E98,256,RpWorldStreamGetSize,,RenderWare
+0x001A8F98,684,RpWorldStreamWrite,,RenderWare
+0x001A9248,1204,RpWorldStreamRead,,RenderWare
+0x001A9700,208,RpPlaneSectorChunkInfoRead,,RenderWare
+0x001A97D0,20,_rpBinaryWorldOpen,,RenderWare
+0x001A97E8,20,_rpBinaryWorldClose,,RenderWare
+0x001A9800,196,RpWorldSectorChunkInfoRead,,RenderWare
+0x001A98C8,196,RpWorldChunkInfoRead,,RenderWare
+0x001A9990,272,_rpClumpOpen,,RenderWare
+0x001A9AA0,8,_rpClumpTidyDestroyClump,,RenderWare
+0x001A9AA8,8,_rpClumpTidyDestroyAtomic,,RenderWare
+0x001A9AB0,368,_rpAtomicResyncInterpolatedSphere,,RenderWare
+0x001A9C20,252,RpClumpCreateSpace,,RenderWare
+0x001A9D20,284,RpAtomicCreate,,RenderWare
+0x001A9E40,160,RpAtomicDestroy,,RenderWare
+0x001A9EE0,336,RpAtomicClone,,RenderWare
+0x001AA030,264,RpClumpClone,,RenderWare
+0x001AA138,160,RpClumpCreate,,RenderWare
+0x001AA1D8,188,RpClumpDestroy,,RenderWare
+0x001AA298,228,RpClumpStreamGetSize,,RenderWare
+0x001AA380,268,_rpClumpAtomicStreamWrite,,RenderWare
+0x001AA490,396,RpClumpStreamWrite,,RenderWare
+0x001AA620,560,_rpClumpAtomicStreamRead,,RenderWare
+0x001AA850,576,RpClumpStreamRead,,RenderWare
+0x001AAA90,188,_rpClumpClose,,RenderWare
+0x001AAB50,204,rpAtomicCalcWorldBoundingSphere,,RenderWare
+0x001AAC20,120,RpClumpForAllAtomics,,RenderWare
+0x001AAC98,16,RpAtomicGetFrame,,RenderWare
+0x001AACA8,64,RpAtomicSetFrame,,RenderWare
+0x001AACE8,16,RpClumpGetFrame,,RenderWare
+0x001AACF8,32,RpClumpSetFrame,,RenderWare
+0x001AAD18,32,RpAtomicSetFlags,,RenderWare
+0x001AAD38,16,RpAtomicGetFlags,,RenderWare
+0x001AAD48,60,RpAtomicGetBoundingSphere,,RenderWare
+0x001AAD88,148,RpAtomicGetInterpolator,,RenderWare
+0x001AAE20,16,RpInterpolatorGetEndMorphTarget,,RenderWare
+0x001AAE30,16,RpInterpolatorGetStartMorphTarget,,RenderWare
+0x001AAE40,16,RpInterpolatorGetValue,,RenderWare
+0x001AAE50,16,RpInterpolatorGetScale,,RenderWare
+0x001AAE60,32,RpInterpolatorSetEndMorphTarget,,RenderWare
+0x001AAE80,32,RpInterpolatorSetStartMorphTarget,,RenderWare
+0x001AAEA0,32,RpInterpolatorSetValue,,RenderWare
+0x001AAEC0,48,RpInterpolatorSetScale,,RenderWare
+0x001AAEF0,16,RpClumpGetState,,RenderWare
+0x001AAF00,16,RpAtomicGetState,,RenderWare
+0x001AAF10,128,RpClumpRender,,RenderWare
+0x001AAF90,52,RpAtomicRender,,RenderWare
+0x001AAFC8,68,RpClumpRemoveAtomic,,RenderWare
+0x001AB010,76,RpClumpAddAtomic,,RenderWare
+0x001AB060,16,RpAtomicGetClump,,RenderWare
+0x001AB070,192,RpAtomicSetGeometry,,RenderWare
+0x001AB130,16,RpAtomicGetGeometry,,RenderWare
+0x001AB140,52,RpClumpSetCallBack,,RenderWare
+0x001AB178,32,RpClumpGetCallBack,,RenderWare
+0x001AB198,44,RpClumpGetNumAtomics,,RenderWare
+0x001AB1C8,32,RpAtomicSetRenderCallBack,,RenderWare
+0x001AB1E8,16,RpAtomicGetRenderCallBack,,RenderWare
+0x001AB1F8,32,RpAtomicGetRenderPipeline,,RenderWare
+0x001AB218,76,RpAtomicStreamGetSize,,RenderWare
+0x001AB268,172,RpClumpChunkInfoRead,,RenderWare
+0x001AB318,68,RpAtomicRegisterPlugin,,RenderWare
+0x001AB360,68,RpClumpRegisterPlugin,,RenderWare
+0x001AB3A8,56,RpAtomicRegisterPluginStream,,RenderWare
+0x001AB3E0,56,RpClumpRegisterPluginStream,,RenderWare
+0x001AB418,36,RpAtomicGetPluginOffset,,RenderWare
+0x001AB440,36,RpClumpGetPluginOffset,,RenderWare
+0x001AB468,16,RpAtomicValidatePlugins,,RenderWare
+0x001AB478,16,RpClumpValidatePlugins,,RenderWare
+0x001AB488,276,_rpAtomicLight,,RenderWare
+0x001AB5A0,20,_rwCountAtomic,,RenderWare
+0x001AB5B8,72,_rpAtomicSync,,RenderWare
+0x001AB600,80,_atomicDoApplyLight,,RenderWare
+0x001AB650,116,_atomicDoApplyLightFrame,,RenderWare
+0x001AB6C8,84,_rpAtomicDefaultRenderCallBack,,RenderWare
+0x001AB720,160,_rpClumpAtomicCloneAndAttach,,RenderWare
+0x001AB7C0,8,_rpClumpCallBack,,RenderWare
+0x001AB7C8,40,_rwDestroyClumpAtomic,,RenderWare
+0x001AB7F0,108,_rpClumpAtomicAddSize,,RenderWare
+0x001AB860,8,rpGeometryTidyDestroyGeometry,,RenderWare
+0x001AB868,368,RpGeometryTransform,,RenderWare
+0x001AB9D8,296,rpGeometryCreateLowPriority,,RenderWare
+0x001ABB00,352,_rpMorphTargetCalcBoundingSphere,,RenderWare
+0x001ABC60,504,RpGeometryAddMorphTarget,,RenderWare
+0x001ABE58,320,RpGeometryTriangleSetMaterial,,RenderWare
+0x001ABF98,196,RpGeometryTriangleGetMaterial,,RenderWare
+0x001AC060,348,RpGeometryForAllMaterials,,RenderWare
+0x001AC1C0,352,RpGeometryUnlock,,RenderWare
+0x001AC320,972,RpGeometryCreate,,RenderWare
+0x001AC6F0,356,RpGeometryRemoveMorphTarget,,RenderWare
+0x001AC858,540,RpGeometryDestroy,,RenderWare
+0x001ACA78,292,RpGeometryStreamGetSize,,RenderWare
+0x001ACBA0,1040,RpGeometryStreamWrite,,RenderWare
+0x001ACFB0,1708,RpGeometryStreamRead,,RenderWare
+0x001AD660,120,_rpGeometryClose,,RenderWare
+0x001AD6D8,104,_rpGeometryOpen,,RenderWare
+0x001AD740,228,RpGeometryCreateSpace,,RenderWare
+0x001AD828,100,RpGeometryGetState,,RenderWare
+0x001AD890,116,rpGeometryAddRef,,RenderWare
+0x001AD908,100,RpGeometryGetNumTriangles,,RenderWare
+0x001AD970,100,RpGeometryGetNumVertices,,RenderWare
+0x001AD9D8,100,RpGeometryGetNumMaterials,,RenderWare
+0x001ADA40,100,RpGeometryGetFlags,,RenderWare
+0x001ADAA8,116,RpGeometrySetFlags,,RenderWare
+0x001ADB20,100,RpGeometryGetNumMorphTargets,,RenderWare
+0x001ADB88,132,RpGeometryGetMorphTarget,,RenderWare
+0x001ADC10,136,RpMorphTargetCalcBoundingSphere,,RenderWare
+0x001ADC98,148,RpMorphTargetSetBoundingSphere,,RenderWare
+0x001ADD30,100,RpMorphTargetGetBoundingSphere,,RenderWare
+0x001ADD98,100,RpGeometryGetSurfaceProperties,,RenderWare
+0x001ADE00,148,RpGeometrySetSurfaceProperties,,RenderWare
+0x001ADE98,100,RpGeometryGetTriangles,,RenderWare
+0x001ADF00,100,RpGeometryGetPreLightColors,,RenderWare
+0x001ADF68,100,RpGeometryGetVertexTexCoords,,RenderWare
+0x001ADFD0,100,RpMorphTargetGetVertices,,RenderWare
+0x001AE038,100,RpMorphTargetGetVertexNormals,,RenderWare
+0x001AE0A0,168,RpGeometryLock,,RenderWare
+0x001AE148,148,RpGeometryGetMaterial,,RenderWare
+0x001AE1E0,144,RpGeometryForAllMeshes,,RenderWare
+0x001AE270,196,RpGeometryTriangleSetVertexIndices,,RenderWare
+0x001AE338,156,RpGeometryTriangleGetVertexIndices,,RenderWare
+0x001AE3D8,172,RpGeometryChunkInfoRead,,RenderWare
+0x001AE488,160,RpGeometryRegisterPlugin,,RenderWare
+0x001AE528,124,RpGeometryRegisterPluginStream,,RenderWare
+0x001AE5A8,36,RpGeometryGetPluginOffset,,RenderWare
+0x001AE5D0,100,RpGeometryValidatePlugins,,RenderWare
+0x001AE638,8,rwLightTidyDestroyLight,,RenderWare
+0x001AE640,240,RpLightCreate,,RenderWare
+0x001AE730,328,RpLightStreamWrite,,RenderWare
+0x001AE878,376,RpLightStreamRead,,RenderWare
+0x001AE9F0,232,RpLightChunkInfoRead,,RenderWare
+0x001AEAD8,104,_rpLightOpen,,RenderWare
+0x001AEB40,120,_rpLightClose,,RenderWare
+0x001AEBB8,16,RpLightGetState,,RenderWare
+0x001AEBC8,88,RpLightDestroy,,RenderWare
+0x001AEC20,52,RpLightSetFrame,,RenderWare
+0x001AEC58,16,RpLightGetFrame,,RenderWare
+0x001AEC68,16,RpLightGetType,,RenderWare
+0x001AEC78,32,RpLightSetFlags,,RenderWare
+0x001AEC98,16,RpLightGetFlags,,RenderWare
+0x001AECA8,16,RpLightGetRadius,,RenderWare
+0x001AECB8,80,RpLightSetRadius,,RenderWare
+0x001AED08,16,RpLightGetColor,,RenderWare
+0x001AED18,112,RpLightSetColor,,RenderWare
+0x001AED88,28,RpLightGetConeAngle,,RenderWare
+0x001AEDA8,56,RpLightSetConeAngle,,RenderWare
+0x001AEDE0,40,RpLightStreamGetSize,,RenderWare
+0x001AEE08,68,RpLightRegisterPlugin,,RenderWare
+0x001AEE50,56,RpLightRegisterPluginStream,,RenderWare
+0x001AEE88,36,RpLightGetPluginOffset,,RenderWare
+0x001AEEB0,16,RpLightValidatePlugins,,RenderWare
+0x001AEEC0,8,_rpLightSync,,RenderWare
+0x001AEEC8,288,RpMaterialStreamWrite,,RenderWare
+0x001AEFE8,740,RpMaterialStreamRead,,RenderWare
+0x001AF2D0,104,_rpMaterialClose,,RenderWare
+0x001AF338,104,_rpMaterialOpen,,RenderWare
+0x001AF3A0,16,RpMaterialGetState,,RenderWare
+0x001AF3B0,136,RpMaterialCreate,,RenderWare
+0x001AF438,112,RpMaterialDestroy,,RenderWare
+0x001AF4A8,28,RpMaterialAddRef,,RenderWare
+0x001AF4C8,100,RpMaterialSetTexture,,RenderWare
+0x001AF530,16,RpMaterialGetTexture,,RenderWare
+0x001AF540,44,RpMaterialSetColor,,RenderWare
+0x001AF570,16,RpMaterialGetColor,,RenderWare
+0x001AF580,68,RpMaterialRegisterPlugin,,RenderWare
+0x001AF5C8,56,RpMaterialRegisterPluginStream,,RenderWare
+0x001AF600,36,RpMaterialGetPluginOffset,,RenderWare
+0x001AF628,16,RpMaterialValidatePlugins,,RenderWare
+0x001AF638,88,RpMaterialStreamGetSize,,RenderWare
+0x001AF690,184,RpMaterialChunkInfoRead,,RenderWare
+0x001AF748,268,rpMaterialListCopy,,RenderWare
+0x001AF858,328,rpMaterialListAppendMaterial,,RenderWare
+0x001AF9A0,548,rpMaterialListStreamWrite,,RenderWare
+0x001AFBC8,776,rpMaterialListStreamRead,,RenderWare
+0x001AFED0,28,rpMaterialListInitialize,,RenderWare
+0x001AFEF0,152,rpMaterialListDeinitialize,,RenderWare
+0x001AFF88,28,rpMaterialListGetMaterial,,RenderWare
+0x001AFFA8,68,rpMaterialListFindMaterialIndex,,RenderWare
+0x001AFFF0,188,rpMaterialListStreamGetSize,,RenderWare
+0x001B00B0,308,rpMeshOptimise,,RenderWare
+0x001B01E8,416,rpMeshRead,,RenderWare
+0x001B0388,44,_rpMeshOpen,,RenderWare
+0x001B03B8,20,_rpMeshClose,,RenderWare
+0x001B03D0,228,rpBuildMeshCreate,,RenderWare
+0x001B04B8,92,rpBuildMeshDestroy,,RenderWare
+0x001B0518,84,rpMeshDestroy,,RenderWare
+0x001B0570,280,rpBuildMeshAddTriangle,,RenderWare
+0x001B0688,64,rpMeshSetTristripMethod,,RenderWare
+0x001B06C8,144,rpMeshHeaderForAllMeshes,,RenderWare
+0x001B0758,324,rpMeshWrite,,RenderWare
+0x001B08A0,28,rpMeshSize,,RenderWare
+0x001B08C0,280,_rwSortPolygons,,RenderWare
+0x001B09D8,620,_sortPolygonsInTriListMesh,,RenderWare
+0x001B0C48,688,rpTriListMeshGenerate,,RenderWare
+0x001B0EF8,276,rpTriStripGetTriEdge,,RenderWare
+0x001B1010,968,rpTriStripMarkTriUsed,,RenderWare
+0x001B13D8,988,rpTriStripFollow,,RenderWare
+0x001B17B8,1140,binEntryArrayCreate,,RenderWare
+0x001B1C30,2544,rpTriStripStripTris,,RenderWare
+0x001B2620,2504,rpTriStripStripTrisExhaustive,,RenderWare
+0x001B2FE8,592,rpTriStripJoin,,RenderWare
+0x001B3238,1456,rpTriStripMeshGenerate,,RenderWare
+0x001B37E8,1448,rpTriStripMeshGenerateExhaustive,,RenderWare
+0x001B3D90,20,_rpSectorOpen,,RenderWare
+0x001B3DA8,20,_rpSectorClose,,RenderWare
+0x001B3DC0,332,rpWorldSectorInstancePolygon,,RenderWare
+0x001B3F10,16,RpWorldSectorGetState,,RenderWare
+0x001B3F20,16,RpWorldSectorGetNumPolygons,,RenderWare
+0x001B3F30,16,RpWorldSectorGetNumVertices,,RenderWare
+0x001B3F40,40,RpWorldSectorRender,,RenderWare
+0x001B3F68,68,RpWorldSectorForAllMeshes,,RenderWare
+0x001B3FB0,16,RpWorldSectorGetBBox,,RenderWare
+0x001B3FC0,68,RpWorldSectorRegisterPlugin,,RenderWare
+0x001B4008,56,RpWorldSectorRegisterPluginStream,,RenderWare
+0x001B4040,36,RpWorldSectorGetPluginOffset,,RenderWare
+0x001B4068,16,RpWorldSectorValidatePlugins,,RenderWare
+0x001B4078,296,_rpWorldSectorRenderAtomics,,RenderWare
+0x001B41A0,408,rpWorldUnlock,,RenderWare
+0x001B4338,292,_rpSectorDeinstanceAll,,RenderWare
+0x001B4460,516,_rpSectorDestroyRecurse,,RenderWare
+0x001B4668,536,RpWorldDestroy,,RenderWare
+0x001B4880,1236,RpWorldCreate,,RenderWare
+0x001B4D58,348,RpWorldForAllMaterials,,RenderWare
+0x001B4EB8,224,_rpWorldOpen,,RenderWare
+0x001B4F98,368,RpWorldPluginAttach,,RenderWare
+0x001B5108,200,rpWorldFindBBox,,RenderWare
+0x001B51D0,132,_rpCollSectorFindSize,,RenderWare
+0x001B5258,128,rpWorldForAllGlobalLights,,RenderWare
+0x001B52D8,128,rpWorldSectorForAllLocalLights,,RenderWare
+0x001B5358,84,rpSectorDefaultRenderCallBack,,RenderWare
+0x001B53B0,212,rpWorldLock,,RenderWare
+0x001B5488,132,rpWorldRegisterWorld,,RenderWare
+0x001B5510,124,rpWorldUnregisterWorld,,RenderWare
+0x001B5590,224,RpWorldForAllClumps,,RenderWare
+0x001B5670,288,RpWorldForAllLights,,RenderWare
+0x001B5790,208,RpWorldForAllWorldSectors,,RenderWare
+0x001B5860,136,RpWorldRender,,RenderWare
+0x001B58E8,116,RpWorldSetRenderOrder,,RenderWare
+0x001B5960,100,RpWorldGetRenderOrder,,RenderWare
+0x001B59C8,92,RpWorldGetRenderPipeline,,RenderWare
+0x001B5A28,100,RpWorldGetState,,RenderWare
+0x001B5A90,148,RpWorldGetMaterial,,RenderWare
+0x001B5B28,100,RpWorldGetNumMaterials,,RenderWare
+0x001B5B90,100,RpWorldGetNumClumps,,RenderWare
+0x001B5BF8,100,RpWorldGetBBox,,RenderWare
+0x001B5C60,100,RpWorldGetOrigin,,RenderWare
+0x001B5CC8,148,RpWorldSetSurfaceProperties,,RenderWare
+0x001B5D60,100,RpWorldGetSurfaceProperties,,RenderWare
+0x001B5DC8,124,RpWorldSetSectorRenderCallBack,,RenderWare
+0x001B5E48,100,RpWorldGetSectorRenderCallBack,,RenderWare
+0x001B5EB0,248,RpWorldSectorGetWorld,,RenderWare
+0x001B5FA8,116,RpWorldSetFlags,,RenderWare
+0x001B6020,100,RpWorldGetFlags,,RenderWare
+0x001B6088,184,RpWorldWorldSectorInstancePolygon,,RenderWare
+0x001B6140,160,RpWorldRegisterPlugin,,RenderWare
+0x001B61E0,124,RpWorldRegisterPluginStream,,RenderWare
+0x001B6260,36,RpWorldGetPluginOffset,,RenderWare
+0x001B6288,100,RpWorldValidatePlugins,,RenderWare
+0x001B62F0,32,_rpWorldFindSector,,RenderWare
+0x001B6310,56,_rpWorldSectorRender,,RenderWare
+0x001B6348,260,_rpWorldSectorLight,,RenderWare
+0x001B6450,144,_rpWorldClose,,RenderWare
+0x001B64E0,84,_sectorDoApplyLight,,RenderWare
+0x001B6538,616,_rpWorldAttachAtomicSphere,,RenderWare
+0x001B67A0,856,_rpWorldLightSync,,RenderWare
+0x001B6AF8,760,_rpWorldSyncCamera,,RenderWare
+0x001B6DF0,292,RpWorldSectorForAllAtomics,,RenderWare
+0x001B6F18,300,RpWorldSectorForAllLights,,RenderWare
+0x001B7048,236,RpWorldAddClump,,RenderWare
+0x001B7138,200,RpWorldRemoveClump,,RenderWare
+0x001B7200,440,RwCameraForAllClumpsInFrustum,,RenderWare
+0x001B73B8,184,RpLightForAllWorldSectors,,RenderWare
+0x001B7470,384,rpWorldObjRegisterExtensions,,RenderWare
+0x001B75F0,132,RpWorldRemoveCamera,,RenderWare
+0x001B7678,104,RpWorldAddCamera,,RenderWare
+0x001B76E0,24,RwCameraGetWorld,,RenderWare
+0x001B76F8,240,RpWorldRemoveAtomic,,RenderWare
+0x001B77E8,104,RpWorldAddAtomic,,RenderWare
+0x001B7850,24,RpAtomicGetWorld,,RenderWare
+0x001B7868,24,RpClumpGetWorld,,RenderWare
+0x001B7880,172,RpWorldAddLight,,RenderWare
+0x001B7930,224,RpWorldRemoveLight,,RenderWare
+0x001B7A10,24,RpLightGetWorld,,RenderWare
+0x001B7A28,212,RwCameraForAllClumpsNotInFrustum,,RenderWare
+0x001B7B00,128,RwCameraForAllSectorsInFrustum,,RenderWare
+0x001B7B80,120,RpAtomicForAllWorldSectors,,RenderWare
+0x001B7BF8,124,rpTieDestroy,,RenderWare
+0x001B7C78,104,rpLightTieDestroy,,RenderWare
+0x001B7CE0,176,_rpWorldObjectOpen,,RenderWare
+0x001B7D90,144,_rpWorldObjectClose,,RenderWare
+0x001B7E20,92,_rpWorldInitCameraExt,,RenderWare
+0x001B7E80,76,_rpWorldCopyCameraExt,,RenderWare
+0x001B7ED0,112,_rpWorldDeInitCameraExt,,RenderWare
+0x001B7F40,56,_rpWorldInitAtomicExt,,RenderWare
+0x001B7F78,8,_rpWorldCopyAtomicExt,,RenderWare
+0x001B7F80,216,_rpWorldDeInitAtomicExt,,RenderWare
+0x001B8058,20,_rpWorldInitClumpExt,,RenderWare
+0x001B8070,64,_rpWorldCopyClumpExt,,RenderWare
+0x001B80B0,8,_rpWorldDeInitClumpExt,,RenderWare
+0x001B80B8,40,_rpWorldInitLightExt,,RenderWare
+0x001B80E0,64,_rpWorldCopyLightExt,,RenderWare
+0x001B8120,168,_rpWorldDeInitLightExt,,RenderWare
+0x001B81C8,100,_rpWorldAddClumpAtomic,,RenderWare
+0x001B8230,228,_rpWorldRemoveClumpAtomic,,RenderWare
+0x001B8318,44,writeGeometryMesh,,RenderWare
+0x001B8348,72,readGeometryMesh,,RenderWare
+0x001B8390,28,sizeGeometryMesh,,RenderWare
+0x001B83B0,72,writeSectorMesh,,RenderWare
+0x001B83F8,84,readSectorMesh,,RenderWare
+0x001B8450,28,sizeSectorMesh,,RenderWare
+0x001B8470,64,_rpWorldCameraBeginUpdate,,RenderWare
+0x001B84B0,52,_rpWorldCameraEndUpdate,,RenderWare
+0x001B84E8,136,_rpWorldCameraSync,,RenderWare
+0x001B8570,260,_rpWorldAtomicSync,,RenderWare
+0x001B8678,40,rpWorldPipeAttach,,RenderWare
+0x001B86A0,48,rpPipeSetupAtomPipe,,RenderWare
+0x001B86D0,48,rpPipeSetupSectPipe,,RenderWare
+0x001B8700,48,rpPipeSetupLightApply,,RenderWare
+0x001B8730,2108,_rpPolygonSphereCollision,,RenderWare
+0x001B8F70,480,_rpPolygonLineCollision,,RenderWare
+0x001B9150,288,_rpBevel2d,,RenderWare
+0x001B9270,212,_rpBevel3d,,RenderWare
+0x001B9348,1440,_rpCheckLine,,RenderWare
+0x001B98E8,1332,_rpPointTriangleIntersection,,RenderWare
+0x001B9E20,1660,_rpPolygonBoxCollision,,RenderWare
+0x001BA4A0,1620,_rpWorldForAllLineWorldSectorIntersections,,RenderWare
+0x001BAAF8,1680,_rpWorldPropagateLineForAllLineWorldSectorIntersections,,RenderWare
+0x001BB188,844,_rpWorldForAllSphereWorldSectorIntersections,,RenderWare
+0x001BB4D8,472,_rpWorldForAllBoundingSphereWorldSectorIntersections,,RenderWare
+0x001BB6B0,572,_rwForAllLineAtomicIntersectionsInSector,,RenderWare
+0x001BB8F0,420,_rwForAllSphereAtomicIntersectionsInSector,,RenderWare
+0x001BBA98,1208,_rwForAllLineIntersectionsInSector,,RenderWare
+0x001BBF50,768,_rwForAllSphereIntersectionsInSector,,RenderWare
+0x001BC250,892,_rwForAllBoxIntersectionsInSector,,RenderWare
+0x001BC5D0,1296,_rpAtomicForAllLineIntersections,,RenderWare
+0x001BCAE0,1044,_rpAtomicForAllSphereIntersections,,RenderWare
+0x001BCEF8,940,RpWorldForAllIntersections,,RenderWare
+0x001BD2A8,796,RpWorldForAllAtomicIntersections,,RenderWare
+0x001BD5C8,548,RpWorldForAllWorldSectorIntersections,,RenderWare
+0x001BD7F0,288,RpAtomicForAllIntersections,,RenderWare
+0x001BD910,20,_rpCollisionClose,,RenderWare
+0x001BD928,20,_rpCollisionOpen,,RenderWare
+0x001BD940,512,RwCameraCalcPixelRay,,RenderWare
+0x001BDB40,20,_rpPickOpen,,RenderWare
+0x001BDB58,20,_rpPickClose,,RenderWare
+0x001BDB70,124,RpWorldPickAtomicOnLine,,RenderWare
+0x001BDBF0,196,RwCameraPickAtomicOnPixel,,RenderWare
+0x001BDCB8,68,_rwTestAtomicForCloseness,,RenderWare
+0x001BDD00,12,rpGetWorldPipeInterface,,RenderWare
+0x001BDD10,8,attachWorldPipe,,RenderWare
+0x001BDD18,8,initSkyAtomPipe,,RenderWare
+0x001BDD20,8,initSkySectPipe,,RenderWare
+0x001BDD28,8,initSkyLightApply,,RenderWare
+0x001BDD30,396,RtSlerpInitialize,,RenderWare
+0x001BDEC0,968,RtSlerpGetMatrix,,RenderWare
+0x001BE288,492,RtQuatSetupSlerpCache,,RenderWare
+0x001BE478,588,RtQuatSetupSlerpArgandCache,,RenderWare
+0x001BE6C8,184,RtSlerpCreate,,RenderWare
+0x001BE780,96,RtSlerpDestroy,,RenderWare
+0x001BE7E0,20,RtSlerpSetLerp,,RenderWare
+0x001C80F8,128,png_set_sig_bytes,png.c,"libpng, zlib"
+0x001C8178,240,png_sig_cmp,png.c,"libpng, zlib"
+0x001C8268,76,png_check_sig,png.c,"libpng, zlib"
+0x001C82B4,232,png_zalloc,png.c,"libpng, zlib"
+0x001C839C,64,png_zfree,png.c,"libpng, zlib"
+0x001C83DC,76,png_reset_crc,png.c,"libpng, zlib"
+0x001C8428,200,png_calculate_crc,png.c,"libpng, zlib"
+0x001C84F0,140,png_create_info_struct,png.c,"libpng, zlib"
+0x001C857C,140,png_destroy_info_struct,png.c,"libpng, zlib"
+0x001C8608,60,png_info_init,png.c,"libpng, zlib"
+0x001C8644,136,png_info_init_3,png.c,"libpng, zlib"
+0x001C86CC,208,png_data_freer,png.c,"libpng, zlib"
+0x001C879C,2060,png_free_data,png.c,"libpng, zlib"
+0x001C8FA8,144,png_info_destroy,png.c,"libpng, zlib"
+0x001C9038,44,png_get_io_ptr,png.c,"libpng, zlib"
+0x001C9064,52,png_init_io,png.c,"libpng, zlib"
+0x001C9098,300,png_convert_to_rfc1123,png.c,"libpng, zlib"
+0x001C91C4,80,png_get_copyright,png.c,"libpng, zlib"
+0x001C9214,64,png_get_libpng_ver,png.c,"libpng, zlib"
+0x001C9254,64,png_get_header_ver,png.c,"libpng, zlib"
+0x001C9294,72,png_get_header_version,png.c,"libpng, zlib"
+0x001C92DC,272,png_handle_as_unknown,png.c,"libpng, zlib"
+0x001C93EC,64,png_reset_zstream,png.c,"libpng, zlib"
+0x001C942C,36,png_access_version_number,png.c,"libpng, zlib"
+0x001C9450,76,png_init_mmx_flags,png.c,"libpng, zlib"
+0x001C949C,36,png_mmx_support,png.c,"libpng, zlib"
+0x001C94C0,92,png_create_read_struct,pngread.c,"libpng, zlib"
+0x001C951C,1016,png_create_read_struct_2,pngread.c,"libpng, zlib"
+0x001C9914,72,png_read_init,pngread.c,"libpng, zlib"
+0x001C995C,340,png_read_init_2,pngread.c,"libpng, zlib"
+0x001C9AB0,668,png_read_init_3,pngread.c,"libpng, zlib"
+0x001C9D4C,2284,png_read_info,pngread.c,"libpng, zlib"
+0x001CA638,128,png_read_update_info,pngread.c,"libpng, zlib"
+0x001CA6B8,80,png_start_read_image,pngread.c,"libpng, zlib"
+0x001CA708,2380,png_read_row,pngread.c,"libpng, zlib"
+0x001CB054,432,png_read_rows,pngread.c,"libpng, zlib"
+0x001CB204,228,png_read_image,pngread.c,"libpng, zlib"
+0x001CB2E8,1872,png_read_end,pngread.c,"libpng, zlib"
+0x001CBA38,356,png_destroy_read_struct,pngread.c,"libpng, zlib"
+0x001CBB9C,1152,png_read_destroy,pngread.c,"libpng, zlib"
+0x001CC01C,52,png_set_read_status_fn,pngread.c,"libpng, zlib"
+0x001CC050,812,png_read_png,pngread.c,"libpng, zlib"
+0x001CC37C,496,png_set_crc_action,pngrtran.c,"libpng, zlib"
+0x001CC56C,388,png_set_background,pngrtran.c,"libpng, zlib"
+0x001CC6F0,60,png_set_strip_16,pngrtran.c,"libpng, zlib"
+0x001CC72C,60,png_set_strip_alpha,pngrtran.c,"libpng, zlib"
+0x001CC768,4464,png_set_dither,pngrtran.c,"libpng, zlib"
+0x001CD8D8,244,png_set_gamma,pngrtran.c,"libpng, zlib"
+0x001CD9CC,60,png_set_expand,pngrtran.c,"libpng, zlib"
+0x001CDA08,60,png_set_palette_to_rgb,pngrtran.c,"libpng, zlib"
+0x001CDA44,60,png_set_gray_1_2_4_to_8,pngrtran.c,"libpng, zlib"
+0x001CDA80,60,png_set_tRNS_to_alpha,pngrtran.c,"libpng, zlib"
+0x001CDABC,60,png_set_gray_to_rgb,pngrtran.c,"libpng, zlib"
+0x001CDAF8,248,png_set_rgb_to_gray,pngrtran.c,"libpng, zlib"
+0x001CDBF0,536,png_set_rgb_to_gray_fixed,pngrtran.c,"libpng, zlib"
+0x001CDE08,76,png_set_read_user_transform_fn,pngrtran.c,"libpng, zlib"
+0x001CDE54,6804,png_init_read_transformations,pngrtran.c,"libpng, zlib"
+0x001CF8E8,1168,png_read_transform_info,pngrtran.c,"libpng, zlib"
+0x001CFD78,2076,png_do_read_transformations,pngrtran.c,"libpng, zlib"
+0x001D0594,944,png_do_unpack,pngrtran.c,"libpng, zlib"
+0x001D0944,1404,png_do_unshift,pngrtran.c,"libpng, zlib"
+0x001D0EC0,284,png_do_chop,pngrtran.c,"libpng, zlib"
+0x001D0FDC,1148,png_do_read_swap_alpha,pngrtran.c,"libpng, zlib"
+0x001D1458,812,png_do_read_invert_alpha,pngrtran.c,"libpng, zlib"
+0x001D1784,2652,png_do_read_filler,pngrtran.c,"libpng, zlib"
+0x001D21E0,1388,png_do_gray_to_rgb,pngrtran.c,"libpng, zlib"
+0x001D274C,4280,png_do_rgb_to_gray,pngrtran.c,"libpng, zlib"
+0x001D3804,436,png_build_grayscale_palette,pngrtran.c,"libpng, zlib"
+0x001D39B8,9648,png_do_background,pngrtran.c,"libpng, zlib"
+0x001D5F68,2632,png_do_gamma,pngrtran.c,"libpng, zlib"
+0x001D69B0,1784,png_do_expand_palette,pngrtran.c,"libpng, zlib"
+0x001D70A8,2904,png_do_expand,pngrtran.c,"libpng, zlib"
+0x001D7C00,968,png_do_dither,pngrtran.c,"libpng, zlib"
+0x001D7FC8,3792,png_build_gamma_table,pngrtran.c,"libpng, zlib"
+0x001D8E98,784,png_do_read_intrapixel,pngrtran.c,"libpng, zlib"
+0x001D91A8,64,png_create_struct,pngmem.c,"libpng, zlib"
+0x001D91E8,324,png_create_struct_2,pngmem.c,"libpng, zlib"
+0x001D932C,64,png_destroy_struct,pngmem.c,"libpng, zlib"
+0x001D936C,136,png_destroy_struct_2,pngmem.c,"libpng, zlib"
+0x001D93F4,188,png_malloc,pngmem.c,"libpng, zlib"
+0x001D94B0,100,png_malloc_default,pngmem.c,"libpng, zlib"
+0x001D9514,144,png_free,pngmem.c,"libpng, zlib"
+0x001D95A4,92,png_free_default,pngmem.c,"libpng, zlib"
+0x001D9600,128,png_memcpy_check,pngmem.c,"libpng, zlib"
+0x001D9680,128,png_memset_check,pngmem.c,"libpng, zlib"
+0x001D9700,84,png_set_mem_fn,pngmem.c,"libpng, zlib"
+0x001D9754,44,png_get_mem_ptr,pngmem.c,"libpng, zlib"
+0x001D9780,456,png_error,pngerror.c,"libpng, zlib"
+0x001D9948,272,png_warning,pngerror.c,"libpng, zlib"
+0x001D9A58,564,png_format_buffer,pngerror.c,"libpng, zlib"
+0x001D9C8C,92,png_chunk_error,pngerror.c,"libpng, zlib"
+0x001D9CE8,92,png_chunk_warning,pngerror.c,"libpng, zlib"
+0x001D9D44,368,png_default_error,pngerror.c,"libpng, zlib"
+0x001D9EB4,392,png_default_warning,pngerror.c,"libpng, zlib"
+0x001DA03C,84,png_set_error_fn,pngerror.c,"libpng, zlib"
+0x001DA090,44,png_get_error_ptr,pngerror.c,"libpng, zlib"
+0x001DA0BC,88,png_set_strip_error_numbers,pngerror.c,"libpng, zlib"
+0x001DA114,60,png_set_bgr,pngtrans.c,"libpng, zlib"
+0x001DA150,80,png_set_swap,pngtrans.c,"libpng, zlib"
+0x001DA1A0,92,png_set_packing,pngtrans.c,"libpng, zlib"
+0x001DA1FC,80,png_set_packswap,pngtrans.c,"libpng, zlib"
+0x001DA24C,104,png_set_shift,pngtrans.c,"libpng, zlib"
+0x001DA2B4,92,png_set_interlace_handling,pngtrans.c,"libpng, zlib"
+0x001DA310,232,png_set_filler,pngtrans.c,"libpng, zlib"
+0x001DA3F8,60,png_set_swap_alpha,pngtrans.c,"libpng, zlib"
+0x001DA434,60,png_set_invert_alpha,pngtrans.c,"libpng, zlib"
+0x001DA470,60,png_set_invert_mono,pngtrans.c,"libpng, zlib"
+0x001DA4AC,476,png_do_invert,pngtrans.c,"libpng, zlib"
+0x001DA688,220,png_do_swap,pngtrans.c,"libpng, zlib"
+0x001DA764,276,png_do_packswap,pngtrans.c,"libpng, zlib"
+0x001DA878,2004,png_do_strip_filler,pngtrans.c,"libpng, zlib"
+0x001DB04C,788,png_do_bgr,pngtrans.c,"libpng, zlib"
+0x001DB360,84,png_set_user_transform_info,pngtrans.c,"libpng, zlib"
+0x001DB3B4,44,png_get_user_transform_ptr,pngtrans.c,"libpng, zlib"
+0x001DB3E0,96,png_get_valid,pngget.c,"libpng, zlib"
+0x001DB440,84,png_get_rowbytes,pngget.c,"libpng, zlib"
+0x001DB494,84,png_get_rows,pngget.c,"libpng, zlib"
+0x001DB4E8,84,png_get_image_width,pngget.c,"libpng, zlib"
+0x001DB53C,84,png_get_image_height,pngget.c,"libpng, zlib"
+0x001DB590,84,png_get_bit_depth,pngget.c,"libpng, zlib"
+0x001DB5E4,84,png_get_color_type,pngget.c,"libpng, zlib"
+0x001DB638,84,png_get_filter_type,pngget.c,"libpng, zlib"
+0x001DB68C,84,png_get_interlace_type,pngget.c,"libpng, zlib"
+0x001DB6E0,84,png_get_compression_type,pngget.c,"libpng, zlib"
+0x001DB734,140,png_get_x_pixels_per_meter,pngget.c,"libpng, zlib"
+0x001DB7C0,140,png_get_y_pixels_per_meter,pngget.c,"libpng, zlib"
+0x001DB84C,164,png_get_pixels_per_meter,pngget.c,"libpng, zlib"
+0x001DB8F0,396,png_get_pixel_aspect_ratio,pngget.c,"libpng, zlib"
+0x001DBA7C,140,png_get_x_offset_microns,pngget.c,"libpng, zlib"
+0x001DBB08,140,png_get_y_offset_microns,pngget.c,"libpng, zlib"
+0x001DBB94,136,png_get_x_offset_pixels,pngget.c,"libpng, zlib"
+0x001DBC1C,136,png_get_y_offset_pixels,pngget.c,"libpng, zlib"
+0x001DBCA4,84,png_get_channels,pngget.c,"libpng, zlib"
+0x001DBCF8,84,png_get_signature,pngget.c,"libpng, zlib"
+0x001DBD4C,136,png_get_bKGD,pngget.c,"libpng, zlib"
+0x001DBDD4,432,png_get_cHRM,pngget.c,"libpng, zlib"
+0x001DBF84,352,png_get_cHRM_fixed,pngget.c,"libpng, zlib"
+0x001DC0E4,168,png_get_gAMA,pngget.c,"libpng, zlib"
+0x001DC18C,144,png_get_gAMA_fixed,pngget.c,"libpng, zlib"
+0x001DC21C,136,png_get_sRGB,pngget.c,"libpng, zlib"
+0x001DC2A4,220,png_get_iCCP,pngget.c,"libpng, zlib"
+0x001DC380,104,png_get_sPLT,pngget.c,"libpng, zlib"
+0x001DC3E8,136,png_get_hIST,pngget.c,"libpng, zlib"
+0x001DC470,528,png_get_IHDR,pngget.c,"libpng, zlib"
+0x001DC680,200,png_get_oFFs,pngget.c,"libpng, zlib"
+0x001DC748,324,png_get_pCAL,pngget.c,"libpng, zlib"
+0x001DC88C,164,png_get_sCAL,pngget.c,"libpng, zlib"
+0x001DC930,240,png_get_pHYs,pngget.c,"libpng, zlib"
+0x001DCA20,156,png_get_PLTE,pngget.c,"libpng, zlib"
+0x001DCABC,136,png_get_sBIT,pngget.c,"libpng, zlib"
+0x001DCB44,184,png_get_text,pngget.c,"libpng, zlib"
+0x001DCBFC,136,png_get_tIME,pngget.c,"libpng, zlib"
+0x001DCC84,316,png_get_tRNS,pngget.c,"libpng, zlib"
+0x001DCDC0,104,png_get_unknown_chunks,pngget.c,"libpng, zlib"
+0x001DCE28,76,png_get_rgb_to_gray_status,pngget.c,"libpng, zlib"
+0x001DCE74,76,png_get_user_chunk_ptr,pngget.c,"libpng, zlib"
+0x001DCEC0,76,png_get_compression_buffer_size,pngget.c,"libpng, zlib"
+0x001DCF0C,76,png_get_asm_flags,pngget.c,"libpng, zlib"
+0x001DCF58,76,png_get_asm_flagmask,pngget.c,"libpng, zlib"
+0x001DCFA4,104,png_get_mmx_flagmask,pngget.c,"libpng, zlib"
+0x001DD00C,76,png_get_mmx_bitdepth_threshold,pngget.c,"libpng, zlib"
+0x001DD058,76,png_get_mmx_rowbytes_threshold,pngget.c,"libpng, zlib"
+0x001DD0A4,112,png_get_uint_32,pngrutil.c,"libpng, zlib"
+0x001DD114,112,png_get_int_32,pngrutil.c,"libpng, zlib"
+0x001DD184,76,png_get_uint_16,pngrutil.c,"libpng, zlib"
+0x001DD1D0,92,png_crc_read,pngrutil.c,"libpng, zlib"
+0x001DD22C,388,png_crc_finish,pngrutil.c,"libpng, zlib"
+0x001DD3B0,240,png_crc_error,pngrutil.c,"libpng, zlib"
+0x001DD4A0,1460,png_decompress_chunk,pngrutil.c,"libpng, zlib"
+0x001DDA54,620,png_handle_IHDR,pngrutil.c,"libpng, zlib"
+0x001DDCC0,816,png_handle_PLTE,pngrutil.c,"libpng, zlib"
+0x001DDFF0,192,png_handle_IEND,pngrutil.c,"libpng, zlib"
+0x001DE0B0,744,png_handle_gAMA,pngrutil.c,"libpng, zlib"
+0x001DE398,652,png_handle_sBIT,pngrutil.c,"libpng, zlib"
+0x001DE624,2464,png_handle_cHRM,pngrutil.c,"libpng, zlib"
+0x001DEFC4,1052,png_handle_sRGB,pngrutil.c,"libpng, zlib"
+0x001DF3E0,1040,png_handle_iCCP,pngrutil.c,"libpng, zlib"
+0x001DF7F0,1152,png_handle_sPLT,pngrutil.c,"libpng, zlib"
+0x001DFC70,980,png_handle_tRNS,pngrutil.c,"libpng, zlib"
+0x001E0044,972,png_handle_bKGD,pngrutil.c,"libpng, zlib"
+0x001E0410,580,png_handle_hIST,pngrutil.c,"libpng, zlib"
+0x001E0654,448,png_handle_pHYs,pngrutil.c,"libpng, zlib"
+0x001E0814,448,png_handle_oFFs,pngrutil.c,"libpng, zlib"
+0x001E09D4,1224,png_handle_pCAL,pngrutil.c,"libpng, zlib"
+0x001E0E9C,772,png_handle_sCAL,pngrutil.c,"libpng, zlib"
+0x001E11A0,432,png_handle_tIME,pngrutil.c,"libpng, zlib"
+0x001E1350,504,png_handle_tEXt,pngrutil.c,"libpng, zlib"
+0x001E1548,640,png_handle_zTXt,pngrutil.c,"libpng, zlib"
+0x001E17C8,624,png_handle_unknown,pngrutil.c,"libpng, zlib"
+0x001E1A38,444,png_check_chunk_name,pngrutil.c,"libpng, zlib"
+0x001E1BF4,1720,png_combine_row,pngrutil.c,"libpng, zlib"
+0x001E22AC,2540,png_do_read_interlace,pngrutil.c,"libpng, zlib"
+0x001E2C98,1360,png_read_filter_row,pngrutil.c,"libpng, zlib"
+0x001E31E8,1396,png_read_finish_row,pngrutil.c,"libpng, zlib"
+0x001E375C,1564,png_read_start_row,pngrutil.c,"libpng, zlib"
+0x001E3D78,124,png_read_data,pngrio.c,"libpng, zlib"
+0x001E3DF4,120,png_default_read_data,pngrio.c,"libpng, zlib"
+0x001E3E6C,184,png_set_read_fn,pngrio.c,"libpng, zlib"
+0x001E3F24,40,get_crc_table,crc32.c,"libpng, zlib"
+0x001E3F4C,792,crc32,crc32.c,"libpng, zlib"
+0x001E4264,204,inflateReset,inflate.c,"libpng, zlib"
+0x001E4330,188,inflateEnd,inflate.c,"libpng, zlib"
+0x001E43EC,576,inflateInit2_,inflate.c,"libpng, zlib"
+0x001E462C,76,inflateInit_,inflate.c,"libpng, zlib"
+0x001E4678,2348,inflate,inflate.c,"libpng, zlib"
+0x001E4FA4,320,inflateSetDictionary,inflate.c,"libpng, zlib"
+0x001E50E4,548,inflateSync,inflate.c,"libpng, zlib"
+0x001E5308,124,inflateSyncPoint,inflate.c,"libpng, zlib"
+0x001E5384,36,zlibVersion,zutil.c,"libpng, zlib"
+0x001E53A8,68,zError,zutil.c,"libpng, zlib"
+0x001E53EC,68,zcalloc,zutil.c,"libpng, zlib"
+0x001E5430,80,zcfree,zutil.c,"libpng, zlib"
+0x001E5480,308,inflate_blocks_reset,infblock.c,"libpng, zlib"
+0x001E55B4,392,inflate_blocks_new,infblock.c,"libpng, zlib"
+0x001E573C,7324,inflate_blocks,infblock.c,"libpng, zlib"
+0x001E73D8,164,inflate_blocks_free,infblock.c,"libpng, zlib"
+0x001E747C,108,inflate_set_dictionary,infblock.c,"libpng, zlib"
+0x001E74E8,52,inflate_blocks_sync_point,infblock.c,"libpng, zlib"
+0x001E751C,740,inflate_flush,infutil.c,"libpng, zlib"
+0x001E7800,1032,adler32,adler32.c,"libpng, zlib"
+0x001E7C08,172,inflate_codes_new,infcodes.c,"libpng, zlib"
+0x001E7CB4,5156,inflate_codes,infcodes.c,"libpng, zlib"
+0x001E90D8,76,inflate_codes_free,infcodes.c,"libpng, zlib"
+0x001E9124,2832,huft_build,inftrees.c,"libpng, zlib"
+0x001E9C34,316,inflate_trees_bits,inftrees.c,"libpng, zlib"
+0x001E9D70,692,inflate_trees_dynamic,inftrees.c,"libpng, zlib"
+0x001EA024,112,inflate_trees_fixed,inftrees.c,"libpng, zlib"
+0x001EA094,2764,inflate_fast,inffast.c,"libpng, zlib"
+0x001EAB60,136,png_set_bKGD,pngset.c,"libpng, zlib"
+0x001EABE8,776,png_set_cHRM,pngset.c,"libpng, zlib"
+0x001EAEF0,648,png_set_cHRM_fixed,pngset.c,"libpng, zlib"
+0x001EB178,248,png_set_gAMA,pngset.c,"libpng, zlib"
+0x001EB270,212,png_set_gAMA_fixed,pngset.c,"libpng, zlib"
+0x001EB344,364,png_set_hIST,pngset.c,"libpng, zlib"
+0x001EB4B0,1256,png_set_IHDR,pngset.c,"libpng, zlib"
+0x001EB998,144,png_set_oFFs,pngset.c,"libpng, zlib"
+0x001EBA28,628,png_set_pCAL,pngset.c,"libpng, zlib"
+0x001EBC9C,144,png_set_sCAL,pngset.c,"libpng, zlib"
+0x001EBD2C,144,png_set_pHYs,pngset.c,"libpng, zlib"
+0x001EBDBC,276,png_set_PLTE,pngset.c,"libpng, zlib"
+0x001EBED0,136,png_set_sBIT,pngset.c,"libpng, zlib"
+0x001EBF58,112,png_set_sRGB,pngset.c,"libpng, zlib"
+0x001EBFC8,572,png_set_sRGB_gAMA_and_cHRM,pngset.c,"libpng, zlib"
+0x001EC204,340,png_set_iCCP,pngset.c,"libpng, zlib"
+0x001EC358,1096,png_set_text,pngset.c,"libpng, zlib"
+0x001EC7A0,152,png_set_tIME,pngset.c,"libpng, zlib"
+0x001EC838,308,png_set_tRNS,pngset.c,"libpng, zlib"
+0x001EC96C,628,png_set_sPLT,pngset.c,"libpng, zlib"
+0x001ECBE0,552,png_set_unknown_chunks,pngset.c,"libpng, zlib"
+0x001ECE08,148,png_set_unknown_chunk_location,pngset.c,"libpng, zlib"
+0x001ECE9C,104,png_permit_empty_plte,pngset.c,"libpng, zlib"
+0x001ECF04,100,png_permit_mng_features,pngset.c,"libpng, zlib"
+0x001ECF68,632,png_set_keep_unknown_chunks,pngset.c,"libpng, zlib"
+0x001ED1E0,68,png_set_read_user_chunk_fn,pngset.c,"libpng, zlib"
+0x001ED224,192,png_set_rows,pngset.c,"libpng, zlib"
+0x001ED2E4,164,png_set_compression_buffer_size,pngset.c,"libpng, zlib"
+0x001ED388,100,png_set_invalid,pngset.c,"libpng, zlib"
+0x001ED3EC,208,png_set_asm_flags,pngset.c,"libpng, zlib"
+0x001ED4BC,72,png_set_mmx_thresholds,pngset.c,"libpng, zlib"
+0x001ED508,636,Rt2dBrushSetRGBA,,RenderWare
+0x001ED788,168,Rt2dBrushCreate,,RenderWare
+0x001ED830,52,Rt2dBrushDestroy,,RenderWare
+0x001ED868,268,Rt2dBrushSetUV,,RenderWare
+0x001ED978,72,Rt2dBrushSetTexture,,RenderWare
+0x001ED9C0,40,Rt2dBrushSetWidth,,RenderWare
+0x001ED9E8,32,Rt2dBrushGetWidth,,RenderWare
+0x001EDA08,48,_rt2dBrushOpen,,RenderWare
+0x001EDA38,48,_rt2dBrushClose,,RenderWare
+0x001EDA68,2764,Rt2dPathFill,,RenderWare
+0x001EE538,172,Rt2dCTMPush,,RenderWare
+0x001EE5E8,120,Rt2dCTMSetIdentity,,RenderWare
+0x001EE660,616,_rt2dCTMGet,,RenderWare
+0x001EE8C8,632,Rt2dDeviceSetMetric,,RenderWare
+0x001EEB40,288,Rt2dDeviceGetClippath,,RenderWare
+0x001EEC60,316,Rt2dVisible,,RenderWare
+0x001EEDA0,228,Rt2dOpen,,RenderWare
+0x001EEE88,168,_rt2dGstateClose,,RenderWare
+0x001EEF30,104,Rt2dCTMRead,,RenderWare
+0x001EEF98,92,Rt2dCTMPop,,RenderWare
+0x001EEFF8,96,Rt2dCTMScale,,RenderWare
+0x001EF058,88,Rt2dCTMTranslate,,RenderWare
+0x001EF0B0,96,Rt2dCTMRotate,,RenderWare
+0x001EF110,28,Rt2dViewSetScale,,RenderWare
+0x001EF130,28,Rt2dViewSetOffset,,RenderWare
+0x001EF150,32,Rt2dViewGetScale,,RenderWare
+0x001EF170,32,Rt2dViewGetOffset,,RenderWare
+0x001EF190,188,Rt2dDeviceSetCamera,,RenderWare
+0x001EF250,344,Rt2dDeviceGetStep,,RenderWare
+0x001EF3A8,48,Rt2dDeviceGetMetric,,RenderWare
+0x001EF3D8,52,Rt2dDeviceSetFlat,,RenderWare
+0x001EF410,52,Rt2dDeviceSetLayerDepth,,RenderWare
+0x001EF448,60,Rt2dClose,,RenderWare
+0x001EF488,36,_rt2dCTMGetInverse,,RenderWare
+0x001EF4B0,156,_rt2dCTMGetWinding,,RenderWare
+0x001EF550,164,_rt2dGetTolerance,,RenderWare
+0x001EF5F8,140,_rt2dGstateOpen,,RenderWare
+0x001EF688,376,_rt2dSubPathCopy,,RenderWare
+0x001EF800,464,Rt2dPathRect,,RenderWare
+0x001EF9D0,1148,Rt2dPathRoundRect,,RenderWare
+0x001EFE50,840,Rt2dPathOval,,RenderWare
+0x001F0198,236,_rt2dIsFlat,,RenderWare
+0x001F0288,288,_rt2dBisect,,RenderWare
+0x001F03A8,592,_rt2dSubPathFlatten,,RenderWare
+0x001F05F8,304,_rt2dSubPathExtendBBox,,RenderWare
+0x001F0728,548,_rt2dSubPathInset,,RenderWare
+0x001F0950,92,Rt2dPathCreate,,RenderWare
+0x001F09B0,84,Rt2dPathDestroy,,RenderWare
+0x001F0A08,76,Rt2dPathEmpty,,RenderWare
+0x001F0A58,156,Rt2dPathCopy,,RenderWare
+0x001F0AF8,76,Rt2dPathInset,,RenderWare
+0x001F0B48,156,Rt2dPathMoveto,,RenderWare
+0x001F0BE8,92,Rt2dPathLineto,,RenderWare
+0x001F0C48,152,Rt2dPathRLineto,,RenderWare
+0x001F0CE0,204,Rt2dPathCurveto,,RenderWare
+0x001F0DB0,296,Rt2dPathRCurveto,,RenderWare
+0x001F0ED8,212,Rt2dPathClose,,RenderWare
+0x001F0FB0,208,Rt2dPathFlatten,,RenderWare
+0x001F1080,148,Rt2dPathGetBBox,,RenderWare
+0x001F1118,96,_rt2dScratchPath,,RenderWare
+0x001F1178,200,_rt2dFlatSubPathExtendBBox,,RenderWare
+0x001F1240,100,_rt2dPathOptimize,,RenderWare
+0x001F12A8,96,_rt2dPathClose,,RenderWare
+0x001F1308,124,_rt2dPathOpen,,RenderWare
+0x001F1388,172,_rt2dFlatten,,RenderWare
+0x001F1438,3340,Rt2dPathStroke,,RenderWare
+0x001F2148,1588,Rt2dFontShow,,RenderWare
+0x001F2780,552,Rt2dFontFlow,,RenderWare
+0x001F29A8,760,_rt2dFontReadMetrics1,,RenderWare
+0x001F2CA0,1028,_rt2dFontReadMetrics2,,RenderWare
+0x001F30A8,684,_rt2dFontReadMetrics3,,RenderWare
+0x001F3358,696,Rt2dFontRead,,RenderWare
+0x001F3610,152,_rt2dFontOpen,,RenderWare
+0x001F36A8,72,Rt2dFontSetPath,,RenderWare
+0x001F36F0,180,Rt2dFontDestroy,,RenderWare
+0x001F37A8,84,Rt2dFontGetHeight,,RenderWare
+0x001F3800,28,Rt2dFontSetIntergapSpacing,,RenderWare
+0x001F3820,92,Rt2dFontGetStringWidth,,RenderWare
+0x001F3880,48,_rt2dFontClose,,RenderWare
+0x001F38B0,236,RwBBoxCalculate,,RenderWare
+0x001F39A0,64,RwBBoxInitialize,,RenderWare
+0x001F39E0,160,RwBBoxAddPoint,,RenderWare
+0x001F3A80,144,RwBBoxContainsPoint,,RenderWare
+0x001F3B10,68,ChunkIsComplex,,RenderWare
+0x001F3B58,304,RwStreamFindChunk,,RenderWare
+0x001F3C88,64,rwStreamWriteVersionedChunkHeader,,RenderWare
+0x001F3CC8,208,RwStreamWriteReal,,RenderWare
+0x001F3D98,184,RwStreamWriteInt,,RenderWare
+0x001F3E50,124,RwStreamReadReal,,RenderWare
+0x001F3ED0,92,RwStreamReadInt,,RenderWare
+0x001F3F30,40,RwMemLittleEndian,,RenderWare
+0x001F3F58,40,RwMemNative,,RenderWare
+0x001F3F80,40,RwMemRealToFloat32,,RenderWare
+0x001F3FA8,40,RwMemFloat32ToReal,,RenderWare
+0x001F3FD0,216,RwStreamReadChunkHeaderInfo,,RenderWare
+0x001F40A8,140,rwStreamReadChunkHeader,,RenderWare
+0x001F4138,688,rwFrameListStreamWrite,,RenderWare
+0x001F43E8,800,rwFrameListStreamRead,,RenderWare
+0x001F4708,56,RwFrameRegisterPluginStream,,RenderWare
+0x001F4740,216,rwFrameListInitialize,,RenderWare
+0x001F4818,64,rwFrameListFindFrame,,RenderWare
+0x001F4858,60,rwFrameListDeinitialize,,RenderWare
+0x001F4898,136,rwFrameListStreamGetSize,,RenderWare
+0x001F4920,88,rwFrameListMakeBreadthFirst,,RenderWare
+0x001F4978,304,_rwUnicodeStringStreamRead,,RenderWare
+0x001F4AA8,508,rwStringStreamFindAndRead,,RenderWare
+0x001F4CA8,560,RwTextureStreamWrite,,RenderWare
+0x001F4ED8,548,RwTextureStreamRead,,RenderWare
+0x001F5100,328,RwTexDictionaryStreamWrite,,RenderWare
+0x001F5248,644,RwTexDictionaryStreamRead,,RenderWare
+0x001F54D0,40,rwStringDestroy,,RenderWare
+0x001F54F8,56,rwStringStreamGetSize,,RenderWare
+0x001F5530,152,rwStringStreamWrite,,RenderWare
+0x001F55C8,56,RwTextureRegisterPluginStream,,RenderWare
+0x001F5600,164,RwTextureStreamGetSize,,RenderWare
+0x001F56A8,208,RwTextureChunkInfoRead,,RenderWare
+0x001F5778,56,RwTexDictionaryRegisterPluginStream,,RenderWare
+0x001F57B0,116,RwTexDictionaryStreamGetSize,,RenderWare
+0x001F5828,140,addNativeTextureSize,,RenderWare
+0x001F58B8,20,countTexturesInDictionary,,RenderWare
+0x001F58D0,232,writeNativeTexture,,RenderWare
+0x001F59B8,40,destroyTexture,,RenderWare
+0x001F59E0,1944,rwCameraBuildPerspClipPlanes,,RenderWare
+0x001F6178,468,rwCameraBuildPerspViewMatrix,,RenderWare
+0x001F6350,936,rwCameraBuildParallelClipPlanes,,RenderWare
+0x001F66F8,464,rwCameraBuildParallelViewMatrix,,RenderWare
+0x001F68C8,204,RwCameraSetNearClipPlane,,RenderWare
+0x001F6998,204,RwCameraSetFarClipPlane,,RenderWare
+0x001F6A68,216,rwCameraBeginUpdate,,RenderWare
+0x001F6B40,292,RwCameraSetProjection,,RenderWare
+0x001F6C68,328,RwCameraCreate,,RenderWare
+0x001F6DB0,392,RwCameraClone,,RenderWare
+0x001F6F38,32,RwCameraBeginUpdate,,RenderWare
+0x001F6F58,32,RwCameraEndUpdate,,RenderWare
+0x001F6F78,20,RwCameraGetCurrentCamera,,RenderWare
+0x001F6F90,52,RwCameraClear,,RenderWare
+0x001F6FC8,48,RwCameraShowRaster,,RenderWare
+0x001F6FF8,16,RwCameraGetState,,RenderWare
+0x001F7008,88,RwCameraDestroy,,RenderWare
+0x001F7060,40,RwCameraSetFrame,,RenderWare
+0x001F7088,16,RwCameraGetFrame,,RenderWare
+0x001F7098,32,RwCameraSetRaster,,RenderWare
+0x001F70B8,16,RwCameraGetRaster,,RenderWare
+0x001F70C8,32,RwCameraSetZRaster,,RenderWare
+0x001F70E8,16,RwCameraGetZRaster,,RenderWare
+0x001F70F8,84,RwCameraSetViewOffset,,RenderWare
+0x001F7150,16,RwCameraGetViewOffset,,RenderWare
+0x001F7160,112,RwCameraSetViewWindow,,RenderWare
+0x001F71D0,16,RwCameraGetViewWindow,,RenderWare
+0x001F71E0,16,RwCameraGetProjection,,RenderWare
+0x001F71F0,16,RwCameraGetViewMatrix,,RenderWare
+0x001F7200,16,RwCameraGetNearClipPlane,,RenderWare
+0x001F7210,16,RwCameraGetFarClipPlane,,RenderWare
+0x001F7220,32,RwCameraSetFogDistance,,RenderWare
+0x001F7240,16,RwCameraGetFogDistance,,RenderWare
+0x001F7250,68,RwCameraRegisterPlugin,,RenderWare
+0x001F7298,36,RwCameraGetPluginOffset,,RenderWare
+0x001F72C0,16,RwCameraValidatePlugins,,RenderWare
+0x001F72D0,136,RwCameraFrustumTestSphere,,RenderWare
+0x001F7358,104,_rwCameraClose,,RenderWare
+0x001F73C0,104,_rwCameraOpen,,RenderWare
+0x001F7428,148,rwCameraSync,,RenderWare
+0x001F74C0,88,rwCameraEndUpdate,,RenderWare
+0x001F7518,580,rwCorePluginAttach,,RenderWare
+0x001F7760,168,RwEngineGetSubSystemInfo,,RenderWare
+0x001F7808,192,RwEngineSetFocus,,RenderWare
+0x001F78C8,252,RwEngineStart,,RenderWare
+0x001F79C8,176,RwEngineStop,,RenderWare
+0x001F7A78,288,engineOpen,,RenderWare
+0x001F7B98,136,RwEngineClose,,RenderWare
+0x001F7C20,8,RwEngineGetVersion,,RenderWare
+0x001F7C28,184,RwEngineInit,,RenderWare
+0x001F7CE0,60,RwEngineRegisterPlugin,,RenderWare
+0x001F7D20,36,RwEngineGetPluginOffset,,RenderWare
+0x001F7D48,84,RwEngineOpen,,RenderWare
+0x001F7DA0,56,RwEngineTerm,,RenderWare
+0x001F7DD8,76,RwEngineGetNumSubSystems,,RenderWare
+0x001F7E28,64,RwEngineGetCurrentSubSystem,,RenderWare
+0x001F7E68,112,RwEngineSetSubSystem,,RenderWare
+0x001F7ED8,104,RwEngineGetNumVideoModes,,RenderWare
+0x001F7F40,112,RwEngineGetVideoModeInfo,,RenderWare
+0x001F7FB0,104,RwEngineGetCurrentVideoMode,,RenderWare
+0x001F8018,92,RwEngineSetVideoMode,,RenderWare
+0x001F8078,104,RwEngineGetTextureMemorySize,,RenderWare
+0x001F80E0,104,RwEngineGetMaxTextureSize,,RenderWare
+0x001F8148,20,RwEngineGetMetrics,,RenderWare
+0x001F8160,240,_rwDeviceSystemRequest,,RenderWare
+0x001F8250,8,rwGetNumEngineInstances,,RenderWare
+0x001F8258,60,_rwerror,,RenderWare
+0x001F8298,48,_rwErrorOpen,,RenderWare
+0x001F82C8,20,_rwErrorClose,,RenderWare
+0x001F82E0,60,RwErrorGet,,RenderWare
+0x001F8320,96,RwErrorSet,,RenderWare
+0x001F8380,340,rwFrameCloneRecurse,,RenderWare
+0x001F84D8,232,RwFrameCloneHierarchy,,RenderWare
+0x001F85C0,224,RwFrameCreate,,RenderWare
+0x001F86A0,196,RwFrameDestroy,,RenderWare
+0x001F8768,296,RwFrameAddChild,,RenderWare
+0x001F8890,488,RwFrameRemoveChild,,RenderWare
+0x001F8A78,196,RwFrameSetIdentity,,RenderWare
+0x001F8B40,120,RwFrameForAllObjects,,RenderWare
+0x001F8BB8,136,RwFrameTranslate,,RenderWare
+0x001F8C40,136,RwFrameRotate,,RenderWare
+0x001F8CC8,136,RwFrameScale,,RenderWare
+0x001F8D50,136,RwFrameTransform,,RenderWare
+0x001F8DD8,140,RwFrameOrthoNormalize,,RenderWare
+0x001F8E68,80,RwFrameDestroyHierarchy,,RenderWare
+0x001F8EB8,108,RwFrameForAllChildren,,RenderWare
+0x001F8F28,16,RwFrameGetParent,,RenderWare
+0x001F8F38,16,RwFrameGetRoot,,RenderWare
+0x001F8F48,64,RwFrameGetLTM,,RenderWare
+0x001F8F88,16,RwFrameGetMatrix,,RenderWare
+0x001F8F98,96,RwFrameUpdateObjects,,RenderWare
+0x001F8FF8,28,RwFrameDirty,,RenderWare
+0x001F9018,76,RwFrameCount,,RenderWare
+0x001F9068,16,RwFrameGetState,,RenderWare
+0x001F9078,68,RwFrameRegisterPlugin,,RenderWare
+0x001F90C0,36,RwFrameGetPluginOffset,,RenderWare
+0x001F90E8,16,RwFrameValidatePlugins,,RenderWare
+0x001F90F8,64,rwFrameCloneAndLinkClones,,RenderWare
+0x001F9138,184,rwFramePurgeClone,,RenderWare
+0x001F91F0,104,_rwFrameClose,,RenderWare
+0x001F9258,116,_rwFrameOpen,,RenderWare
+0x001F92D0,96,rwSetHierarchyRoot,,RenderWare
+0x001F9330,76,rwFrameDestroyRecurse,,RenderWare
+0x001F9380,136,_rwFileSystemOpen,,RenderWare
+0x001F9408,8,_rwFileSystemClose,,RenderWare
+0x001F9410,12,RwOsGetFileInterface,,RenderWare
+0x001F9420,88,rwfexist,,RenderWare
+0x001F9478,284,_rwImageOpen,,RenderWare
+0x001F9598,296,_rwImageClose,,RenderWare
+0x001F96C0,300,RwImageAllocatePixels,,RenderWare
+0x001F97F0,488,rwImageConvertDepth,,RenderWare
+0x001F99D8,268,RwImageCopy,,RenderWare
+0x001F9AE8,284,RwImageMakeMask,,RenderWare
+0x001F9C08,988,RwImageApplyMask,,RenderWare
+0x001F9FE8,224,RwImageSetPath,,RenderWare
+0x001FA0C8,740,rwImagePathForAllFullNames,,RenderWare
+0x001FA3B0,292,RwImageRead,,RenderWare
+0x001FA4D8,388,RwImageRegisterImageFormat,,RenderWare
+0x001FA660,220,RwImageWrite,,RenderWare
+0x001FA740,548,RwImageReadMaskedImage,,RenderWare
+0x001FA968,484,RwImageGammaCorrect,,RenderWare
+0x001FAB50,440,RwImageStreamRead,,RenderWare
+0x001FAD08,264,RwImageStreamWrite,,RenderWare
+0x001FAE10,16,RwImageGetState,,RenderWare
+0x001FAE20,152,RwImageCreate,,RenderWare
+0x001FAEB8,104,RwImageDestroy,,RenderWare
+0x001FAF20,152,RwImageFreePixels,,RenderWare
+0x001FAFB8,32,RwImageGetPath,,RenderWare
+0x001FAFD8,32,RwImageSetStride,,RenderWare
+0x001FAFF8,32,RwImageSetPixels,,RenderWare
+0x001FB018,32,RwImageSetPalette,,RenderWare
+0x001FB038,16,RwImageGetWidth,,RenderWare
+0x001FB048,16,RwImageGetHeight,,RenderWare
+0x001FB058,16,RwImageGetDepth,,RenderWare
+0x001FB068,16,RwImageGetStride,,RenderWare
+0x001FB078,16,RwImageGetPixels,,RenderWare
+0x001FB088,16,RwImageGetPalette,,RenderWare
+0x001FB098,48,RwRGBAToPixel,,RenderWare
+0x001FB0C8,56,RwRGBASetFromPixel,,RenderWare
+0x001FB100,276,RwImageSetGamma,,RenderWare
+0x001FB218,32,RwImageGetGamma,,RenderWare
+0x001FB238,96,RwRGBAGammaCorrect,,RenderWare
+0x001FB298,68,RwImageRegisterPlugin,,RenderWare
+0x001FB2E0,36,RwImageGetPluginOffset,,RenderWare
+0x001FB308,16,RwImageValidatePlugins,,RenderWare
+0x001FB318,48,RwImageFindFileType,,RenderWare
+0x001FB348,60,RwImageStreamGetSize,,RenderWare
+0x001FB388,116,_rwImageGammaCorrectArrayOfRGBA,,RenderWare
+0x001FB400,116,_rwImageGammaUnCorrectArrayOfRGBA,,RenderWare
+0x001FB478,96,_tryToReadTheImage,,RenderWare
+0x001FB4D8,228,_tryToFindExtender,,RenderWare
+0x001FB5C0,1180,rwImageSetSpan,,RenderWare
+0x001FBA60,1824,RwImageReadRAS,,RenderWare
+0x001FC180,372,rwImageWriteRAS4or8,,RenderWare
+0x001FC2F8,852,RwImageWriteRAS,,RenderWare
+0x001FC650,1680,RwImageReadBMP,,RenderWare
+0x001FCCE0,432,BMPwritefileheader,,RenderWare
+0x001FCE90,488,BMPwriteinfoheader,,RenderWare
+0x001FD078,484,BMPwriterow,,RenderWare
+0x001FD260,264,BMPEncode,,RenderWare
+0x001FD368,112,RwImageWriteBMP,,RenderWare
+0x001FD3D8,12,RwIm2DGetNearScreenZ,,RenderWare
+0x001FD3E8,12,RwIm2DGetFarScreenZ,,RenderWare
+0x001FD3F8,36,RwRenderStateGet,,RenderWare
+0x001FD420,88,RwRenderStateSet,,RenderWare
+0x001FD478,36,RwIm2DRenderLine,,RenderWare
+0x001FD4A0,36,RwIm2DRenderTriangle,,RenderWare
+0x001FD4C8,36,RwIm2DRenderPrimitive,,RenderWare
+0x001FD4F0,36,RwIm2DRenderIndexedPrimitive,,RenderWare
+0x001FD518,276,RwRGBAGetRasterPixel,,RenderWare
+0x001FD630,192,RwRasterRead,,RenderWare
+0x001FD6F0,212,RwRasterReadMaskedRaster,,RenderWare
+0x001FD7C8,100,RwImageSetFromRaster,,RenderWare
+0x001FD830,100,RwRasterSetFromImage,,RenderWare
+0x001FD898,160,RwImageFindRasterFormat,,RenderWare
+0x001FD938,260,rwSListGetNewEntry,,RenderWare
+0x001FDA40,236,rwSListCreate,,RenderWare
+0x001FDB30,104,rwSListDestroy,,RenderWare
+0x001FDB98,40,rwSListDestroyArray,,RenderWare
+0x001FDBC0,84,rwSListDestroyEndEntries,,RenderWare
+0x001FDC18,200,rwSListDestroyEntry,,RenderWare
+0x001FDCE0,16,rwSListEmpty,,RenderWare
+0x001FDCF0,32,rwSListGetArray,,RenderWare
+0x001FDD10,108,rwSListGetEntry,,RenderWare
+0x001FDD80,16,rwSListGetNumEntries,,RenderWare
+0x001FDD90,16,rwSListReleaseArray,,RenderWare
+0x001FDDA0,168,rwSListToArray,,RenderWare
+0x001FDE48,604,_rwMatrixMultiply,,RenderWare
+0x001FE0A8,356,RwMatrixMultiply,,RenderWare
+0x001FE210,800,_rwMatrixOrthoNormalize,,RenderWare
+0x001FE530,556,RwMatrixRotateOneMinusCosineSine,,RenderWare
+0x001FE760,632,rwMatrixInvertGeneric,,RenderWare
+0x001FE9D8,444,RwMatrixInvert,,RenderWare
+0x001FEB98,584,RwMatrixScale,,RenderWare
+0x001FEDE0,448,RwMatrixTranslate,,RenderWare
+0x001FEFA0,324,RwMatrixTransform,,RenderWare
+0x001FF0E8,300,_rwMatrixQueryRotateDegenerateUnitAxis,,RenderWare
+0x001FF218,736,_rwMatrixQueryRotate,,RenderWare
+0x001FF4F8,52,RwMatrixDestroy,,RenderWare
+0x001FF530,132,RwMatrixCreate,,RenderWare
+0x001FF5B8,16,RwMatrixGetState,,RenderWare
+0x001FF5C8,28,RwMatrixOrthoNormalize,,RenderWare
+0x001FF5E8,132,RwMatrixRotate,,RenderWare
+0x001FF670,28,RwMatrixQueryRotate,,RenderWare
+0x001FF690,48,RwMatrixUpdate,,RenderWare
+0x001FF6C0,124,rwMatrixDeterminant,,RenderWare
+0x001FF740,168,rwMatrixNormalError,,RenderWare
+0x001FF7E8,148,rwMatrixOrthogonalError,,RenderWare
+0x001FF880,176,rwMatrixIdentityError,,RenderWare
+0x001FF930,28,rwMatrixSetOptimizations,,RenderWare
+0x001FF950,44,rwMatrixSetMultFn,,RenderWare
+0x001FF980,120,_rwMatrixOpen,,RenderWare
+0x001FF9F8,104,_rwMatrixClose,,RenderWare
+0x001FFA60,396,RwFreeListAlloc,,RenderWare
+0x001FFBF0,648,RwFreeListPurge,,RenderWare
+0x001FFE78,12,RwOsGetMemoryInterface,,RenderWare
+0x001FFE88,336,RwFreeListCreate,,RenderWare
+0x001FFFD8,172,RwFreeListDestroy,,RenderWare
+0x00200088,32,RwFreeListFree,,RenderWare
+0x002000A8,252,RwFreeListForAllUsed,,RenderWare
+0x002001A8,96,RwFreeListPurgeAllFreeLists,,RenderWare
+0x00200208,8,_rwMemoryClose,,RenderWare
+0x00200210,128,_rwMemoryOpen,,RenderWare
+0x00200290,76,rwFakeCalloc,,RenderWare
+0x002002E0,16,_rwFreeListPurgeSort,,RenderWare
+0x002002F0,192,_rwRasterOpen,,RenderWare
+0x002003B0,288,RwRasterSubRaster,,RenderWare
+0x002004D0,168,RwRasterPushContext,,RenderWare
+0x00200578,144,RwRasterPopContext,,RenderWare
+0x00200608,240,RwRasterCreate,,RenderWare
+0x002006F8,108,RwRasterDestroy,,RenderWare
+0x00200768,16,RwRasterGetState,,RenderWare
+0x00200778,16,RwRasterGetWidth,,RenderWare
+0x00200788,16,RwRasterGetHeight,,RenderWare
+0x00200798,16,RwRasterGetStride,,RenderWare
+0x002007A8,16,RwRasterGetDepth,,RenderWare
+0x002007B8,20,RwRasterGetFormat,,RenderWare
+0x002007D0,16,RwRasterGetParent,,RenderWare
+0x002007E0,120,RwRasterRenderFast,,RenderWare
+0x00200858,120,RwRasterRender,,RenderWare
+0x002008D0,112,RwRasterRenderScaled,,RenderWare
+0x00200940,92,RwRasterGetCurrentContext,,RenderWare
+0x002009A0,108,RwRasterClear,,RenderWare
+0x00200A10,108,RwRasterClearRect,,RenderWare
+0x00200A80,92,RwRasterShowRaster,,RenderWare
+0x00200AE0,56,RwRasterLock,,RenderWare
+0x00200B18,60,RwRasterUnlock,,RenderWare
+0x00200B58,56,RwRasterLockPalette,,RenderWare
+0x00200B90,60,RwRasterUnlockPalette,,RenderWare
+0x00200BD0,68,RwRasterRegisterPlugin,,RenderWare
+0x00200C18,36,RwRasterGetPluginOffset,,RenderWare
+0x00200C40,16,RwRasterValidatePlugins,,RenderWare
+0x00200C50,104,_rwRasterClose,,RenderWare
+0x00200CB8,540,RwResourcesAllocateResEntry,,RenderWare
+0x00200ED8,376,RwResourcesSetArenaSize,,RenderWare
+0x00201050,264,RwResourcesEmptyArena,,RenderWare
+0x00201158,32,RwResourcesGetArenaSize,,RenderWare
+0x00201178,68,RwResourcesGetArenaUsage,,RenderWare
+0x002011C0,132,RwResourcesFreeResEntry,,RenderWare
+0x00201248,132,rwResourcesPurge,,RenderWare
+0x002012D0,84,RwResourcesUseResEntry,,RenderWare
+0x00201328,84,_rwResourcesOpen,,RenderWare
+0x00201380,52,_rwResourcesClose,,RenderWare
+0x002013B8,652,RwStreamOpen,,RenderWare
+0x00201648,356,RwStreamClose,,RenderWare
+0x002017B0,444,RwStreamRead,,RenderWare
+0x00201970,520,RwStreamWrite,,RenderWare
+0x00201B78,316,RwStreamSkip,,RenderWare
+0x00201CB8,100,_rwStreamModuleOpen,,RenderWare
+0x00201D20,84,_rwStreamModuleClose,,RenderWare
+0x00201D78,336,rwFrameSyncDirty,,RenderWare
+0x00201EC8,216,_rwFrameSyncHierarchyLTM,,RenderWare
+0x00201FA0,48,_rwSyncObject,,RenderWare
+0x00201FD0,144,_rwFrameSyncHierarchyRecurse,,RenderWare
+0x00202060,124,_rwFrameSyncHierarchyLTMRecurse,,RenderWare
+0x002020E0,272,_rwTextureOpen,,RenderWare
+0x002021F0,284,_rwTextureClose,,RenderWare
+0x00202310,172,RwTexDictionaryCreate,,RenderWare
+0x002023C0,152,RwTexDictionaryDestroy,,RenderWare
+0x00202458,212,RwTextureDestroy,,RenderWare
+0x00202530,216,RwTexDictionaryFindNamedTexture,,RenderWare
+0x00202608,444,RwTextureRead,,RenderWare
+0x002027C8,1468,_rwTextureDefaultRead,,RenderWare
+0x00202D88,36,RwTextureSetAutoMipMapState,,RenderWare
+0x00202DB0,32,RwTextureGetAutoMipMapState,,RenderWare
+0x00202DD0,32,RwTextureGetReadCallBack,,RenderWare
+0x00202DF0,36,RwTextureSetReadCallBack,,RenderWare
+0x00202E18,16,RwTextureGetName,,RenderWare
+0x00202E28,16,RwTextureGetMaskName,,RenderWare
+0x00202E38,208,RwTextureSetName,,RenderWare
+0x00202F08,208,RwTextureSetMaskName,,RenderWare
+0x00202FD8,16,RwTextureGetState,,RenderWare
+0x00202FE8,16,RwTexDictionaryGetState,,RenderWare
+0x00202FF8,132,RwTextureCreate,,RenderWare
+0x00203080,28,RwTextureAddRef,,RenderWare
+0x002030A0,128,RwTextureSetRaster,,RenderWare
+0x00203120,16,RwTextureGetRaster,,RenderWare
+0x00203130,32,RwTextureSetFilterMode,,RenderWare
+0x00203150,16,RwTextureGetFilterMode,,RenderWare
+0x00203160,32,RwTextureSetAddressing,,RenderWare
+0x00203180,16,RwTextureGetAddressing,,RenderWare
+0x00203190,112,RwTexDictionaryAddTexture,,RenderWare
+0x00203200,80,RwTexDictionaryRemoveTexture,,RenderWare
+0x00203250,32,RwTexDictionaryGetCurrent,,RenderWare
+0x00203270,36,RwTexDictionarySetCurrent,,RenderWare
+0x00203298,16,RwTextureGetDictionary,,RenderWare
+0x002032A8,112,RwTexDictionaryForAllTextures,,RenderWare
+0x00203318,68,RwTextureRegisterPlugin,,RenderWare
+0x00203360,68,RwTexDictionaryRegisterPlugin,,RenderWare
+0x002033A8,36,RwTextureGetPluginOffset,,RenderWare
+0x002033D0,36,RwTexDictionaryGetPluginOffset,,RenderWare
+0x002033F8,16,RwTextureValidatePlugins,,RenderWare
+0x00203408,16,RwTexDictionaryValidatePlugins,,RenderWare
+0x00203418,84,_rwTexDictReallyDestroyTexture,,RenderWare
+0x00203470,324,rwPluginRegistryReadDataChunks,,RenderWare
+0x002035B8,64,rwPluginRegistryAddPluginStream,,RenderWare
+0x002035F8,300,rwPluginRegistryWriteDataChunks,,RenderWare
+0x00203728,160,rwPluginRegistrySkipDataChunks,,RenderWare
+0x002037C8,116,rwPluginRegistryGetSize,,RenderWare
+0x00203840,44,rwDestroyEntry,,RenderWare
+0x00203870,48,_rwPluginRegistryOpen,,RenderWare
+0x002038A0,60,_rwPluginRegistryClose,,RenderWare
+0x002038E0,412,rwPluginRegistryAddPlugin,,RenderWare
+0x00203A80,48,rwPluginRegistryGetPluginOffset,,RenderWare
+0x00203AB0,152,rwPluginRegistryInitObject,,RenderWare
+0x00203B48,96,rwPluginRegistryDeInitObject,,RenderWare
+0x00203BA8,112,rwPluginRegistryCopyObject,,RenderWare
+0x00203C18,8,_rwPluginDefaultConstructor,,RenderWare
+0x00203C20,8,_rwPluginDefaultDestructor,,RenderWare
+0x00203C28,8,_rwPluginDefaultCopy,,RenderWare
+0x00203C30,96,rwObjectHasFrameSetFrame,,RenderWare
+0x00203C90,48,rwObjectHasFrameReleaseFrame,,RenderWare
+0x00203CC0,348,_rwSqrtTableCreate,,RenderWare
+0x00203E20,420,_rwInvSqrtTableCreate,,RenderWare
+0x00203FC8,304,RwV2dNormalize,,RenderWare
+0x002040F8,200,RwV3dNormalize,,RenderWare
+0x002041C0,56,RwV3dLength,,RenderWare
+0x002041F8,68,RwV2dLength,,RenderWare
+0x00204240,48,RwV3dTransformPoints,,RenderWare
+0x00204270,48,RwV3dTransformVectors,,RenderWare
+0x002042A0,84,_rwSqrt,,RenderWare
+0x002042F8,88,_rwInvSqrt,,RenderWare
+0x00204350,116,_rwV3dNormalize,,RenderWare
+0x002043C8,120,_rwVectorOpen,,RenderWare
+0x00204440,152,_rwVectorClose,,RenderWare
+0x002044D8,56,rwVectorSetMultFn,,RenderWare
+0x00204510,184,_rwVectorMultPoint,,RenderWare
+0x002045C8,160,_rwVectorMultVector,,RenderWare
+0x00204668,240,_rwStringOpen,,RenderWare
+0x00204758,8,_rwStringClose,,RenderWare
+0x00204760,112,_rwStrICmp,,RenderWare
+0x002047D0,68,_rwStrUpr,,RenderWare
+0x00204818,68,_rwStrLwr,,RenderWare
+0x00204860,52,_rwStrChr,,RenderWare
+0x00204898,44,_rwStrRChr,,RenderWare
+0x002048C8,168,RwRenderPipelineCreate,,RenderWare
+0x00204970,52,RwRenderPipelineDestroy,,RenderWare
+0x002049A8,88,RwRenderPipelinePushContext,,RenderWare
+0x00204A00,224,RwRenderPipelineExecute,,RenderWare
+0x00204AE0,100,RwRenderPipelinePopContext,,RenderWare
+0x00204B48,128,_rwRenderPipelineOpen,,RenderWare
+0x00204BC8,104,_rwRenderPipelineClose,,RenderWare
+0x00204C30,40,rwRenderPipelineGetCurrent,,RenderWare
+0x00204C58,28,rwRenderPipeSetContextFns,,RenderWare
+0x00204C78,40,rwPipeAttach,,RenderWare
+0x00204CA0,48,rwPipeInitForCamera,,RenderWare
+0x00204CD0,52,rwPipeSetupIm3DPipe,,RenderWare
+0x00204D08,8,nullPushContextFunction,,RenderWare
+0x00204D10,8,nullPopContextFunction,,RenderWare
+0x00204D18,8,_rwPipeNULLInstance,,RenderWare
+0x00204D20,8,_rwPipeNULLLight,,RenderWare
+0x00204D28,8,_rwPipeNULLApplyLight,,RenderWare
+0x00204D30,8,_rwPipeNULLPipeStage,,RenderWare
+0x00204D38,100,_rwIm3DOpen,,RenderWare
+0x00204DA0,104,_rwIm3DClose,,RenderWare
+0x00204E08,128,RwIm3DTransform,,RenderWare
+0x00204E88,32,RwIm3DEnd,,RenderWare
+0x00204EA8,32,RwIm3DGetRenderPipeline,,RenderWare
+0x00204EC8,76,RwIm3DRenderLine,,RenderWare
+0x00204F18,92,RwIm3DRenderTriangle,,RenderWare
+0x00204F78,60,RwIm3DRenderPrimitive,,RenderWare
+0x00204FB8,92,RwIm3DRenderIndexedPrimitive,,RenderWare
+0x00205018,72,init_config_system,,RenderWare
+0x00205060,2804,_rwSkySetRenderState,,RenderWare
+0x00205B58,636,_rwSkyGetRenderState,,RenderWare
+0x00205DD8,2328,_rwSkyCameraBeginUpdate,,RenderWare
+0x002066F0,936,_rwSkyCameraClear,,RenderWare
+0x00206A98,908,_rwSkyGetRasterFormat,,RenderWare
+0x00206E28,2928,_rwSkyRasterCreate,,RenderWare
+0x00207998,660,_rwSkyRasterSubRaster,,RenderWare
+0x00207C30,312,_rwSkyRasterDestroy,,RenderWare
+0x00207D68,704,_rwSkyRasterLock,,RenderWare
+0x00208028,340,writeTEXToStream,,RenderWare
+0x00208180,436,readTEXFromStream,,RenderWare
+0x00208338,296,_rwSkyNativeTextureWrite,,RenderWare
+0x00208460,440,_rwSkyNativeTextureRead,,RenderWare
+0x00208618,304,setInitialRenderState,,RenderWare
+0x00208748,2656,_rwSkySystem,,RenderWare
+0x002091A8,28,_rwSkyFindMSB,,RenderWare
+0x002091C8,12,_rwDeviceGetHandle,,RenderWare
+0x002091D8,88,RpSkySelectDeepZBuffer,,RenderWare
+0x00209230,72,RpSkySelectTrueTSClipper,,RenderWare
+0x00209278,100,RpSkyTextureSetDefaultMipmapK,,RenderWare
+0x002092E0,48,RpSkyTextureGetDefaultMipmapK,,RenderWare
+0x00209310,136,RpSkyTextureSetMipmapK,,RenderWare
+0x00209398,84,RpSkyTextureGetMipmapK,,RenderWare
+0x002093F0,120,_skyReadTexCB,,RenderWare
+0x00209468,88,_skyWriteTexCB,,RenderWare
+0x002094C0,8,_skyGetSizeTexCB,,RenderWare
+0x002094C8,172,_rwSkyCameraEndUpdate,,RenderWare
+0x00209578,96,_rwSkyRasterShowRaster,,RenderWare
+0x002095D8,12,_rwSkyTextureSetRaster,,RenderWare
+0x002095E8,88,_rwSkyRasterUnlock,,RenderWare
+0x00209640,104,_rwSkyRasterLockPalette,,RenderWare
+0x002096A8,60,_rwSkyRasterUnlockPalette,,RenderWare
+0x002096E8,148,_rwSkyNativeTextureGetSize,,RenderWare
+0x00209780,8,_rwSkyHintRenderFront2Back,,RenderWare
+0x00209788,8,_rwSkyNoStandard,,RenderWare
+0x00209790,268,sweCloseLocalPkt,,RenderWare
+0x002098A0,708,sweOpenLocalPkt,,RenderWare
+0x00209B68,572,sweFinaliseOpenLocalPkt,,RenderWare
+0x00209DA8,552,_sweGarbageCollectChain,,RenderWare
+0x00209FD0,1976,sweHandler,,RenderWare
+0x0020A788,492,sweVSYNCHandler,,RenderWare
+0x0020A978,796,_sweOpen,,RenderWare
+0x0020AC98,344,_sweClose,,RenderWare
+0x0020ADF0,1048,_sweFlush,,RenderWare
+0x0020B208,272,_sweReqFlip,,RenderWare
+0x0020B318,268,_sweAppendToChain,,RenderWare
+0x0020B428,304,_sweAddCont,,RenderWare
+0x0020B558,304,_sweAddPrim,,RenderWare
+0x0020B688,20,_sweWaitFlip,,RenderWare
+0x0020B6A0,268,_sweAddPkt,,RenderWare
+0x0020B7B0,108,_sweProcrastinatedAddURef,,RenderWare
+0x0020B820,44,sweDmaSend,,RenderWare
+0x0020B850,8,_sweReadTimer,,RenderWare
+0x0020B858,140,_sweAppendPktToDispatchList,,RenderWare
+0x0020B8E8,184,sweFlushPURef,,RenderWare
+0x0020B9A0,156,matrixASMMult,,RenderWare
+0x0020BA40,140,vectorASMMultPoint,,RenderWare
+0x0020BAD0,132,vectorASMMultVector,,RenderWare
+0x0020BB58,580,buildPktForUpLoadAlignedContiguousRectangle,,RenderWare
+0x0020BDA0,384,dispatchUpLoadAlignedContiguousRectangle,,RenderWare
+0x0020BF20,680,upLoadAlignedRectangle,,RenderWare
+0x0020C1C8,1084,upLoadRectangle,,RenderWare
+0x0020C608,1080,skyUploadRaster,,RenderWare
+0x0020CA40,392,_SkyCacheInitialise,,RenderWare
+0x0020CBC8,592,_SkyCacheCreateSpace,,RenderWare
+0x0020CE18,560,_SkyCacheRasterAccess,,RenderWare
+0x0020D048,872,_SkyCacheUploadRaster,,RenderWare
+0x0020D3B0,492,skyTexCacheAccessRaster,,RenderWare
+0x0020D5A0,520,_SkyCacheReleaseCacheEntry,,RenderWare
+0x0020D7A8,36,skyTexCacheReleaseRaster,,RenderWare
+0x0020D7D0,284,skyTexCacheEndFrame,,RenderWare
+0x0020D8F0,164,skyTexCacheRasterLock,,RenderWare
+0x0020D998,172,skyTexCacheOpenCache,,RenderWare
+0x0020DA48,64,skyTexCacheCloseCache,,RenderWare
+0x0020DA88,100,skyTexCacheFlush,,RenderWare
+0x0020DAF0,20,skyTexCacheRasterGetAddr,,RenderWare
+0x0020DB08,16,RpSkyTextureCacheSetState,,RenderWare
+0x0020DB18,440,circularMalloc,,RenderWare
+0x0020DCD0,232,circularRealloc,,RenderWare
+0x0020DDB8,124,circularFree,,RenderWare
+0x0020DE38,212,circularAllocOpen,,RenderWare
+0x0020DF10,136,circularAllocClose,,RenderWare
+0x0020DF98,528,spriteSetup,,RenderWare
+0x0020E1A8,288,spriteUnsetup,,RenderWare
+0x0020E2C8,736,_rwSkyRasterClearRect,,RenderWare
+0x0020E5A8,320,unScaledSpriteClip,,RenderWare
+0x0020E6E8,484,scaledSpriteClip,,RenderWare
+0x0020E8D0,640,skyRasterSetupForUpload,,RenderWare
+0x0020EB50,1420,_rwSkyRasterRender,,RenderWare
+0x0020F0E0,1564,_rwSkyRasterRenderScaled,,RenderWare
+0x0020F700,1068,_rwSkyRasterRenderFast,,RenderWare
+0x0020FB30,116,_rwSkyRasterFinaliseStart,,RenderWare
+0x0020FBA8,64,_rwSkyRasterInitiateStop,,RenderWare
+0x0020FBE8,68,_rwSkyRasterClear,,RenderWare
+0x0020FC30,52,_rwSkyRasterSetContext,,RenderWare
+0x0020FC68,628,_rwSkyImageFindRasterFormat,,RenderWare
+0x0020FEE0,2380,_rwSkyImageGetRaster,,RenderWare
+0x00210830,560,copyRwPalQuantPalette,,RenderWare
+0x00210A60,1060,_rwSkyRasterSetImageMipmapPalettised,,RenderWare
+0x00210E88,996,_rwSkyRasterSetImageMipmap,,RenderWare
+0x00211270,1164,_rwSkyRasterSetImageNormal,,RenderWare
+0x00211700,248,_rwSkyRGBToPixel,,RenderWare
+0x002117F8,236,_rwSkyPixelToRGB,,RenderWare
+0x002118E8,408,_rwSkyRasterSetImage,,RenderWare
+0x00211A80,1592,rwPalQuantAddImage,,RenderWare
+0x002120B8,340,nAssign,,RenderWare
+0x00212210,576,addvolume,,RenderWare
+0x00212450,1636,nMaximize,,RenderWare
+0x00212AB8,424,nCut,,RenderWare
+0x00212C60,1108,rwPalQuantResolvePalette,,RenderWare
+0x002130B8,1688,rwPalQuantMatchImage,,RenderWare
+0x00213750,164,DeleteOctTree,,RenderWare
+0x002137F8,248,rwPalQuantInit,,RenderWare
+0x002138F0,96,rwPalQuantTerm,,RenderWare
+0x00213950,468,assignindex,,RenderWare
+0x00213B28,120,CountLeafs,,RenderWare
+0x00213BA0,68,GetIndex,,RenderWare
+0x00213BE8,456,open2DVU1Pkt,,RenderWare
+0x00213DB0,840,open3DVU1Pkt,,RenderWare
+0x002140F8,852,openVU1SetupPkt,,RenderWare
+0x00214450,276,closeAndDispatchVU1Packet,,RenderWare
+0x00214568,376,addCopyVU1Line,,RenderWare
+0x002146E0,456,addCopyVU1Triangle,,RenderWare
+0x002148A8,2792,addCopyVU1Prim,,RenderWare
+0x00215390,2908,addCopyVU1IndPrim,,RenderWare
+0x00215EF0,796,initVu1DispatchStuff,,RenderWare
+0x00216210,360,_rwSkyOverloadPipelines,,RenderWare
+0x00216378,496,_rwSkyPipeSetupForCamera,,RenderWare
+0x00216568,120,_rwSkyUnOverloadPipelines,,RenderWare
+0x002165E0,100,_rwSkyIm3DInstance,,RenderWare
+0x00216648,8,_rwSkyIm3DNULLTransform,,RenderWare
+0x00216650,8,_rwSkyIm3DNULLPreLight,,RenderWare
+0x00216658,8,_rwSkyIm3DNULLLight,,RenderWare
+0x00216660,8,_rwSkyIm3DNULLPostLight,,RenderWare
+0x00216668,8,_rwSkyIm3DNULLApplyLight,,RenderWare
+0x00216670,32,_rwSkyIm3DRender,,RenderWare
+0x00216690,120,_rwSkyIm3DRenderLine,,RenderWare
+0x00216708,132,_rwSkyIm3DRenderTriangle,,RenderWare
+0x00216790,112,_rwSkyIm3DRenderPrimitive,,RenderWare
+0x00216800,120,_rwSkyIm3DRenderIndexedPrimitive,,RenderWare
+0x00216878,84,_rwSkyIm2DRenderLine,,RenderWare
+0x002168D0,92,_rwSkyIm2DRenderTriangle,,RenderWare
+0x00216930,80,_rwSkyIm2DRenderPrimitive,,RenderWare
+0x00216980,84,_rwSkyIm2DRenderIndexedPrimitive,,RenderWare
+0x002169D8,36,_rwSkyPushPipeContext,,RenderWare
+0x00216A00,32,_rwSkyPopPipeContext,,RenderWare
+0x00216A20,2388,_rwSkyAtomicInstanceAnimation,,RenderWare
+0x00217378,3168,_rwSkyAtomicInstance,,RenderWare
+0x00217FD8,2388,_rwSkyTSAtomicInstanceAnimation,,RenderWare
+0x00218930,2512,_rwSkyTSAtomicInstance,,RenderWare
+0x00219300,3904,_rwSkyWorldSectorInstance,,RenderWare
+0x0021A240,3240,_rwSkyTSWorldSectorInstance,,RenderWare
+0x0021AEE8,1136,_rwSkyWorldApplyLight,,RenderWare
+0x0021B358,1600,_rwSkyWorldRender,,RenderWare
+0x0021B998,336,_rwSkyWorldOverloadPipeline,,RenderWare
+0x0021BAE8,64,_rwSkyInstanceDestroyCallback,,RenderWare
+0x0021BB28,76,_rwSkyAtomicSelectInstance,,RenderWare
+0x0021BB78,64,_rwSkyWorldSectorSelectInstance,,RenderWare
+0x0021BBB8,8,_rwSkyWorldNULLTransform,,RenderWare
+0x0021BBC0,24,_rwSkyWorldPreLight,,RenderWare
+0x0021BBD8,148,_rwSkyWorldPostLight,,RenderWare
+0x0021BC70,164,skipTriStripMesh,,RenderWare
+0x0021BD18,148,skipTriListMesh,,RenderWare
+0x0021BDB0,32,RwSkyInitWorldPipeline,,RenderWare
+0x0021BDD0,152,_rwSkyWorldUnOverloadPipeline,,RenderWare
+0x0021BE68,384,rwImageFindAlphaType,,RenderWare
+0x0021BFE8,464,rwRasterSetFromImage8888,,RenderWare
+0x0021C1B8,456,rwRasterSetFromImage888,,RenderWare
+0x0021C380,492,rwRasterSetFromImage4444,,RenderWare
+0x0021C570,496,rwRasterSetFromImage1555,,RenderWare
+0x0021C760,464,rwRasterSetFromImage565,,RenderWare
+0x0021C930,300,rwRGBAFromImage8,,RenderWare
+0x0021CA60,268,rwRGBAFromImage32,,RenderWare
+0x0021CB70,256,rwImageFindNearestPaletteColor,,RenderWare
+0x0021CC70,232,rwImageSetFromRaster8888,,RenderWare
+0x0021CD58,228,rwImageSetFromRaster888,,RenderWare
+0x0021CE40,228,rwImageSetFromRaster4444,,RenderWare
+0x0021CF28,268,rwImageSetFromRaster1555,,RenderWare
+0x0021D038,256,rwImageSetFromRaster565,,RenderWare
+0x0021D138,372,rwMipmapRasterSetFromImage8888,,RenderWare
+0x0021D2B0,380,rwMipmapRasterSetFromImage888,,RenderWare
+0x0021D430,384,rwMipmapRasterSetFromImage4444,,RenderWare
+0x0021D5B0,388,rwMipmapRasterSetFromImage1555,,RenderWare
+0x0021D738,372,rwMipmapRasterSetFromImage565,,RenderWare
+0x0021D8B0,68,_rwpathisabsolute,,RenderWare
+0x0021D8F8,140,_rwgetcurrenttime,,RenderWare
+0x0021D988,20,_rwColorOpen,,RenderWare
+0x0021D9A0,20,_rwColorClose,,RenderWare
+0x0021D9B8,928,_rwImageResampleGetSpan,,RenderWare
+0x0021DD58,672,_rwImageResampleGetAvgPixel,,RenderWare
+0x0021DFF8,576,RwImageResample,,RenderWare
+0x0021E238,304,RwImageCreateResample,,RenderWare
+0x0021E368,12,rwGetCorePipeInterface,,RenderWare
+0x0021E378,48,attachSkyPipe,,RenderWare
+0x0021E3A8,8,initSkyPipeForCamera,,RenderWare
+0x0021E3B0,8,initSkyPipeForRenderState,,RenderWare
+0x0021E3B8,8,initSkyIm3DPipe,,RenderWare
+0x0021E3C0,8,_rwSkyPipeOpen,,RenderWare
+0x0021E3C8,8,_rwSkyPipeClose,,RenderWare
+0x0021E3D0,400,sceGsResetGraph,,"Sony, C library, GCC"
+0x0021E560,12,sceGsGetGParam,,"Sony, C library, GCC"
+0x0021E570,104,sceGsResetPath,,"Sony, C library, GCC"
+0x0021E5D8,664,sceGsSetDefDBuff,,"Sony, C library, GCC"
+0x0021E870,92,sceGsSwapDBuff,,"Sony, C library, GCC"
+0x0021E8D0,148,sceGsSyncV,,"Sony, C library, GCC"
+0x0021E968,788,sceGsSyncPath,,"Sony, C library, GCC"
+0x0021EC80,320,sceGsSetDefStoreImage,,"Sony, C library, GCC"
+0x0021EDC0,1676,sceGsExecStoreImage,,"Sony, C library, GCC"
+0x0021F450,160,sceGsSyncVCallback,,"Sony, C library, GCC"
+0x0021F4F0,136,sceGsSetHalfOffset,,"Sony, C library, GCC"
+0x0021F578,136,sceGsSetHalfOffset2,,"Sony, C library, GCC"
+0x0021F600,740,sceGsSetDefDBuffDc,,"Sony, C library, GCC"
+0x0021F8E8,92,sceGsSwapDBuffDc,,"Sony, C library, GCC"
+0x0021F948,624,sceGsSetDefDispEnv,,"Sony, C library, GCC"
+0x0021FBB8,188,sceGsPutDispEnv,,"Sony, C library, GCC"
+0x0021FC78,200,sceGszbufaddr,,"Sony, C library, GCC"
+0x0021FD40,484,sceGsSetDefDrawEnv,,"Sony, C library, GCC"
+0x0021FF28,260,sceGsSetDefClear,,"Sony, C library, GCC"
+0x00220030,232,sceGsPutDrawEnv,,"Sony, C library, GCC"
+0x00220118,480,sceGsSetDefDrawEnv2,,"Sony, C library, GCC"
+0x002202F8,36,CB_DelayTh,,RenderWare
+0x00220320,104,sceCdDelayThread,,"Sony, C library, GCC"
+0x00220388,84,sceCdCallback,,"Sony, C library, GCC"
+0x002203E0,160,_sceCd_cd_callback,,"Sony, C library, GCC"
+0x00220480,188,_Cdvd_cbLoop,,RenderWare
+0x00220540,212,sceCdInitEeCB,,"Sony, C library, GCC"
+0x00220618,160,_sceCd_cd_read_intr,,"Sony, C library, GCC"
+0x002206B8,148,cmd_sem_init,,RenderWare
+0x00220750,128,cdvd_exit,,RenderWare
+0x002207D0,108,sceCdPOffCallback,,"Sony, C library, GCC"
+0x00220840,60,_sceCd_Poff_Intr,,"Sony, C library, GCC"
+0x00220880,100,PowerOffCB,,RenderWare
+0x002208E8,764,sceCdSearchFile,,"Sony, C library, GCC"
+0x00220BE8,368,_sceCd_ncmd_prechk,,"Sony, C library, GCC"
+0x00220D58,152,sceCdNcmdDiskReady,,"Sony, C library, GCC"
+0x00220DF0,160,sceCdSync,,"Sony, C library, GCC"
+0x00220E90,108,sceCdSyncS,,"Sony, C library, GCC"
+0x00220F00,368,_sceCd_scmd_prechk,,"Sony, C library, GCC"
+0x00221070,736,sceCdInit,,"Sony, C library, GCC"
+0x00221350,504,sceCdDiskReady,,"Sony, C library, GCC"
+0x00221548,196,sceCdMmode,,"Sony, C library, GCC"
+0x00221610,480,sceCdRead,,"Sony, C library, GCC"
+0x002217F0,340,sceCdReadIOPm,,"Sony, C library, GCC"
+0x00221948,152,sceCdGetError,,"Sony, C library, GCC"
+0x002219E0,184,sceCdStatus,,"Sony, C library, GCC"
+0x00221A98,44,sceCdStInit,,"Sony, C library, GCC"
+0x00221AC8,52,sceCdStStart,,"Sony, C library, GCC"
+0x00221B00,44,sceCdStSeekF,,"Sony, C library, GCC"
+0x00221B30,44,sceCdStSeek,,"Sony, C library, GCC"
+0x00221B60,56,sceCdStStop,,"Sony, C library, GCC"
+0x00221B98,392,sceCdStRead,,"Sony, C library, GCC"
+0x00221D20,80,sceCdStPause,,"Sony, C library, GCC"
+0x00221D70,84,sceCdStResume,,"Sony, C library, GCC"
+0x00221DC8,72,sceCdStStat,,"Sony, C library, GCC"
+0x00221E10,360,sceCdStream,,"Sony, C library, GCC"
+0x00221F78,52,memclr,,RenderWare
+0x00221FB0,40,sceDmaGetChan,,"Sony, C library, GCC"
+0x00221FD8,220,sceDmaReset,,"Sony, C library, GCC"
+0x002220B8,16,sceDmaDebug,,"Sony, C library, GCC"
+0x002220C8,472,sceDmaPutEnv,,"Sony, C library, GCC"
+0x002222A0,56,sceDmaGetEnv,,"Sony, C library, GCC"
+0x002222D8,40,sceDmaPutStallAddr,,"Sony, C library, GCC"
+0x00222300,216,sceDmaSend,,"Sony, C library, GCC"
+0x002223D8,228,sceDmaSendN,,"Sony, C library, GCC"
+0x002224C0,228,sceDmaSendI,,"Sony, C library, GCC"
+0x002225A8,196,sceDmaRecv,,"Sony, C library, GCC"
+0x00222670,236,sceDmaRecvN,,"Sony, C library, GCC"
+0x00222760,240,sceDmaRecvI,,"Sony, C library, GCC"
+0x00222850,196,sceDmaSync,,"Sony, C library, GCC"
+0x00222918,208,sceDmaWatch,,"Sony, C library, GCC"
+0x002229E8,72,sceDmaPause,,"Sony, C library, GCC"
+0x00222A30,20,sceDmaRestart,,"Sony, C library, GCC"
+0x00222A48,164,sceSdRemoteInit,,"Sony, C library, GCC"
+0x00222AF0,132,sceSdTransToIOP,,"Sony, C library, GCC"
+0x00222B78,16,sceSdCallBack,,"Sony, C library, GCC"
+0x00222B88,496,sceSdRemote,,"Sony, C library, GCC"
+0x00222D78,212,sceSdRemoteCallbackInit,,"Sony, C library, GCC"
+0x00222E50,100,_sdrCBThread,,RenderWare
+0x00222EB8,224,_sdrCB,,RenderWare
+0x00222F98,276,_send_to_iop,,RenderWare
+0x002230B0,320,scePadInit,,"Sony, C library, GCC"
+0x002231F0,156,scePadInit2,,"Sony, C library, GCC"
+0x00223290,128,scePadEnd,,"Sony, C library, GCC"
+0x00223310,484,scePadPortOpen,,"Sony, C library, GCC"
+0x002234F8,184,scePadPortClose,,"Sony, C library, GCC"
+0x002235B0,96,scePadGetDmaStr,,"Sony, C library, GCC"
+0x00223610,80,scePadGetFrameCount,,"Sony, C library, GCC"
+0x00223660,124,scePadRead,,"Sony, C library, GCC"
+0x002236E0,120,scePadGetState,,"Sony, C library, GCC"
+0x00223758,52,scePadStateIntToStr,,"Sony, C library, GCC"
+0x00223790,100,scePadSetReqState,,"Sony, C library, GCC"
+0x002237F8,80,scePadGetReqState,,"Sony, C library, GCC"
+0x00223848,52,scePadReqIntToStr,,"Sony, C library, GCC"
+0x00223880,288,scePadInfoAct,,"Sony, C library, GCC"
+0x002239A0,284,scePadInfoComb,,"Sony, C library, GCC"
+0x00223AC0,312,scePadInfoMode,,"Sony, C library, GCC"
+0x00223BF8,180,scePadSetMainMode,,"Sony, C library, GCC"
+0x00223CB0,192,scePadSetActDirect,,"Sony, C library, GCC"
+0x00223D70,216,scePadSetActAlign,,"Sony, C library, GCC"
+0x00223E48,180,scePadGetButtonMask,,"Sony, C library, GCC"
+0x00223F00,176,scePadSetButtonInfo,,"Sony, C library, GCC"
+0x00223FB0,92,scePadInfoPressMode,,"Sony, C library, GCC"
+0x00224010,84,scePadEnterPressMode,,"Sony, C library, GCC"
+0x00224068,84,scePadExitPressMode,,"Sony, C library, GCC"
+0x002240C0,204,scePadSetVrefParam,,"Sony, C library, GCC"
+0x00224190,100,scePadGetPortMax,,"Sony, C library, GCC"
+0x002241F8,104,scePadGetSlotMax,,"Sony, C library, GCC"
+0x00224260,100,scePadGetModVersion,,"Sony, C library, GCC"
+0x002242C8,104,scePadSetWarningLevel,,"Sony, C library, GCC"
+0x00224330,436,sceMcInit,,"Sony, C library, GCC"
+0x002244E8,64,sceMcEnd,,"Sony, C library, GCC"
+0x00224528,48,_lmcGetClientPtr,,RenderWare
+0x00224558,180,sceMcChangeThreadPriority,,"Sony, C library, GCC"
+0x00224610,192,sceMcGetSlotMax,,"Sony, C library, GCC"
+0x002246D0,308,sceMcOpen,,"Sony, C library, GCC"
+0x00224808,52,sceMcMkdir,,"Sony, C library, GCC"
+0x00224840,180,sceMcClose,,"Sony, C library, GCC"
+0x002248F8,212,sceMcSeek,,"Sony, C library, GCC"
+0x002249D0,144,mceIntrReadFixAlign,,RenderWare
+0x00224A60,284,sceMcRead,,"Sony, C library, GCC"
+0x00224B80,380,sceMcWrite,,"Sony, C library, GCC"
+0x00224D00,36,mcHearAlarm,,RenderWare
+0x00224D28,68,mcDelayThread,,RenderWare
+0x00224D70,224,sceMcSync,,"Sony, C library, GCC"
+0x00224E50,84,mceGetInfoApdx,,RenderWare
+0x00224EA8,388,sceMcGetInfo,,"Sony, C library, GCC"
+0x00225030,108,sceMcUdCheckNewCard,,"Sony, C library, GCC"
+0x002250A0,344,sceMcGetDir,,"Sony, C library, GCC"
+0x002251F8,132,mceStorePwd,,RenderWare
+0x00225280,336,sceMcChdir,,"Sony, C library, GCC"
+0x002253D0,200,sceMcFormat,,"Sony, C library, GCC"
+0x00225498,296,sceMcDelete,,"Sony, C library, GCC"
+0x002255C0,180,sceMcFlush,,"Sony, C library, GCC"
+0x00225678,472,sceMcSetFileInfo,,"Sony, C library, GCC"
+0x00225850,360,sceMcRename,,"Sony, C library, GCC"
+0x002259B8,200,sceMcUnformat,,"Sony, C library, GCC"
+0x00225A80,280,sceMcGetEntSpace,,"Sony, C library, GCC"
+0x00225B98,136,_type2id,,RenderWare
+0x00225C20,508,_id2type,,RenderWare
+0x00225E20,760,sceMpegDemuxPssRing,,"Sony, C library, GCC"
+0x00226118,32,sceMpegDemuxPss,,"Sony, C library, GCC"
+0x00226138,244,sceMpegAddStrCallback,,"Sony, C library, GCC"
+0x00226230,336,_pack_header,,RenderWare
+0x00226380,108,_system_header,,RenderWare
+0x002263F0,1456,_PES_packet,,RenderWare
+0x002269A0,156,sceMpegInit,,"Sony, C library, GCC"
+0x00226A40,520,sceMpegCreate,,"Sony, C library, GCC"
+0x00226C48,8,sceMpegDelete,,"Sony, C library, GCC"
+0x00226C50,36,sceMpegAddBs,,"Sony, C library, GCC"
+0x00226C78,72,sceMpegGetPicture,,"Sony, C library, GCC"
+0x00226CC0,68,sceMpegGetPictureRAW8,,"Sony, C library, GCC"
+0x00226D08,80,sceMpegGetPictureRAW8xy,,"Sony, C library, GCC"
+0x00226D58,20,sceMpegSetDecodeMode,,"Sony, C library, GCC"
+0x00226D70,32,sceMpegGetDecodeMode,,"Sony, C library, GCC"
+0x00226D90,12,sceMpegIsEnd,,"Sony, C library, GCC"
+0x00226DA0,16,sceMpegIsRefBuffEmpty,,"Sony, C library, GCC"
+0x00226DB0,80,sceMpegReset,,"Sony, C library, GCC"
+0x00226E00,84,sceMpegClearRefBuff,,"Sony, C library, GCC"
+0x00226E58,36,sceMpegAddCallback,,"Sony, C library, GCC"
+0x00226E80,80,_dispatchMpegCallback,,RenderWare
+0x00226ED0,36,_dispatchMpegCbNodata,,RenderWare
+0x00226EF8,20,sceMpegSetDefaultPtsGap,,"Sony, C library, GCC"
+0x00226F10,16,sceMpegResetDefaultPtsGap,,"Sony, C library, GCC"
+0x00226F20,12,sceMpegSetImageBuff,,"Sony, C library, GCC"
+0x00226F30,12,sceMpegDispWidth,,"Sony, C library, GCC"
+0x00226F40,12,sceMpegDispHeight,,"Sony, C library, GCC"
+0x00226F50,12,sceMpegDispCenterOffX,,"Sony, C library, GCC"
+0x00226F60,12,sceMpegDispCenterOffY,,"Sony, C library, GCC"
+0x00226F70,16,sceSetBrokenLink,,"Sony, C library, GCC"
+0x00226F80,20,sceSetPtm,,"Sony, C library, GCC"
+0x00226F98,20,_alalcInit,,RenderWare
+0x00226FB0,12,_alalcSetDynamic,,RenderWare
+0x00226FC0,12,_alalcFree,,RenderWare
+0x00226FD0,108,_alalcAlloc,,RenderWare
+0x00227040,24,_alalcRest,,RenderWare
+0x00227058,368,_getpic,,RenderWare
+0x002271C8,276,_decodeOrSkipFrame,,RenderWare
+0x002272E0,68,_decodeOrSkip,,RenderWare
+0x00227328,348,_decodeOrSkipField,,RenderWare
+0x00227488,104,_sceMpegFlush,,"Sony, C library, GCC"
+0x002274F0,12,_initSeqAgain,,RenderWare
+0x00227500,124,_lastFrame,,RenderWare
+0x00227580,96,_clearOnce,,RenderWare
+0x002275E0,188,_clearEach,,RenderWare
+0x002276A0,16,_ErrMessage,,RenderWare
+0x002276B0,52,_Error1,,RenderWare
+0x002276E8,84,_Error,,RenderWare
+0x00227740,240,_sendDataToIPU,,RenderWare
+0x00227830,32,_RefImageInit,,RenderWare
+0x00227850,292,_sequenceHeader,,RenderWare
+0x00227978,680,_initSeq,,RenderWare
+0x00227C20,224,_initRefImages,,RenderWare
+0x00227D00,212,_setDefaultQM,,RenderWare
+0x00227DD8,304,_sequenceExtension,,RenderWare
+0x00227F08,140,_sequenceDisplayExtension,,RenderWare
+0x00227F98,12,_sequenceScalableExtension,,RenderWare
+0x00227FA8,12,_unknown_extension,,RenderWare
+0x00227FB8,12,_pictureSpatialScalableExtension,,RenderWare
+0x00227FC8,12,_pictureTemporalScalableExtension,,RenderWare
+0x00227FD8,12,_defStopDMA,,RenderWare
+0x00227FE8,12,_defRestartDMA,,RenderWare
+0x00228000,592,_motionComp0,,RenderWare
+0x00228250,1796,_getAllRefs,,RenderWare
+0x00228958,1052,_getRef0,,RenderWare
+0x00228D78,540,_doMC,,RenderWare
+0x00228F98,116,_rix_000,,RenderWare
+0x00229010,148,_ri0_000,,RenderWare
+0x002290A8,180,_rix_001,,RenderWare
+0x00229160,204,_ri0_001,,RenderWare
+0x00229230,172,_rix_010,,RenderWare
+0x002292E0,184,_ri0_010,,RenderWare
+0x00229398,248,_rix_011,,RenderWare
+0x00229490,252,_ri0_011,,RenderWare
+0x00229590,156,_rix_100,,RenderWare
+0x00229630,172,_ri0_100,,RenderWare
+0x002296E0,220,_rix_101,,RenderWare
+0x002297C0,228,_ri0_101,,RenderWare
+0x002298A8,212,_rix_110,,RenderWare
+0x00229980,208,_ri0_110,,RenderWare
+0x00229A50,288,_rix_111,,RenderWare
+0x00229B70,276,_ri0_111,,RenderWare
+0x00229C88,92,_copyAddRefImage,,RenderWare
+0x00229CE8,96,_copyRefImage,,RenderWare
+0x00229D48,40,_ipuSetMPEG1,,RenderWare
+0x00229D70,496,_waitBdecOut,,RenderWare
+0x00229F60,28,_dmVector,,RenderWare
+0x00229F80,388,_dualPrimeVector,,RenderWare
+0x0022A108,272,_mbAddressIncrement,,RenderWare
+0x0022A218,264,_pictureData0,,RenderWare
+0x0022A320,300,_sliceA0,,RenderWare
+0x0022A450,496,_slice0,,RenderWare
+0x0022A640,188,_skipMB0,,RenderWare
+0x0022A700,1192,_decMB0,,RenderWare
+0x0022ABA8,136,_decode_motion_vector,,RenderWare
+0x0022AC30,412,_motionVectors,,RenderWare
+0x0022ADD0,332,_motionVector,,RenderWare
+0x0022AF20,44,_sendIpuCommand,,RenderWare
+0x0022AF50,164,_waitIpuIdle,,RenderWare
+0x0022AFF8,176,_waitIpuIdle64,,RenderWare
+0x0022B0A8,376,_ipuVdec,,RenderWare
+0x0022B220,264,_peepBit,,RenderWare
+0x0022B328,240,_flushBuf,,RenderWare
+0x0022B418,336,_nextBit,,RenderWare
+0x0022B568,124,_nextStartCode,,RenderWare
+0x0022B5E8,100,_sliceB,,RenderWare
+0x0022B650,268,_nextHeader,,RenderWare
+0x0022B760,196,_pictureHeader,,RenderWare
+0x0022B828,296,_extensionAndUserData,,RenderWare
+0x0022B950,496,_pictureCodingExtension,,RenderWare
+0x0022BB40,72,_extrainfo,,RenderWare
+0x0022BB88,116,_updateTempTackData,,RenderWare
+0x0022BC00,160,_groupOfPicturesHeader,,RenderWare
+0x0022BCA0,196,_quantMatrixExtension,,RenderWare
+0x0022BD68,244,_pictureDisplayExtension,,RenderWare
+0x0022BE60,144,_copyrightExtension,,RenderWare
+0x0022BEF0,204,_decPicture,,RenderWare
+0x0022BFC0,144,_outputFrame,,RenderWare
+0x0022C050,692,_updateRefImage,,RenderWare
+0x0022C308,160,_isOutSizeOK,,RenderWare
+0x0022C3A8,624,_cpr8,,RenderWare
+0x0022C618,40,_markOutput,,RenderWare
+0x0022C640,396,_getPtsDtsFlags,,RenderWare
+0x0022C7D0,272,_dispRefImage,,RenderWare
+0x0022C8E0,440,_dispRefImageField,,RenderWare
+0x0022CA98,340,dmaRefImage,,RenderWare
+0x0022CBF0,112,receiveDataFromIPU,,RenderWare
+0x0022CC60,280,_doCSC,,RenderWare
+0x0022CD78,372,_ch3dmaCSC,,RenderWare
+0x0022CEF0,432,_doCSC2,,RenderWare
+0x0022D0A0,260,_ch4dma,,RenderWare
+0x0022D1A8,628,_csc_storeRefImage,,RenderWare
+0x0022D420,52,_sysbitInit,,RenderWare
+0x0022D458,28,_sysbitNext,,RenderWare
+0x0022D478,152,_sysbitFlush,,RenderWare
+0x0022D510,76,_sysbitGet,,RenderWare
+0x0022D560,68,_sysbitMarker,,RenderWare
+0x0022D5A8,84,_sysbitJump,,RenderWare
+0x0022D600,44,_sysbitPtr,,RenderWare
+0x0022D630,100,setD3_CHCR,,RenderWare
+0x0022D698,100,setD4_CHCR,,RenderWare
+0x0022D700,228,sceIpuStopDMA,,"Sony, C library, GCC"
+0x0022D7E8,336,sceIpuRestartDMA,,"Sony, C library, GCC"
+0x0022D938,104,sceIpuSync,,"Sony, C library, GCC"
+0x0022D9A0,100,setD4_CHCR,,RenderWare
+0x0022DA08,568,sceIpuInit,,"Sony, C library, GCC"
+0x0022DC40,44,sceVu0ApplyMatrix,,"Sony, C library, GCC"
+0x0022DC70,68,sceVu0MulMatrix,,"Sony, C library, GCC"
+0x0022DCB8,28,sceVu0OuterProduct,,"Sony, C library, GCC"
+0x0022DCD8,36,sceVu0InnerProduct,,"Sony, C library, GCC"
+0x0022DD00,60,sceVu0Normalize,,"Sony, C library, GCC"
+0x0022DD40,68,sceVu0TransposeMatrix,,"Sony, C library, GCC"
+0x0022DD88,108,sceVu0InversMatrix,,"Sony, C library, GCC"
+0x0022DDF8,32,sceVu0DivVector,,"Sony, C library, GCC"
+0x0022DE18,32,sceVu0DivVectorXYZ,,"Sony, C library, GCC"
+0x0022DE38,40,sceVu0InterVector,,"Sony, C library, GCC"
+0x0022DE60,20,sceVu0AddVector,,"Sony, C library, GCC"
+0x0022DE78,20,sceVu0SubVector,,"Sony, C library, GCC"
+0x0022DE90,20,sceVu0MulVector,,"Sony, C library, GCC"
+0x0022DEA8,24,sceVu0ScaleVector,,"Sony, C library, GCC"
+0x0022DEC0,44,sceVu0TransMatrix,,"Sony, C library, GCC"
+0x0022DEF0,12,sceVu0CopyVector,,"Sony, C library, GCC"
+0x0022DF00,36,sceVu0CopyMatrix,,"Sony, C library, GCC"
+0x0022DF28,16,sceVu0FTOI4Vector,,"Sony, C library, GCC"
+0x0022DF38,16,sceVu0FTOI0Vector,,"Sony, C library, GCC"
+0x0022DF48,16,sceVu0ITOF4Vector,,"Sony, C library, GCC"
+0x0022DF58,16,sceVu0ITOF0Vector,,"Sony, C library, GCC"
+0x0022DF68,40,sceVu0UnitMatrix,,"Sony, C library, GCC"
+0x0022DF90,116,_sceVu0ecossin,,"Sony, C library, GCC"
+0x0022E008,164,sceVu0RotMatrixZ,,"Sony, C library, GCC"
+0x0022E0B0,168,sceVu0RotMatrixX,,"Sony, C library, GCC"
+0x0022E158,168,sceVu0RotMatrixY,,"Sony, C library, GCC"
+0x0022E200,80,sceVu0RotMatrix,,"Sony, C library, GCC"
+0x0022E250,36,sceVu0ClampVector,,"Sony, C library, GCC"
+0x0022E278,176,sceVu0CameraMatrix,,"Sony, C library, GCC"
+0x0022E328,192,sceVu0NormalLightMatrix,,"Sony, C library, GCC"
+0x0022E3E8,104,sceVu0LightColorMatrix,,"Sony, C library, GCC"
+0x0022E450,260,sceVu0ViewScreenMatrix,,"Sony, C library, GCC"
+0x0022E558,400,sceVu0DropShadowMatrix,,"Sony, C library, GCC"
+0x0022E6E8,88,sceVu0RotTransPersN,,"Sony, C library, GCC"
+0x0022E740,68,sceVu0RotTransPers,,"Sony, C library, GCC"
+0x0022E788,28,sceVu0CopyVectorXYZ,,"Sony, C library, GCC"
+0x0022E7A8,44,sceVu0InterVectorXYZ,,"Sony, C library, GCC"
+0x0022E7D8,24,sceVu0ScaleVectorXYZ,,"Sony, C library, GCC"
+0x0022E7F0,72,sceVu0ClipScreen,,"Sony, C library, GCC"
+0x0022E838,96,sceVu0ClipScreen3,,"Sony, C library, GCC"
+0x0022E898,140,sceVu0ClipAll,,"Sony, C library, GCC"
+0x0022E928,92,sceVpu0Reset,,"Sony, C library, GCC"
+0x0022E988,20,sceDevVu0CheckBusy,,"Sony, C library, GCC"
+0x0022E9A0,20,sceDevVu0Reset,,"Sony, C library, GCC"
+0x0022E9B8,96,sceDevVu0Pause,,"Sony, C library, GCC"
+0x0022EA18,80,sceDevVu0Continue,,"Sony, C library, GCC"
+0x0022EA68,48,sceDevVu0PutDBit,,"Sony, C library, GCC"
+0x0022EA98,48,sceDevVu0PutTBit,,"Sony, C library, GCC"
+0x0022EAC8,16,sceDevVu0GetDBit,,"Sony, C library, GCC"
+0x0022EAD8,16,sceDevVu0GetTBit,,"Sony, C library, GCC"
+0x0022EAE8,64,sceDevVu0Sync,,"Sony, C library, GCC"
+0x0022EB28,16,sceDevVu0Exec,,"Sony, C library, GCC"
+0x0022EB38,12,sceDevVu0GetTpc,,"Sony, C library, GCC"
+0x0022EB48,224,sceDevVu0GetCnd,,"Sony, C library, GCC"
+0x0022EC28,364,sceDevVu0PutCnd,,"Sony, C library, GCC"
+0x0022ED98,44,sceVuCheckBusy,,"Sony, C library, GCC"
+0x0022EDC8,64,sceVu0MemWriteQ,,"Sony, C library, GCC"
+0x0022EE08,68,sceVu0MemReadQ,,"Sony, C library, GCC"
+0x0022EE50,20,sceDevVu1Reset,,"Sony, C library, GCC"
+0x0022EE68,96,sceDevVu1Pause,,"Sony, C library, GCC"
+0x0022EEC8,80,sceDevVu1Continue,,"Sony, C library, GCC"
+0x0022EF18,48,sceDevVu1PutDBit,,"Sony, C library, GCC"
+0x0022EF48,48,sceDevVu1PutTBit,,"Sony, C library, GCC"
+0x0022EF78,16,sceDevVu1GetDBit,,"Sony, C library, GCC"
+0x0022EF88,16,sceDevVu1GetTBit,,"Sony, C library, GCC"
+0x0022EF98,72,sceDevVu1Sync,,"Sony, C library, GCC"
+0x0022EFE0,16,sceDevVu1Exec,,"Sony, C library, GCC"
+0x0022EFF0,36,sceDevVu1GetTpc,,"Sony, C library, GCC"
+0x0022F018,396,sceDevVu1GetCnd,,"Sony, C library, GCC"
+0x0022F1A8,328,sceDevVu1PutCnd,,"Sony, C library, GCC"
+0x0022F2F0,20,sceDevGifReset,,"Sony, C library, GCC"
+0x0022F308,24,sceDevGifPause,,"Sony, C library, GCC"
+0x0022F320,56,sceDevGifContinue,,"Sony, C library, GCC"
+0x0022F358,100,sceDevGifPutImtMode,,"Sony, C library, GCC"
+0x0022F3C0,24,sceDevGifGetImtMode,,"Sony, C library, GCC"
+0x0022F3D8,104,sceDevGifPutP3msk,,"Sony, C library, GCC"
+0x0022F440,32,sceDevGifGetP3msk,,"Sony, C library, GCC"
+0x0022F460,44,sceDevGifSync,,"Sony, C library, GCC"
+0x0022F490,184,sceDevGifGetCnd,,"Sony, C library, GCC"
+0x0022F548,92,sceDevGifPutFifo,,"Sony, C library, GCC"
+0x0022F5A8,36,sceDevVif0Reset,,"Sony, C library, GCC"
+0x0022F5D0,104,sceDevVif0Pause,,"Sony, C library, GCC"
+0x0022F638,60,sceDevVif0Continue,,"Sony, C library, GCC"
+0x0022F678,32,sceDevVif0PutErr,,"Sony, C library, GCC"
+0x0022F698,16,sceDevVif0GetErr,,"Sony, C library, GCC"
+0x0022F6A8,80,sceDevVif0Sync,,"Sony, C library, GCC"
+0x0022F6F8,384,sceDevVif0GetCnd,,"Sony, C library, GCC"
+0x0022F878,92,sceDevVif0PutFifo,,"Sony, C library, GCC"
+0x0022F8D8,36,sceDevVif1Reset,,"Sony, C library, GCC"
+0x0022F900,104,sceDevVif1Pause,,"Sony, C library, GCC"
+0x0022F968,60,sceDevVif1Continue,,"Sony, C library, GCC"
+0x0022F9A8,32,sceDevVif1PutErr,,"Sony, C library, GCC"
+0x0022F9C8,16,sceDevVif1GetErr,,"Sony, C library, GCC"
+0x0022F9D8,80,sceDevVif1Sync,,"Sony, C library, GCC"
+0x0022FA28,472,sceDevVif1GetCnd,,"Sony, C library, GCC"
+0x0022FC00,92,sceDevVif1PutFifo,,"Sony, C library, GCC"
+0x0022FC60,96,sceDevVif1GetFifo,,"Sony, C library, GCC"
+0x0022FCC0,156,GetRomName,,RenderWare
+0x0022FD60,64,IsT10K,,RenderWare
+0x0022FDA0,96,sceScfGetLanguage,,"Sony, C library, GCC"
+0x0022FE00,28,sceScfSetT10kConfig,,"Sony, C library, GCC"
+0x0022FE20,64,sceScfGetAspect,,"Sony, C library, GCC"
+0x0022FE60,60,sceScfGetSpdif,,"Sony, C library, GCC"
+0x0022FEA0,76,sceScfGetTimeZone,,"Sony, C library, GCC"
+0x0022FEF0,100,sceScfGetDateNotation,,"Sony, C library, GCC"
+0x0022FF58,104,sceScfGetSummerTime,,"Sony, C library, GCC"
+0x0022FFC0,104,sceScfGetTimeNotation,,"Sony, C library, GCC"
+0x00230028,44,tobcd,,RenderWare
+0x00230058,32,frombcd,,RenderWare
+0x00230078,104,convertfrombcd,,RenderWare
+0x002300E0,104,converttobcd,,RenderWare
+0x00230148,180,adddate,,RenderWare
+0x00230200,164,subdate,,RenderWare
+0x002302A8,48,addhour,,RenderWare
+0x002302D8,36,subhour,,RenderWare
+0x00230300,140,AdjustTime,,RenderWare
+0x00230390,8,sceScfGetGMTfromRTC,,"Sony, C library, GCC"
+0x00230398,72,sceScfGetLocalTimefromRTC,,"Sony, C library, GCC"
+0x002303E0,448,ceil,,"Sony, C library, GCC"
+0x002305A0,264,cos,,"Sony, C library, GCC"
+0x002306A8,472,floor,,"Sony, C library, GCC"
+0x00230880,244,sin,,"Sony, C library, GCC"
+0x00230978,680,atanf,,"Sony, C library, GCC"
+0x00230C20,232,cosf,,"Sony, C library, GCC"
+0x00230D08,28,fabsf,,"Sony, C library, GCC"
+0x00230D28,228,floorf,,"Sony, C library, GCC"
+0x00230E10,240,sinf,,"Sony, C library, GCC"
+0x00230F00,136,tanf,,"Sony, C library, GCC"
+0x00230F88,280,atan2,,"Sony, C library, GCC"
+0x002310A0,1072,pow,,"Sony, C library, GCC"
+0x002314D0,268,sqrt,,"Sony, C library, GCC"
+0x002315E0,252,acosf,,"Sony, C library, GCC"
+0x002316E0,296,atan2f,,"Sony, C library, GCC"
+0x00231808,1288,powf,,"Sony, C library, GCC"
+0x00231D10,276,sqrtf,,"Sony, C library, GCC"
+0x00231E28,820,__ieee754_atan2,,"Sony, C library, GCC"
+0x00232160,3368,__ieee754_pow,,"Sony, C library, GCC"
+0x00232E88,1308,__ieee754_rem_pio2,,"Sony, C library, GCC"
+0x002333A8,772,__ieee754_sqrt,,"Sony, C library, GCC"
+0x002336B0,1072,__ieee754_acosf,,"Sony, C library, GCC"
+0x00233AE0,744,__ieee754_atan2f,,"Sony, C library, GCC"
+0x00233DC8,2188,__ieee754_powf,,"Sony, C library, GCC"
+0x00234658,992,__ieee754_rem_pio2f,,"Sony, C library, GCC"
+0x00234A38,312,__ieee754_sqrtf,,"Sony, C library, GCC"
+0x00234B70,588,__kernel_cos,,"Sony, C library, GCC"
+0x00234DC0,2920,__kernel_rem_pio2,,"Sony, C library, GCC"
+0x00235928,468,__kernel_sin,,"Sony, C library, GCC"
+0x00235B00,344,__kernel_cosf,,"Sony, C library, GCC"
+0x00235C58,2380,__kernel_rem_pio2f,,"Sony, C library, GCC"
+0x002365A8,260,__kernel_sinf,,"Sony, C library, GCC"
+0x002366B0,660,__kernel_tanf,,"Sony, C library, GCC"
+0x00236948,1036,atan,,"Sony, C library, GCC"
+0x00236D58,52,fabs,,"Sony, C library, GCC"
+0x00236D90,32,finite,,"Sony, C library, GCC"
+0x00236DB0,56,isnan,,"Sony, C library, GCC"
+0x00236DE8,36,matherr,,"Sony, C library, GCC"
+0x00236E10,508,rint,,"Sony, C library, GCC"
+0x00237010,436,scalbn,,"Sony, C library, GCC"
+0x002371C8,36,finitef,,"Sony, C library, GCC"
+0x002371F0,36,isnanf,,"Sony, C library, GCC"
+0x00237218,352,scalbnf,,"Sony, C library, GCC"
+0x00237378,68,copysign,,"Sony, C library, GCC"
+0x002373C0,48,copysignf,,"Sony, C library, GCC"
+0x002373F0,116,__muldi3,,"Sony, C library, GCC"
+0x00237468,1404,__udivdi3,,"Sony, C library, GCC"
+0x002379E8,1384,__umoddi3,,"Sony, C library, GCC"
+0x00237F50,168,__floatdidf,,"Sony, C library, GCC"
+0x00237FF8,232,__floatdisf,,"Sony, C library, GCC"
+0x002380E0,280,__fixunsdfdi,,"Sony, C library, GCC"
+0x002381F8,120,__fixdfdi,,"Sony, C library, GCC"
+0x00238270,296,__fixunssfdi,,"Sony, C library, GCC"
+0x00238398,140,__do_global_dtors,,"Sony, C library, GCC"
+0x00238428,192,__do_global_ctors,,"Sony, C library, GCC"
+0x002384E8,56,__main,,"Sony, C library, GCC"
+0x00238520,124,fptosi,,"Sony, C library, GCC"
+0x002385A0,60,fptodp,,"Sony, C library, GCC"
+0x002385E0,128,fptoui,,"Sony, C library, GCC"
+0x00238660,604,_fpadd_parts,,"Sony, C library, GCC"
+0x002388C0,88,dpadd,,"Sony, C library, GCC"
+0x00238918,100,dpsub,,"Sony, C library, GCC"
+0x00238980,684,dpmul,,"Sony, C library, GCC"
+0x00238C30,372,dpdiv,,"Sony, C library, GCC"
+0x00238DA8,76,dpcmp,,"Sony, C library, GCC"
+0x00238DF8,184,litodp,,"Sony, C library, GCC"
+0x00238EB0,156,dptoli,,"Sony, C library, GCC"
+0x00238F50,44,__make_dp,,"Sony, C library, GCC"
+0x00238F80,84,dptofp,,"Sony, C library, GCC"
+0x00238FD8,160,dptoul,,"Sony, C library, GCC"
+0x00239078,68,decode_uleb128,,"Sony, C library, GCC"
+0x002390C0,88,decode_sleb128,,"Sony, C library, GCC"
+0x00239118,248,fde_merge,,"Sony, C library, GCC"
+0x00239210,1400,end_fde_sort,,"Sony, C library, GCC"
+0x00239788,104,__register_frame_info,,"Sony, C library, GCC"
+0x002397F0,48,__register_frame,,"Sony, C library, GCC"
+0x00239820,104,__register_frame_info_table,,"Sony, C library, GCC"
+0x00239888,48,__register_frame_table,,"Sony, C library, GCC"
+0x002398B8,188,__deregister_frame_info,,"Sony, C library, GCC"
+0x00239978,32,__deregister_frame,,"Sony, C library, GCC"
+0x00239998,64,count_fdes,,"Sony, C library, GCC"
+0x002399D8,140,add_fdes,,"Sony, C library, GCC"
+0x00239A68,88,search_fdes,,"Sony, C library, GCC"
+0x00239AC0,360,frame_init,,"Sony, C library, GCC"
+0x00239C28,424,find_fde,,"Sony, C library, GCC"
+0x00239DD0,272,extract_cie_info,,"Sony, C library, GCC"
+0x00239EE0,288,decode_stack_op,,"Sony, C library, GCC"
+0x0023A000,1068,execute_cfa_insn,,"Sony, C library, GCC"
+0x0023A430,440,__frame_state_for,,"Sony, C library, GCC"
+0x0023A5E8,92,__unpack_f,,"Sony, C library, GCC"
+0x0023A648,44,__make_fp,,"Sony, C library, GCC"
+0x0023A678,280,__pack_d,,"Sony, C library, GCC"
+0x0023A790,172,__unpack_d,,"Sony, C library, GCC"
+0x0023A840,288,__fpcmp_parts_d,,"Sony, C library, GCC"
+0x0023A960,208,__pack_f,,"Sony, C library, GCC"
+0x0023AA30,24,abort,,"Sony, C library, GCC"
+0x0023AA48,160,atexit,,"Sony, C library, GCC"
+0x0023AAE8,40,atoi,,"Sony, C library, GCC"
+0x0023AB10,52,bzero,,"Sony, C library, GCC"
+0x0023AB48,32,ctime,,"Sony, C library, GCC"
+0x0023AB68,12,__errno,,"Sony, C library, GCC"
+0x0023AB78,172,exit,,"Sony, C library, GCC"
+0x0023AC28,256,fclose,,"Sony, C library, GCC"
+0x0023AD28,16,feof,,"Sony, C library, GCC"
+0x0023AD38,276,fflush,,"Sony, C library, GCC"
+0x0023AE50,312,fgets,,"Sony, C library, GCC"
+0x0023AF88,92,std,,"Sony, C library, GCC"
+0x0023AFE8,120,__sfmoreglue,,"Sony, C library, GCC"
+0x0023B060,248,__sfp,,"Sony, C library, GCC"
+0x0023B158,28,_cleanup_r,,"Sony, C library, GCC"
+0x0023B178,28,_cleanup,,"Sony, C library, GCC"
+0x0023B198,140,__sinit,,"Sony, C library, GCC"
+0x0023B228,220,_fopen_r,,"Sony, C library, GCC"
+0x0023B308,36,fopen,,"Sony, C library, GCC"
+0x0023B330,84,fprintf,,"Sony, C library, GCC"
+0x0023B388,76,fputs,,"Sony, C library, GCC"
+0x0023B3D8,284,fread,,"Sony, C library, GCC"
+0x0023B4F8,756,_free_r,,"Sony, C library, GCC"
+0x0023B7F0,364,_malloc_trim_r,,"Sony, C library, GCC"
+0x0023B960,1196,fseek,,"Sony, C library, GCC"
+0x0023BE10,92,_fstat_r,,"Sony, C library, GCC"
+0x0023BE70,992,__sfvwrite,,"Sony, C library, GCC"
+0x0023C250,148,_fwalk,,"Sony, C library, GCC"
+0x0023C2E8,132,fwrite,,"Sony, C library, GCC"
+0x0023C370,32,localtime,,"Sony, C library, GCC"
+0x0023C390,708,localtime_r,,"Sony, C library, GCC"
+0x0023C658,340,__smakebuf,,"Sony, C library, GCC"
+0x0023C7B0,600,malloc_extend_top,,"Sony, C library, GCC"
+0x0023CA08,1832,_malloc_r,,"Sony, C library, GCC"
+0x0023D130,224,memchr,,RenderWare
+0x0023D210,148,memcmp,,RenderWare
+0x0023D2A4,176,memcpy,,RenderWare
+0x0023D354,260,memmove,,RenderWare
+0x0023D458,192,memset,,RenderWare
+0x0023D518,124,__malloc_lock,,"Sony, C library, GCC"
+0x0023D598,76,__malloc_unlock,,"Sony, C library, GCC"
+0x0023D5E8,96,_open_r,,"Sony, C library, GCC"
+0x0023D648,92,_printf_r,,"Sony, C library, GCC"
+0x0023D6A8,112,printf,,"Sony, C library, GCC"
+0x0023D718,2540,qsort,,"Sony, C library, GCC"
+0x0023E108,24,srand,,"Sony, C library, GCC"
+0x0023E120,100,rand,,"Sony, C library, GCC"
+0x0023E188,52,lflush,,"Sony, C library, GCC"
+0x0023E1C0,380,__srefill,,"Sony, C library, GCC"
+0x0023E340,88,_sbrk_r,,"Sony, C library, GCC"
+0x0023E398,88,setjmp,,RenderWare
+0x0023E3F0,100,longjmp,,RenderWare
+0x0023E458,112,_init_signal_r,,"Sony, C library, GCC"
+0x0023E4C8,128,_signal_r,,"Sony, C library, GCC"
+0x0023E548,216,_raise_r,,"Sony, C library, GCC"
+0x0023E620,152,__sigtramp_r,,"Sony, C library, GCC"
+0x0023E6B8,32,raise,,"Sony, C library, GCC"
+0x0023E6D8,36,signal,,"Sony, C library, GCC"
+0x0023E700,28,_init_signal,,"Sony, C library, GCC"
+0x0023E720,32,__sigtramp,,"Sony, C library, GCC"
+0x0023E740,92,_kill_r,,"Sony, C library, GCC"
+0x0023E7A0,20,_getpid_r,,"Sony, C library, GCC"
+0x0023E7B8,136,_sprintf_r,,"Sony, C library, GCC"
+0x0023E840,144,sprintf,,"Sony, C library, GCC"
+0x0023E8D0,8,eofread,,"Sony, C library, GCC"
+0x0023E8D8,168,sscanf,,"Sony, C library, GCC"
+0x0023E980,100,__sread,,"Sony, C library, GCC"
+0x0023E9E8,128,__swrite,,"Sony, C library, GCC"
+0x0023EA68,100,__sseek,,"Sony, C library, GCC"
+0x0023EAD0,28,__sclose,,"Sony, C library, GCC"
+0x0023EAEC,300,strcat,,"Sony, C library, GCC"
+0x0023EC18,324,strcmp,,"Sony, C library, GCC"
+0x0023ED5C,276,strcpy,,"Sony, C library, GCC"
+0x0023EE70,312,strlen,,"Sony, C library, GCC"
+0x0023EFA8,428,strncat,,"Sony, C library, GCC"
+0x0023F158,440,strncmp,,"Sony, C library, GCC"
+0x0023F310,444,strncpy,,"Sony, C library, GCC"
+0x0023F4D0,132,strstr,,"Sony, C library, GCC"
+0x0023F558,3860,_strtod_r,,"Sony, C library, GCC"
+0x00240470,36,strtod,,"Sony, C library, GCC"
+0x00240498,40,strtodf,,"Sony, C library, GCC"
+0x002404C0,32,strtok,,"Sony, C library, GCC"
+0x002404E0,200,strtok_r,,"Sony, C library, GCC"
+0x002405A8,568,_strtol_r,,"Sony, C library, GCC"
+0x002407E0,44,strtol,,"Sony, C library, GCC"
+0x00240810,32,toupper,,"Sony, C library, GCC"
+0x00240830,72,__sprint,,"Sony, C library, GCC"
+0x00240878,180,__sbprintf,,"Sony, C library, GCC"
+0x00240930,116,vfprintf,,"Sony, C library, GCC"
+0x002409A8,5728,_vfprintf_r,,"Sony, C library, GCC"
+0x00242008,448,cvt,,"Sony, C library, GCC"
+0x002421C8,220,exponent,,"Sony, C library, GCC"
+0x002422A8,3212,__svfscanf,,"Sony, C library, GCC"
+0x00242F38,256,__sccl,,"Sony, C library, GCC"
+0x00243038,84,vsprintf,,"Sony, C library, GCC"
+0x00243090,84,vsprintf_r,,"Sony, C library, GCC"
+0x002430E8,96,_write_r,,"Sony, C library, GCC"
+0x00243148,268,__swsetup,,"Sony, C library, GCC"
+0x00243258,32,asctime,,"Sony, C library, GCC"
+0x00243278,128,asctime_r,,"Sony, C library, GCC"
+0x002432F8,24,atof,,"Sony, C library, GCC"
+0x00243310,28,atol,,"Sony, C library, GCC"
+0x00243330,88,_close_r,,"Sony, C library, GCC"
+0x00243388,556,quorem,,"Sony, C library, GCC"
+0x002435B8,4708,_dtoa_r,,"Sony, C library, GCC"
+0x00244820,184,__sflags,,"Sony, C library, GCC"
+0x002448D8,140,_setlocale_r,,"Sony, C library, GCC"
+0x00244968,12,_localeconv_r,,"Sony, C library, GCC"
+0x00244978,36,setlocale,,"Sony, C library, GCC"
+0x002449A0,28,localeconv,,"Sony, C library, GCC"
+0x002449C0,96,_lseek_r,,"Sony, C library, GCC"
+0x00244A20,52,_mbtowc_r,,"Sony, C library, GCC"
+0x00244A58,164,_Balloc,,"Sony, C library, GCC"
+0x00244B00,44,_Bfree,,"Sony, C library, GCC"
+0x00244B30,264,_multadd,,"Sony, C library, GCC"
+0x00244C38,304,_s2b,,"Sony, C library, GCC"
+0x00244D68,128,_hi0bits,,"Sony, C library, GCC"
+0x00244DE8,188,_lo0bits,,"Sony, C library, GCC"
+0x00244EA8,56,_i2b,,"Sony, C library, GCC"
+0x00244EE0,524,_multiply,,"Sony, C library, GCC"
+0x002450F0,252,_pow5mult,,"Sony, C library, GCC"
+0x002451F0,344,_lshift,,"Sony, C library, GCC"
+0x00245348,104,__mcmp,,"Sony, C library, GCC"
+0x002453B0,400,__mdiff,,"Sony, C library, GCC"
+0x00245540,208,_ulp,,"Sony, C library, GCC"
+0x00245610,408,_b2d,,"Sony, C library, GCC"
+0x002457A8,388,_d2b,,"Sony, C library, GCC"
+0x00245930,204,_ratio,,"Sony, C library, GCC"
+0x00245A00,112,_mprec_log10,,"Sony, C library, GCC"
+0x00245A70,96,_read_r,,"Sony, C library, GCC"
+0x00245AD0,72,isinf,,"Sony, C library, GCC"
+0x00245B18,556,_strtoul_r,,"Sony, C library, GCC"
+0x00245D48,44,strtoul,,"Sony, C library, GCC"
+0x00245D78,232,__submore,,"Sony, C library, GCC"
+0x00245E60,392,ungetc,,"Sony, C library, GCC"
+0x00245FE8,180,_calloc_r,,"Sony, C library, GCC"
+0x002460A0,1440,_realloc_r,,"Sony, C library, GCC"
+0x00246640,16,RFU000_FullReset,,"Sony, C library, GCC"
+0x00246650,16,ResetEE,,"Sony, C library, GCC"
+0x00246660,16,SetGsCrt,,"Sony, C library, GCC"
+0x00246670,16,RFU003,,"Sony, C library, GCC"
+0x00246680,16,_Exit,,"Sony, C library, GCC"
+0x00246690,16,RFU005,,"Sony, C library, GCC"
+0x002466A0,16,_LoadExecPS2,,"Sony, C library, GCC"
+0x002466B0,16,_ExecPS2,,"Sony, C library, GCC"
+0x002466C0,16,RFU008,,"Sony, C library, GCC"
+0x002466D0,16,RFU009,,"Sony, C library, GCC"
+0x002466E0,16,AddSbusIntcHandler,,"Sony, C library, GCC"
+0x002466F0,16,RemoveSbusIntcHandler,,"Sony, C library, GCC"
+0x00246700,16,Interrupt2Iop,,"Sony, C library, GCC"
+0x00246710,16,SetVTLBRefillHandler,,"Sony, C library, GCC"
+0x00246720,16,SetVCommonHandler,,"Sony, C library, GCC"
+0x00246730,16,SetVInterruptHandler,,"Sony, C library, GCC"
+0x00246740,16,AddIntcHandler,,"Sony, C library, GCC"
+0x00246750,16,AddIntcHandler2,,"Sony, C library, GCC"
+0x00246760,16,RemoveIntcHandler,,"Sony, C library, GCC"
+0x00246770,16,AddDmacHandler,,"Sony, C library, GCC"
+0x00246780,16,AddDmacHandler2,,"Sony, C library, GCC"
+0x00246790,16,RemoveDmacHandler,,"Sony, C library, GCC"
+0x002467A0,16,_EnableIntc,,"Sony, C library, GCC"
+0x002467B0,16,_DisableIntc,,"Sony, C library, GCC"
+0x002467C0,16,_EnableDmac,,"Sony, C library, GCC"
+0x002467D0,16,_DisableDmac,,"Sony, C library, GCC"
+0x002467E0,16,SetAlarm,,"Sony, C library, GCC"
+0x002467F0,16,ReleaseAlarm,,"Sony, C library, GCC"
+0x00246800,16,_iEnableIntc,,"Sony, C library, GCC"
+0x00246810,16,_iDisableIntc,,"Sony, C library, GCC"
+0x00246820,16,_iEnableDmac,,"Sony, C library, GCC"
+0x00246830,16,_iDisableDmac,,"Sony, C library, GCC"
+0x00246840,16,iSetAlarm,,"Sony, C library, GCC"
+0x00246850,16,iReleaseAlarm,,"Sony, C library, GCC"
+0x00246860,16,CreateThread,,"Sony, C library, GCC"
+0x00246870,16,DeleteThread,,"Sony, C library, GCC"
+0x00246880,16,StartThread,,"Sony, C library, GCC"
+0x00246890,16,ExitThread,,"Sony, C library, GCC"
+0x002468A0,16,ExitDeleteThread,,"Sony, C library, GCC"
+0x002468B0,16,TerminateThread,,"Sony, C library, GCC"
+0x002468C0,16,iTerminateThread,,"Sony, C library, GCC"
+0x002468D0,16,DisableDispatchThread,,"Sony, C library, GCC"
+0x002468E0,16,EnableDispatchThread,,"Sony, C library, GCC"
+0x002468F0,16,ChangeThreadPriority,,"Sony, C library, GCC"
+0x00246900,16,iChangeThreadPriority,,"Sony, C library, GCC"
+0x00246910,16,RotateThreadReadyQueue,,"Sony, C library, GCC"
+0x00246920,16,_iRotateThreadReadyQueue,,"Sony, C library, GCC"
+0x00246930,16,ReleaseWaitThread,,"Sony, C library, GCC"
+0x00246940,16,iReleaseWaitThread,,"Sony, C library, GCC"
+0x00246950,16,GetThreadId,,"Sony, C library, GCC"
+0x00246960,16,ReferThreadStatus,,"Sony, C library, GCC"
+0x00246970,16,iReferThreadStatus,,"Sony, C library, GCC"
+0x00246980,16,SleepThread,,"Sony, C library, GCC"
+0x00246990,16,WakeupThread,,"Sony, C library, GCC"
+0x002469A0,16,_iWakeupThread,,"Sony, C library, GCC"
+0x002469B0,16,CancelWakeupThread,,"Sony, C library, GCC"
+0x002469C0,16,iCancelWakeupThread,,"Sony, C library, GCC"
+0x002469D0,16,SuspendThread,,"Sony, C library, GCC"
+0x002469E0,16,_iSuspendThread,,"Sony, C library, GCC"
+0x002469F0,16,ResumeThread,,"Sony, C library, GCC"
+0x00246A00,16,iResumeThread,,"Sony, C library, GCC"
+0x00246A10,16,JoinThread,,"Sony, C library, GCC"
+0x00246A20,16,RFU060,,"Sony, C library, GCC"
+0x00246A30,16,RFU061,,"Sony, C library, GCC"
+0x00246A40,16,EndOfHeap,,"Sony, C library, GCC"
+0x00246A50,16,RFU063,,"Sony, C library, GCC"
+0x00246A60,16,CreateSema,,"Sony, C library, GCC"
+0x00246A70,16,DeleteSema,,"Sony, C library, GCC"
+0x00246A80,16,SignalSema,,"Sony, C library, GCC"
+0x00246A90,16,iSignalSema,,"Sony, C library, GCC"
+0x00246AA0,16,WaitSema,,"Sony, C library, GCC"
+0x00246AB0,16,PollSema,,"Sony, C library, GCC"
+0x00246AC0,16,iPollSema,,"Sony, C library, GCC"
+0x00246AD0,16,ReferSemaStatus,,"Sony, C library, GCC"
+0x00246AE0,16,iReferSemaStatus,,"Sony, C library, GCC"
+0x00246AF0,16,RFU073,,"Sony, C library, GCC"
+0x00246B00,16,SetOsdConfigParam,,"Sony, C library, GCC"
+0x00246B10,16,GetOsdConfigParam,,"Sony, C library, GCC"
+0x00246B20,16,GetGsHParam,,"Sony, C library, GCC"
+0x00246B30,16,GetGsVParam,,"Sony, C library, GCC"
+0x00246B40,16,SetGsHParam,,"Sony, C library, GCC"
+0x00246B50,16,SetGsVParam,,"Sony, C library, GCC"
+0x00246B60,16,RFU080_CreateEventFlag,,"Sony, C library, GCC"
+0x00246B70,16,RFU081_DeleteEventFlag,,"Sony, C library, GCC"
+0x00246B80,16,RFU082_SetEventFlag,,"Sony, C library, GCC"
+0x00246B90,16,RFU083_iSetEventFlag,,"Sony, C library, GCC"
+0x00246BA0,16,RFU084_ClearEventFlag,,"Sony, C library, GCC"
+0x00246BB0,16,RFU085_iClearEventFlag,,"Sony, C library, GCC"
+0x00246BC0,16,RFU086_WaitEvnetFlag,,"Sony, C library, GCC"
+0x00246BD0,16,RFU087_PollEvnetFlag,,"Sony, C library, GCC"
+0x00246BE0,16,RFU088_iPollEvnetFlag,,"Sony, C library, GCC"
+0x00246BF0,16,RFU089_ReferEventFlagStatus,,"Sony, C library, GCC"
+0x00246C00,16,RFU090_iReferEventFlagStatus,,"Sony, C library, GCC"
+0x00246C10,16,RFU091,,"Sony, C library, GCC"
+0x00246C20,16,EnableIntcHandler,,"Sony, C library, GCC"
+0x00246C30,16,iEnableIntcHandler,,"Sony, C library, GCC"
+0x00246C40,16,DisableIntcHandler,,"Sony, C library, GCC"
+0x00246C50,16,iDisableIntcHandler,,"Sony, C library, GCC"
+0x00246C60,16,EnableDmacHandler,,"Sony, C library, GCC"
+0x00246C70,16,iEnableDmacHandler,,"Sony, C library, GCC"
+0x00246C80,16,DisableDmacHandler,,"Sony, C library, GCC"
+0x00246C90,16,iDisableDmacHandler,,"Sony, C library, GCC"
+0x00246CA0,16,KSeg0,,"Sony, C library, GCC"
+0x00246CB0,16,EnableCache,,"Sony, C library, GCC"
+0x00246CC0,16,DisableCache,,"Sony, C library, GCC"
+0x00246CD0,16,GetCop0,,"Sony, C library, GCC"
+0x00246CE0,16,FlushCache,,"Sony, C library, GCC"
+0x00246CF0,16,CpuConfig,,"Sony, C library, GCC"
+0x00246D00,16,iGetCop0,,"Sony, C library, GCC"
+0x00246D10,16,iFlushCache,,"Sony, C library, GCC"
+0x00246D20,16,iCpuConfig,,"Sony, C library, GCC"
+0x00246D30,16,sceSifStopDma,,"Sony, C library, GCC"
+0x00246D40,16,SetCPUTimerHandler,,"Sony, C library, GCC"
+0x00246D50,16,SetCPUTimer,,"Sony, C library, GCC"
+0x00246D60,16,SetOsdConfigParam2,,"Sony, C library, GCC"
+0x00246D70,16,GetOsdConfigParam2,,"Sony, C library, GCC"
+0x00246D80,16,GsGetIMR,,"Sony, C library, GCC"
+0x00246D90,16,iGsGetIMR,,"Sony, C library, GCC"
+0x00246DA0,16,GsPutIMR,,"Sony, C library, GCC"
+0x00246DB0,16,iGsPutIMR,,"Sony, C library, GCC"
+0x00246DC0,16,SetPgifHandler,,"Sony, C library, GCC"
+0x00246DD0,16,SetVSyncFlag,,"Sony, C library, GCC"
+0x00246DE0,16,RFU116,,"Sony, C library, GCC"
+0x00246DF0,16,_print,,"Sony, C library, GCC"
+0x00246E00,16,sceSifDmaStat,,"Sony, C library, GCC"
+0x00246E10,16,isceSifDmaStat,,"Sony, C library, GCC"
+0x00246E20,16,sceSifSetDma,,"Sony, C library, GCC"
+0x00246E30,16,isceSifSetDma,,"Sony, C library, GCC"
+0x00246E40,16,sceSifSetDChain,,"Sony, C library, GCC"
+0x00246E50,16,isceSifSetDChain,,"Sony, C library, GCC"
+0x00246E60,16,sceSifSetReg,,"Sony, C library, GCC"
+0x00246E70,16,sceSifGetReg,,"Sony, C library, GCC"
+0x00246E80,16,_ExecOSD,,"Sony, C library, GCC"
+0x00246E90,16,Deci2Call,,"Sony, C library, GCC"
+0x00246EA0,16,PSMode,,"Sony, C library, GCC"
+0x00246EB0,16,MachineType,,"Sony, C library, GCC"
+0x00246EC0,16,GetMemorySize,,"Sony, C library, GCC"
+0x00246ED0,16,_InitTLB,,"Sony, C library, GCC"
+0x00246EE0,12,sceResetttyinit,,"Sony, C library, GCC"
+0x00246EF0,144,VSync,,"Sony, C library, GCC"
+0x00246F80,164,VSync2,,"Sony, C library, GCC"
+0x00247028,124,write,,"Sony, C library, GCC"
+0x002470A8,116,read,,"Sony, C library, GCC"
+0x00247120,40,open,,"Sony, C library, GCC"
+0x00247148,8,close,,"Sony, C library, GCC"
+0x00247150,8,ioctl,,"Sony, C library, GCC"
+0x00247158,8,lseek,,"Sony, C library, GCC"
+0x00247160,172,sbrk,,"Sony, C library, GCC"
+0x00247210,8,isatty,,"Sony, C library, GCC"
+0x00247218,20,fstat,,"Sony, C library, GCC"
+0x00247230,8,getpid,,"Sony, C library, GCC"
+0x00247238,40,kill,,"Sony, C library, GCC"
+0x00247260,40,stat,,"Sony, C library, GCC"
+0x00247288,40,unlink,,"Sony, C library, GCC"
+0x002472B0,164,_sceSDC,,"Sony, C library, GCC"
+0x00247358,124,SyncDCache,,"Sony, C library, GCC"
+0x002473D8,20,iSyncDCache,,"Sony, C library, GCC"
+0x002473F0,164,_sceIDC,,"Sony, C library, GCC"
+0x00247498,124,InvalidDCache,,"Sony, C library, GCC"
+0x00247518,20,iInvalidDCache,,"Sony, C library, GCC"
+0x00247530,16,QueryIntrContext,,"Sony, C library, GCC"
+0x00247540,104,DisableIntc,,"Sony, C library, GCC"
+0x002475A8,104,EnableIntc,,"Sony, C library, GCC"
+0x00247610,104,DisableDmac,,"Sony, C library, GCC"
+0x00247678,104,EnableDmac,,"Sony, C library, GCC"
+0x002476E0,32,iEnableIntc,,"Sony, C library, GCC"
+0x00247700,32,iDisableIntc,,"Sony, C library, GCC"
+0x00247720,32,iEnableDmac,,"Sony, C library, GCC"
+0x00247740,32,iDisableDmac,,"Sony, C library, GCC"
+0x00247760,16,setup,,"Sony, C library, GCC"
+0x00247770,16,Copy,,"Sony, C library, GCC"
+0x00247780,56,kCopy,,"Sony, C library, GCC"
+0x002477B8,16,GetEntryAddress,,"Sony, C library, GCC"
+0x002477C8,212,InitAlarm,,"Sony, C library, GCC"
+0x002478A0,216,topThread,,"Sony, C library, GCC"
+0x00247978,212,InitThread,,"Sony, C library, GCC"
+0x00247A50,148,iWakeupThread,,"Sony, C library, GCC"
+0x00247AE8,124,iRotateThreadReadyQueue,,"Sony, C library, GCC"
+0x00247B68,152,iSuspendThread,,"Sony, C library, GCC"
+0x00247C00,36,QueueInit,,"Sony, C library, GCC"
+0x00247C28,60,QueuePeekWriteDone,,"Sony, C library, GCC"
+0x00247C68,60,QueuePeekReadDone,,"Sony, C library, GCC"
+0x00247CA8,404,sceTtyHandler,,"Sony, C library, GCC"
+0x00247E40,336,sceTtyWrite,,"Sony, C library, GCC"
+0x00247F90,208,sceTtyRead,,"Sony, C library, GCC"
+0x00248060,188,sceTtyInit,,"Sony, C library, GCC"
+0x00248120,56,kputchar,,"Sony, C library, GCC"
+0x00248158,176,deci2Putchar,,"Sony, C library, GCC"
+0x00248208,52,serialPutchar,,"Sony, C library, GCC"
+0x00248240,144,ftoi,,"Sony, C library, GCC"
+0x002482D0,360,printfloat,,"Sony, C library, GCC"
+0x00248438,1480,_printf,,"Sony, C library, GCC"
+0x00248A00,56,kprintf,,"Sony, C library, GCC"
+0x00248A38,96,scePrintf,,"Sony, C library, GCC"
+0x00248A98,28,_set_sreg,,"Sony, C library, GCC"
+0x00248AB8,12,_change_addr,,"Sony, C library, GCC"
+0x00248AC8,24,sceSifGetSreg,,"Sony, C library, GCC"
+0x00248AE0,28,sceSifSetSreg,,"Sony, C library, GCC"
+0x00248B00,12,sceSifGetDataTable,,"Sony, C library, GCC"
+0x00248B10,640,sceSifInitCmd,,"Sony, C library, GCC"
+0x00248D90,52,sceSifExitCmd,,"Sony, C library, GCC"
+0x00248DC8,24,sceSifSetCmdBuffer,,"Sony, C library, GCC"
+0x00248DE0,24,sceSifSetSysCmdBuffer,,"Sony, C library, GCC"
+0x00248DF8,44,sceSifAddCmdHandler,,"Sony, C library, GCC"
+0x00248E28,40,sceSifRemoveCmdHandler,,"Sony, C library, GCC"
+0x00248E50,308,_sceSifSendCmd,,"Sony, C library, GCC"
+0x00248F88,60,sceSifSendCmd,,"Sony, C library, GCC"
+0x00248FC8,60,isceSifSendCmd,,"Sony, C library, GCC"
+0x00249008,296,_sceSifCmdIntrHdlr,,"Sony, C library, GCC"
+0x00249130,176,sceSifWriteBackDCache,,"Sony, C library, GCC"
+0x002491E0,412,sceSifInitRpc,,"Sony, C library, GCC"
+0x00249380,36,sceSifExitRpc,,"Sony, C library, GCC"
+0x002493A8,168,_sceRpcGetPacket,,"Sony, C library, GCC"
+0x00249450,28,_sceRpcFreePacket,,"Sony, C library, GCC"
+0x00249470,48,_sceRpcGetFPacket,,"Sony, C library, GCC"
+0x002494A0,64,_sceRpcGetFPacket2,,"Sony, C library, GCC"
+0x002494E0,180,_request_end,,"Sony, C library, GCC"
+0x00249598,96,_request_rdata,,"Sony, C library, GCC"
+0x002495F8,344,sceSifGetOtherData,,"Sony, C library, GCC"
+0x00249750,76,_search_svdata,,"Sony, C library, GCC"
+0x002497A0,176,_request_bind,,"Sony, C library, GCC"
+0x00249850,320,sceSifBindRpc,,"Sony, C library, GCC"
+0x00249990,140,_request_call,,"Sony, C library, GCC"
+0x00249A20,492,sceSifCallRpc,,"Sony, C library, GCC"
+0x00249C10,60,sceSifCheckStatRpc,,"Sony, C library, GCC"
+0x00249C50,148,sceSifSetRpcQueue,,"Sony, C library, GCC"
+0x00249CE8,208,sceSifRegisterRpc,,"Sony, C library, GCC"
+0x00249DB8,148,sceSifRemoveRpc,,"Sony, C library, GCC"
+0x00249E50,144,sceSifRemoveRpcQueue,,"Sony, C library, GCC"
+0x00249EE0,88,sceSifGetNextRequest,,"Sony, C library, GCC"
+0x00249F38,452,sceSifExecRequest,,"Sony, C library, GCC"
+0x0024A100,64,sceSifRpcLoop,,"Sony, C library, GCC"
+0x0024A140,92,_sceFsIobSemaMK,,"Sony, C library, GCC"
+0x0024A1A0,136,new_iob,,"Sony, C library, GCC"
+0x0024A228,108,get_iob,,"Sony, C library, GCC"
+0x0024A298,960,_sceFs_Rcv_Intr,,"Sony, C library, GCC"
+0x0024A658,76,_sceFsSemInit,,"Sony, C library, GCC"
+0x0024A6A8,44,_sceFsWaitS,,"Sony, C library, GCC"
+0x0024A6D8,12,_sceFsSigSema,,"Sony, C library, GCC"
+0x0024A6E8,144,scePowerOffHandler,,"Sony, C library, GCC"
+0x0024A778,44,_sceFs_Poff_Intr,,"Sony, C library, GCC"
+0x0024A7A8,456,sceFsInit,,"Sony, C library, GCC"
+0x0024A970,140,_fs_version,,"Sony, C library, GCC"
+0x0024AA00,52,sceFsReset,,"Sony, C library, GCC"
+0x0024AA38,644,sceOpen,,"Sony, C library, GCC"
+0x0024ACC0,380,sceClose,,"Sony, C library, GCC"
+0x0024AE40,568,sceLseek,,"Sony, C library, GCC"
+0x0024B078,624,sceRead,,"Sony, C library, GCC"
+0x0024B2E8,704,sceWrite,,"Sony, C library, GCC"
+0x0024B5A8,844,sceIoctl,,"Sony, C library, GCC"
+0x0024B8F8,476,sceIoctl2,,"Sony, C library, GCC"
+0x0024BAD8,420,_sceCallCode,,"Sony, C library, GCC"
+0x0024BC80,28,sceRemove,,"Sony, C library, GCC"
+0x0024BCA0,428,sceMkdir,,"Sony, C library, GCC"
+0x0024BE50,28,sceRmdir,,"Sony, C library, GCC"
+0x0024BE70,620,sceFormat,,"Sony, C library, GCC"
+0x0024C0E0,288,sceAddDrv,,"Sony, C library, GCC"
+0x0024C200,28,sceDelDrv,,"Sony, C library, GCC"
+0x0024C220,200,sceDopen,,"Sony, C library, GCC"
+0x0024C2E8,360,sceDclose,,"Sony, C library, GCC"
+0x0024C450,344,sceDread,,"Sony, C library, GCC"
+0x0024C5A8,416,sceGetstat,,"Sony, C library, GCC"
+0x0024C748,572,sceChstat,,"Sony, C library, GCC"
+0x0024C988,496,sceRename,,"Sony, C library, GCC"
+0x0024CB78,28,sceChdir,,"Sony, C library, GCC"
+0x0024CB98,408,sceSync,,"Sony, C library, GCC"
+0x0024CD30,620,sceMount,,"Sony, C library, GCC"
+0x0024CFA0,28,sceUmount,,"Sony, C library, GCC"
+0x0024CFC0,568,sceLseek64,,"Sony, C library, GCC"
+0x0024D1F8,568,sceDevctl,,"Sony, C library, GCC"
+0x0024D430,480,sceSymlink,,"Sony, C library, GCC"
+0x0024D610,456,sceReadlink,,"Sony, C library, GCC"
+0x0024D7D8,136,sceSifInitIopHeap,,"Sony, C library, GCC"
+0x0024D860,112,sceSifAllocIopHeap,,"Sony, C library, GCC"
+0x0024D8D0,128,sceSifAllocSysMemory,,"Sony, C library, GCC"
+0x0024D950,120,sceSifFreeSysMemory,,"Sony, C library, GCC"
+0x0024D9C8,28,sceSifFreeIopHeap,,"Sony, C library, GCC"
+0x0024D9E8,240,sceSifLoadIopHeap,,"Sony, C library, GCC"
+0x0024DAD8,256,_lf_bind,,"Sony, C library, GCC"
+0x0024DBD8,140,_lf_version,,"Sony, C library, GCC"
+0x0024DC68,56,sceSifLoadFileReset,,"Sony, C library, GCC"
+0x0024DCA0,520,_sceSifLoadModuleBuffer,,"Sony, C library, GCC"
+0x0024DEA8,520,sceSifStopModule,,"Sony, C library, GCC"
+0x0024E0B0,144,sceSifUnloadModule,,"Sony, C library, GCC"
+0x0024E140,160,sceSifSearchModuleByName,,"Sony, C library, GCC"
+0x0024E1E0,144,sceSifSearchModuleByAddress,,"Sony, C library, GCC"
+0x0024E270,28,sceSifLoadModuleBuffer,,"Sony, C library, GCC"
+0x0024E290,28,sceSifLoadStartModuleBuffer,,"Sony, C library, GCC"
+0x0024E2B0,548,_sceSifLoadModule,,"Sony, C library, GCC"
+0x0024E4D8,32,sceSifLoadModule,,"Sony, C library, GCC"
+0x0024E4F8,28,sceSifLoadStartModule,,"Sony, C library, GCC"
+0x0024E518,260,_sceSifLoadElfPart,,"Sony, C library, GCC"
+0x0024E620,28,sceSifLoadElfPart,,"Sony, C library, GCC"
+0x0024E640,40,sceSifLoadElf,,"Sony, C library, GCC"
+0x0024E668,236,sceSifGetIopAddr,,"Sony, C library, GCC"
+0x0024E758,220,sceSifSetIopAddr,,"Sony, C library, GCC"
+0x0024E838,316,sceSifResetIop,,"Sony, C library, GCC"
+0x0024E978,40,sceSifIsAliveIop,,"Sony, C library, GCC"
+0x0024E9A0,56,sceSifSyncIop,,"Sony, C library, GCC"
+0x0024E9D8,272,sceSifRebootIop,,"Sony, C library, GCC"
+0x0024EAE8,72,DIntr,,"Sony, C library, GCC"
+0x0024EB30,24,EIntr,,"Sony, C library, GCC"
+0x0024EB48,72,supplement_crt0,,"Sony, C library, GCC"
+0x0024EB90,52,kFindAddress,,"Sony, C library, GCC"
+0x0024EBC8,16,FindAddress,,"Sony, C library, GCC"
+0x0024EBD8,60,GetSystemCallTableEntry,,"Sony, C library, GCC"
+0x0024EC18,16,setup,,"Sony, C library, GCC"
+0x0024EC28,28,_setup,,"Sony, C library, GCC"
+0x0024EC48,60,_InitSys,,"Sony, C library, GCC"
+0x0024EC88,16,setup,,"Sony, C library, GCC"
+0x0024EC98,16,Copy,,"Sony, C library, GCC"
+0x0024ECA8,56,kCopy,,"Sony, C library, GCC"
+0x0024ECE0,16,GetEntryAddress,,"Sony, C library, GCC"
+0x0024ECF0,104,PatchIsNeeded,,"Sony, C library, GCC"
+0x0024ED58,172,InitExecPS2,,"Sony, C library, GCC"
+0x0024EE08,8,TerminateLibrary,,"Sony, C library, GCC"
+0x0024EE10,92,ExecPS2,,"Sony, C library, GCC"
+0x0024EE70,72,LoadExecPS2,,"Sony, C library, GCC"
+0x0024EEB8,40,Exit,,"Sony, C library, GCC"
+0x0024EEE0,56,ExecOSD,,"Sony, C library, GCC"
+0x0024EF18,68,sceDeci2Open,,"Sony, C library, GCC"
+0x0024EF60,36,sceDeci2Close,,"Sony, C library, GCC"
+0x0024EF88,48,sceDeci2ReqSend,,"Sony, C library, GCC"
+0x0024EFB8,36,sceDeci2Poll,,"Sony, C library, GCC"
+0x0024EFE0,52,sceDeci2ExRecv,,"Sony, C library, GCC"
+0x0024F018,52,sceDeci2ExSend,,"Sony, C library, GCC"
+0x0024F050,48,sceDeci2ExReqSend,,"Sony, C library, GCC"
+0x0024F080,36,sceDeci2ExLock,,"Sony, C library, GCC"
+0x0024F0A8,36,sceDeci2ExUnLock,,"Sony, C library, GCC"
+0x0024F0D0,36,kputs,,"Sony, C library, GCC"
+0x0024F0F8,96,SetTLBHandler,,"Sony, C library, GCC"
+0x0024F158,132,SetDebugHandler,,"Sony, C library, GCC"
+0x0024F1E0,16,Copy,,"Sony, C library, GCC"
+0x0024F1F0,56,kCopy,,"Sony, C library, GCC"
+0x0024F228,16,GetEntryAddress,,"Sony, C library, GCC"
+0x0024F238,16,setup,,"Sony, C library, GCC"
+0x0024F248,180,InitTLBFunctions,,"Sony, C library, GCC"
+0x0024F300,16,PutTLBEntry,,"Sony, C library, GCC"
+0x0024F310,16,iPutTLBEntry,,"Sony, C library, GCC"
+0x0024F320,16,_SetTLBEntry,,"Sony, C library, GCC"
+0x0024F330,48,SetTLBEntry,,"Sony, C library, GCC"
+0x0024F360,16,iSetTLBEntry,,"Sony, C library, GCC"
+0x0024F370,16,GetTLBEntry,,"Sony, C library, GCC"
+0x0024F380,16,iGetTLBEntry,,"Sony, C library, GCC"
+0x0024F390,16,ProbeTLBEntry,,"Sony, C library, GCC"
+0x0024F3A0,16,iProbeTLBEntry,,"Sony, C library, GCC"
+0x0024F3B0,16,ExpandScratchPad,,"Sony, C library, GCC"
+0x0024F3C0,64,InitTLB,,"Sony, C library, GCC"
+0x0024F400,500,InitTLB32MB,,"Sony, C library, GCC"
+0x0024F600,284,_kTLBException,,"Sony, C library, GCC"
+0x0024F740,244,_kExitTLBHandler,,"Sony, C library, GCC"
+0x0024F840,284,_kDebugException,,"Sony, C library, GCC"
+0x0024F960,1684,__divdi3,,"Sony, C library, GCC"
+0x0024FFF8,1680,__moddi3,,"Sony, C library, GCC"
