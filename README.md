@@ -1,4 +1,33 @@
-# Go Go Golf (Europe) decompilation
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
+  <img src="docs/readme/banner-light.svg" alt="Go Go Golf. Europe. It came two years late. With the share of its functions and code matched so far." width="100%">
+</picture>
+
+<div align="center">
+
+*A byte-matching decompilation of Go Go Golf (Europe)*<br>
+*(PlayStation 2): C that the original compiler turns back*<br>
+*into the game's own instructions, function by function.*
+
+</div>
+
+<div align="center">
+
+<sub>[status](docs/status.svg) &nbsp;·&nbsp; [open questions](docs/open-questions.md) &nbsp;·&nbsp; [which C gives which code](docs/idioms.md) &nbsp;·&nbsp; [the source rules](AGENTS.md)</sub>
+
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-how-it-works-dark.svg">
+  <img src="docs/readme/heading-how-it-works-light.svg" alt="How it works" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/how-it-works-dark.svg">
+  <img src="docs/readme/how-it-works-light.svg" alt="The source in src/ is compiled again with the original compiler and options, and compared with the original, function by function." width="100%">
+</picture>
 
 A byte-matching decompilation of **Go Go Golf (Europe)**, PlayStation 2, SLES-51055.
 The game came out in Japan two years earlier, in August 2000, as Magical Sports Go Go Golf (SLPS-20037).
@@ -8,10 +37,12 @@ The disc shipped unoptimised and with its debug info, so types, names and source
 
 docs/open-questions.md says what the bytes don't settle.
 
-No executable, picture, sound or other file from a disc is in this repository, and neither is a compiler. You need your own copy of the
-game. This is an unofficial project, not connected with the game's developer or publishers.
+<a id="setup"></a>
 
-## Setup
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-setup-dark.svg">
+  <img src="docs/readme/heading-setup-light.svg" alt="Setup" width="100%">
+</picture>
 
 1. Put your disc's `SLES_510.55` in `orig/`. SHA-1: `656c1486bc00b452b55467aa11bf09e647f2eed7`
 2. Get `ee-gcc2.96` and `ee-gcc2.9-991111` from [decompme/compilers](https://github.com/decompme/compilers), each in a folder of its name
@@ -22,7 +53,12 @@ game. This is an unofficial project, not connected with the game's developer or 
 
 You need Python 3.9 or later. `pip install capstone` adds instruction text to the listings.
 
-## Commands
+<a id="commands"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-working-dark.svg">
+  <img src="docs/readme/heading-working-light.svg" alt="Commands" width="100%">
+</picture>
 
 Run them from the top of the repository. On Windows, put `wsl.exe -e` in front of the C tools (those in `build/bin/`).
 
@@ -38,7 +74,21 @@ build/bin/older NAME                 the Japanese release's version, line by lin
 build/bin/older check                does the Japanese release have the tests that config/older-tests.csv lists?
 ```
 
-## Compiler
+<table>
+<tr>
+<td>
+<details>
+<summary><b>The progress map</b></summary>
+
+<img src="docs/status.svg" alt="Progress map" width="780">
+
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`.</sub>
+
+<!-- status:figures -->1,494 of 1,494 functions matched (100%), 688,080 of 688,080 bytes (100%).
+
+</details>
+<details>
+<summary><b>Compiler</b></summary>
 
 | | |
 |---|---|
@@ -57,9 +107,11 @@ The game was probably built with another 2.96 release, which isn't available. Tw
 | without the one for floats | 1,130. 61 are lost and none is gained |
 | without the one for loops, or with 8 or 10 instructions | 1,177. 14 are lost and none is gained |
 
-[Hard Hitter Tennis](https://github.com/lemiur/hard-hitter-tennis-decomp#compiler) has the same recipe and more of the evidence; `tools/cc.sh` has the places.
+[Hard Hitter Tennis](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp#compiler) has the same recipe and more of the evidence; `tools/cc.sh` has the places.
 
-## Layout
+</details>
+<details>
+<summary><b>Layout</b></summary>
 
 | Path | |
 |---|---|
@@ -68,25 +120,44 @@ The game was probably built with another 2.96 release, which isn't available. Tw
 | `include/library.h` | the library functions the game calls, written by hand from their public interfaces, and the macros |
 | `config/` | the compiler settings, and generated lists of every function, variable and symbol |
 | `config/older-tests.csv` | the empty tests and unreachable code that only the Japanese release shows (AGENTS.md) |
-| `tools/` | the build, the comparison and the drafting tools, from the Hard Hitter projects. [Hard Hitter Tennis](https://github.com/lemiur/hard-hitter-tennis-decomp) has their self-tests |
+| `tools/` | the build, the comparison and the drafting tools, from the Hard Hitter projects. [Hard Hitter Tennis](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp) has their self-tests |
 | `docs/idioms.md` | which C gives which instructions with these compilers |
 | `docs/open-questions.md` | what the bytes don't settle, by file |
 | `AGENTS.md` | the source rules |
 
 **Left out:** libpng and zlib, 19 files of `kernelRW/`. They are public source.
 
-## Open
+</details>
+<details>
+<summary><b>Open</b></summary>
 
 - The constants have their recorded names, but the bytes can't show whether a name is the right one at each place.
 - The game was never run for this project. What the comments say about screens, sounds and bugs comes from reading the code.
 - There is no link step: functions are compared one by one, and no complete executable is built.
 - RenderWare, Sony's libraries and the C library are not part of the functions counted here.
 
-## Related projects
+</details>
+<details>
+<summary><b>Related projects</b></summary>
 
 Hard Hitter is a tennis series by the same studio. It shares modules, such as memory, sprites and textures, and most of these tools.
 
 | Release | Repository |
 |---|---|
-| Magical Sports Go Go Golf, Japan (SLPS-20037), the older state of the same source | [go-go-golf-japan-decomp](https://github.com/lemiur/go-go-golf-japan-decomp) |
-| Hard Hitter Tennis, USA (SLUS-20568) | [hard-hitter-tennis-decomp](https://github.com/lemiur/hard-hitter-tennis-decomp) |
+| Magical Sports Go Go Golf, Japan (SLPS-20037), the older state of the same source | [go-go-golf-japan-decomp](https://github.com/Byrgenwerth-Labs/go-go-golf-japan-decomp) |
+| Hard Hitter Tennis, USA (SLUS-20568) | [hard-hitter-tennis-decomp](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp) |
+
+</details>
+<details>
+<summary><b>Disclaimer</b></summary>
+
+No executable, picture, sound or other file from a disc is in this repository, and neither is a compiler. You need your own copy of the
+game. This is an unofficial project, not connected with the game's developer or publishers.
+
+Rights holders who have a concern about this repository can write to the e-mail address on
+[the organization's GitHub profile](https://github.com/Byrgenwerth-Labs).
+
+</details>
+</td>
+</tr>
+</table>
