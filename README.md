@@ -82,9 +82,11 @@ build/bin/older check                does the Japanese release have the tests th
 
 <img src="docs/status.svg" alt="Progress map" width="780">
 
-<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`. `python tools/progress_report.py FILE` writes the same figures as an objdiff report, which [ByteMatch](https://bytematch.dev) reads.</sub>
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`. `python tools/progress_report.py FILE` writes an objdiff report for [ByteMatch](https://bytematch.dev); it counts every function, the libraries included.</sub>
 
 <!-- status:figures -->1,494 of 1,494 functions matched (100%), 688,080 of 688,080 bytes (100%).
+
+<!-- whole:figures -->With the libraries that the program contains: 1,750 of 3,934 functions (44.48%), 832,024 of 1,373,072 bytes (60.60%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/go-go-golf-europe-decomp) shows these.
 
 <!-- linked:figures -->Linked: 69 of 85 files, 534,988 of 688,080 bytes (77.75%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
 
@@ -92,7 +94,7 @@ build/bin/older check                does the Japanese release have the tests th
 <details>
 <summary><b>What is missing</b></summary>
 
-The map and the figures count the code that this project decompiles: 688,080 of the 1,454,784 bytes of code in the executable (47%). The rest isn't here:
+The map and the first line of figures count the code of `src/`: 688,080 of the 1,454,784 bytes of code in the executable (47%). The rest isn't here:
 
 | What | Functions | Bytes | |
 |---|---|---|---|
@@ -102,7 +104,7 @@ The map and the figures count the code that this project decompiles: 688,080 of 
 
 The programs for the vector units, 76,848 bytes, are here: 15 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLES_510.55 vu` compares them with the original, and all are identical. The figures don't count them.
 
-More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: libpng 1.2.0 and zlib 1.1.3. Of its 259 functions 256 match (143,944 bytes), with everything they refer to; 3 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The figures don't count them. libpng and zlib are other people's work under their own licences, which stand in `named/libpng/LICENSE` and in their files.
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: libpng 1.2.0 and zlib 1.1.3. Of its 259 functions 256 match (143,944 bytes), with everything they refer to; 3 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The map doesn't count them; the figures with the libraries do. libpng and zlib are other people's work under their own licences, which stand in `named/libpng/LICENSE` and in their files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
