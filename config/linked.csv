@@ -1,0 +1,86 @@
+file,bytes,linked,why
+anm/anm.c,3628,yes,
+anm/anm_tmct.c,464,yes,
+ball/ball.c,1456,yes,
+ball/ball_mov.c,23228,yes,
+calg/calg.c,6232,yes,
+cam/cam.c,3596,yes,
+cls/cls.c,9432,yes,
+club/club.c,664,yes,
+cors/cors.c,28952,yes,
+dat/dat.c,700,yes,
+dbg/dbg.c,836,yes,
+dbg/dbg_font.c,1240,yes,
+dbg/dbg_menu.c,3204,yes,
+dpt/dpt.c,1208,yes,
+game/game.c,15424,yes,
+game/game_cam.c,49264,yes,
+game/game_cpi.c,2748,yes,
+game/game_cpu.c,4072,yes,
+game/game_dbg.c,428,yes,
+game/game_drw.c,39772,yes,
+game/game_efc.c,5060,yes,
+game/game_lcl.c,22020,yes,
+game/game_leb.c,7884,yes,
+game/game_lnz.c,1896,yes,
+game/game_npc.c,10148,yes,
+game/game_scb.c,3828,yes,
+game/game_se.c,10972,yes,
+game/game_sht.c,21796,yes,
+game/game_spr.c,19268,yes,
+game/game_tin.c,4692,yes,
+game/game_tpr.c,4344,yes,
+game/game_tsk.c,17236,yes,
+game/game_vib.c,784,yes,
+gsnd/gsnd.c,4676,yes,
+gsnd/gsnd_jik.c,10080,yes,
+ipt/ipt.c,6668,no,.text: 1 of 1667 words differ
+kernelRW/camera.c,4136,yes,
+kernelRW/cdrom.c,12812,yes,
+kernelRW/gmain.c,1716,yes,
+kernelRW/kernel.c,2068,no,.text: 7 of 517 words differ
+kernelRW/malloc.c,724,yes,
+kernelRW/mtpng.c,4288,yes,
+kernelRW/skeleton.c,1692,yes,
+kernelRW/sky.c,2248,yes,
+kernelRW/utils.c,5000,yes,
+kernelRW/vuld.c,4488,yes,
+lgt/lgt.c,2136,yes,
+main/main.c,9540,yes,
+mem/mem.c,10248,yes,
+movie/audiodec.c,3212,yes,
+movie/disp.c,1192,yes,
+movie/movmain.c,6768,yes,
+movie/read.c,1324,yes,
+movie/strfile.c,644,yes,
+movie/vibuf.c,8192,yes,
+movie/videodec.c,2860,yes,
+movie/vobuf.c,956,yes,
+opening/coursesopen.c,4968,no,.text: 4 of 1242 words differ
+opening/csopen.c,14236,no,.text: 92 of 3559 words differ
+opening/dsopen.c,21360,no,.text: 82 of 5340 words differ
+opening/giopen.c,268,no,.text: 1 of 67 words differ
+opening/gmopen.c,5300,no,.text: 7 of 1325 words differ
+opening/mcmain.c,18820,yes,
+opening/mcsl.c,19328,no,.text: 4 of 4832 words differ
+opening/mvopen.c,3440,no,.text: 14 of 860 words differ
+opening/nsopen.c,7008,no,.text: 5 of 1752 words differ
+opening/opening.c,4064,no,.text: 40 of 1016 words differ
+opening/opensub.c,27200,no,.text: 175 of 6800 words differ
+opening/readall.c,604,yes,
+opening/rsopen.c,22684,no,.text: 106 of 5671 words differ
+opening/rwopen.c,32720,yes,
+opening/terminal.c,8900,no,.sdata: 2 of 17 words differ; .text: 5 of 2225 words differ
+plyr/plyr.c,12824,yes,
+plyr/plyr_cpu.c,2016,yes,
+rnd/rnd.c,360,yes,
+sound/delay.c,896,yes,
+sound/iop.c,1492,no,.text: 12 of 373 words differ
+sound/remote.c,1736,yes,
+sound/sound.c,4108,no,.text: 50 of 1027 words differ
+sound/vag.c,4980,yes,
+spr/spr.c,9192,yes,
+tex/tex.c,6712,yes,
+trc/trc.c,1972,yes,
+tsk/tsk.c,2892,yes,
+utl/utl.c,13856,yes,
