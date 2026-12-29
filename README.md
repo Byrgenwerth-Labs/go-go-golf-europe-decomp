@@ -98,10 +98,11 @@ The map and the figures count the code that this project decompiles: 688,080 of 
 |---|---|---|---|
 | Libraries that come with the tools: Sony's, the C library, GCC's | 843 | 171,100 | part of every PS2 game |
 | RenderWare, with the libpng and zlib in it | 1338 | 362,340 | Criterion's library |
-| libpng and zlib | 259 | 152,588 | public source |
 | Without a name: the space between functions, and small pieces of the libraries |  | 3,828 |  |
 
 The programs for the vector units, 76,848 bytes, are here: 15 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLES_510.55 vu` compares them with the original, and all are identical. The figures don't count them.
+
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: libpng 1.2.0 and zlib 1.1.3. Of its 259 functions 256 match (143,944 bytes), with everything they refer to; 3 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The figures don't count them. libpng and zlib are other people's work under their own licences, which stand in `named/libpng/LICENSE` and in their files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
@@ -146,7 +147,7 @@ The game was probably built with another 2.96 release, which isn't available. Tw
 | `docs/open-questions.md` | what the bytes don't settle, by file |
 | `AGENTS.md` | the source rules |
 
-**Left out:** libpng and zlib, 19 files of `kernelRW/`. They are public source.
+**In `named/`:** libpng and zlib, 19 files of `kernelRW/`. They are public source.
 
 </details>
 <details>
@@ -155,7 +156,7 @@ The game was probably built with another 2.96 release, which isn't available. Tw
 - The constants have their recorded names, but the bytes can't show whether a name is the right one at each place.
 - The game was never run for this project. What the comments say about screens, sounds and bugs comes from reading the code.
 - There is no link step: functions are compared one by one, and no complete executable is built.
-- RenderWare, Sony's libraries and the C library are not part of the functions counted here.
+- RenderWare, Sony's libraries and the C library are not part of the functions counted here; `named/` has what is written of them.
 
 </details>
 <details>

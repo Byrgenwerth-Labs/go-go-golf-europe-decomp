@@ -1,0 +1,32 @@
+[
+  {
+    "files": [
+      "named/libpng/adler32.c",
+      "named/libpng/crc32.c",
+      "named/libpng/infblock.c",
+      "named/libpng/infcodes.c",
+      "named/libpng/inffast.c",
+      "named/libpng/inflate.c",
+      "named/libpng/inftrees.c",
+      "named/libpng/infutil.c",
+      "named/libpng/png.c",
+      "named/libpng/pngerror.c",
+      "named/libpng/pngget.c",
+      "named/libpng/pngmem.c",
+      "named/libpng/pngread.c",
+      "named/libpng/pngrio.c",
+      "named/libpng/pngrtran.c",
+      "named/libpng/pngrutil.c",
+      "named/libpng/pngset.c",
+      "named/libpng/pngtrans.c",
+      "named/libpng/zutil.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.96/lib/gcc-lib/ee/2.96-ee-001003-1/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O0 -g -G8 -fno-common -DNO_ERRNO_H",
+    "include": [
+      "named/libpng/include"
+    ]
+  }
+]
