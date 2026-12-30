@@ -1209,7 +1209,6 @@ address,size,name,file,what
 0x00221948,152,sceCdGetError,,"Sony, C library, GCC"
 0x002219E0,184,sceCdStatus,,"Sony, C library, GCC"
 0x00222AF0,132,sceSdTransToIOP,,"Sony, C library, GCC"
-0x00222D78,212,sceSdRemoteCallbackInit,,"Sony, C library, GCC"
 0x00222E50,100,_sdrCBThread,,RenderWare
 0x00222EB8,224,_sdrCB,,RenderWare
 0x00224528,48,_lmcGetClientPtr,,RenderWare
@@ -1312,18 +1311,6 @@ address,size,name,file,what
 0x00230300,140,AdjustTime,,RenderWare
 0x00230390,8,sceScfGetGMTfromRTC,,"Sony, C library, GCC"
 0x00230398,72,sceScfGetLocalTimefromRTC,,"Sony, C library, GCC"
-0x002303E0,448,ceil,,"Sony, C library, GCC"
-0x002306A8,472,floor,,"Sony, C library, GCC"
-0x00230978,680,atanf,,"Sony, C library, GCC"
-0x00232E88,1308,__ieee754_rem_pio2,,"Sony, C library, GCC"
-0x002333A8,772,__ieee754_sqrt,,"Sony, C library, GCC"
-0x002336B0,1072,__ieee754_acosf,,"Sony, C library, GCC"
-0x00233AE0,744,__ieee754_atan2f,,"Sony, C library, GCC"
-0x00233DC8,2188,__ieee754_powf,,"Sony, C library, GCC"
-0x00234A38,312,__ieee754_sqrtf,,"Sony, C library, GCC"
-0x00234B70,588,__kernel_cos,,"Sony, C library, GCC"
-0x002366B0,660,__kernel_tanf,,"Sony, C library, GCC"
-0x00236E10,508,rint,,"Sony, C library, GCC"
 0x00237468,1404,__udivdi3,,"Sony, C library, GCC"
 0x002379E8,1384,__umoddi3,,"Sony, C library, GCC"
 0x00237FF8,232,__floatdisf,,"Sony, C library, GCC"
@@ -1365,13 +1352,11 @@ address,size,name,file,what
 0x0023A5E8,92,__unpack_f,,"Sony, C library, GCC"
 0x0023A648,44,__make_fp,,"Sony, C library, GCC"
 0x0023A960,208,__pack_f,,"Sony, C library, GCC"
-0x0023AA30,24,abort,,"Sony, C library, GCC"
 0x0023B330,84,fprintf,,"Sony, C library, GCC"
 0x0023B4F8,756,_free_r,,"Sony, C library, GCC"
 0x0023B7F0,364,_malloc_trim_r,,"Sony, C library, GCC"
 0x0023C7B0,600,malloc_extend_top,,"Sony, C library, GCC"
 0x0023CA08,1832,_malloc_r,,"Sony, C library, GCC"
-0x0023D210,148,memcmp,,RenderWare
 0x0023D2A4,176,memcpy,,RenderWare
 0x0023D354,260,memmove,,RenderWare
 0x0023D458,192,memset,,RenderWare
@@ -1384,7 +1369,6 @@ address,size,name,file,what
 0x002409A8,5728,_vfprintf_r,,"Sony, C library, GCC"
 0x00242008,448,cvt,,"Sony, C library, GCC"
 0x002421C8,220,exponent,,"Sony, C library, GCC"
-0x00243278,128,asctime_r,,"Sony, C library, GCC"
 0x00244820,184,__sflags,,"Sony, C library, GCC"
 0x00244968,12,_localeconv_r,,"Sony, C library, GCC"
 0x00245FE8,180,_calloc_r,,"Sony, C library, GCC"

@@ -86,7 +86,7 @@ build/bin/older check                does the Japanese release have the tests th
 
 <!-- status:figures -->1,494 of 1,494 functions matched (100%), 688,080 of 688,080 bytes (100%).
 
-<!-- whole:figures -->With the libraries that the program contains: 2,424 of 3,934 functions (61.62%), 934,096 of 1,372,388 bytes (68.06%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/go-go-golf-europe-decomp) shows these.
+<!-- whole:figures -->With the libraries that the program contains: 2,446 of 3,934 functions (62.18%), 944,568 of 1,372,384 bytes (68.83%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/go-go-golf-europe-decomp) shows these.
 
 <!-- linked:figures -->Linked: 69 of 85 files, 534,988 of 688,080 bytes (77.75%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
 
@@ -98,13 +98,13 @@ The map and the first line of figures count the code of `src/`: 688,080 of the 1
 
 | What | Functions | Bytes | |
 |---|---|---|---|
-| Libraries that come with the tools: Sony's, the C library, GCC's | 160 | 52,592 | part of every PS2 game |
-| RenderWare, with the libpng and zlib in it | 1256 | 338,256 | Criterion's library |
+| Libraries that come with the tools: Sony's, the C library, GCC's | 145 | 42,476 | part of every PS2 game |
+| RenderWare, with the libpng and zlib in it | 1255 | 338,108 | Criterion's library |
 | Without a name: the space between functions, and small pieces of the libraries |  | 3,828 |  |
 
 The programs for the vector units, 76,848 bytes, are here: 15 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLES_510.55 vu` compares them with the original, and all are identical. The figures don't count them.
 
-More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: libpng 1.2.0 and zlib 1.1.3; and those parts of Sony's libraries, of the C library (newlib) and of GCC's own functions that are solved in one of these projects and have exactly the same instructions here (`named/shared/`). Of its 1,024 functions 930 match (246,016 bytes), with everything they refer to; 94 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The map doesn't count them; the figures with the libraries do. libpng and zlib are other people's work under their own licences, which stand in `named/libpng/LICENSE` and in their files. newlib and GCC's library are other people's work under their own licences: `named/shared/newlib/COPYING.NEWLIB`, `named/shared/newlib/COPYING.GCC` and the heads of the files.
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: libpng 1.2.0 and zlib 1.1.3; and those parts of Sony's libraries, of the C library (newlib) and of GCC's own functions that are solved in one of these projects and have exactly the same instructions here (`named/shared/`). Of its 1,040 functions 952 match (256,488 bytes), with everything they refer to; 88 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The map doesn't count them; the figures with the libraries do. libpng and zlib are other people's work under their own licences, which stand in `named/libpng/LICENSE` and in their files. newlib and GCC's library are other people's work under their own licences: `named/shared/newlib/COPYING.NEWLIB`, `named/shared/newlib/COPYING.GCC` and the heads of the files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
