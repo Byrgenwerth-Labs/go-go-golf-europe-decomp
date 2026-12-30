@@ -328,19 +328,8 @@ address,size,name,file,what
 0x001B2FE8,592,rpTriStripJoin,,RenderWare
 0x001B3238,1456,rpTriStripMeshGenerate,,RenderWare
 0x001B37E8,1448,rpTriStripMeshGenerateExhaustive,,RenderWare
-0x001B3D90,20,_rpSectorOpen,,RenderWare
-0x001B3DA8,20,_rpSectorClose,,RenderWare
 0x001B3DC0,332,rpWorldSectorInstancePolygon,,RenderWare
 0x001B3F10,16,RpWorldSectorGetState,,RenderWare
-0x001B3F20,16,RpWorldSectorGetNumPolygons,,RenderWare
-0x001B3F30,16,RpWorldSectorGetNumVertices,,RenderWare
-0x001B3F40,40,RpWorldSectorRender,,RenderWare
-0x001B3F68,68,RpWorldSectorForAllMeshes,,RenderWare
-0x001B3FB0,16,RpWorldSectorGetBBox,,RenderWare
-0x001B3FC0,68,RpWorldSectorRegisterPlugin,,RenderWare
-0x001B4008,56,RpWorldSectorRegisterPluginStream,,RenderWare
-0x001B4040,36,RpWorldSectorGetPluginOffset,,RenderWare
-0x001B4068,16,RpWorldSectorValidatePlugins,,RenderWare
 0x001B4078,296,_rpWorldSectorRenderAtomics,,RenderWare
 0x001B41A0,408,rpWorldUnlock,,RenderWare
 0x001B4338,292,_rpSectorDeinstanceAll,,RenderWare
@@ -673,11 +662,6 @@ address,size,name,file,what
 0x001F8148,20,RwEngineGetMetrics,,RenderWare
 0x001F8160,240,_rwDeviceSystemRequest,,RenderWare
 0x001F8250,8,rwGetNumEngineInstances,,RenderWare
-0x001F8258,60,_rwerror,,RenderWare
-0x001F8298,48,_rwErrorOpen,,RenderWare
-0x001F82C8,20,_rwErrorClose,,RenderWare
-0x001F82E0,60,RwErrorGet,,RenderWare
-0x001F8320,96,RwErrorSet,,RenderWare
 0x001F8380,340,rwFrameCloneRecurse,,RenderWare
 0x001F84D8,232,RwFrameCloneHierarchy,,RenderWare
 0x001F85C0,224,RwFrameCreate,,RenderWare
@@ -710,10 +694,6 @@ address,size,name,file,what
 0x001F9258,116,_rwFrameOpen,,RenderWare
 0x001F92D0,96,rwSetHierarchyRoot,,RenderWare
 0x001F9330,76,rwFrameDestroyRecurse,,RenderWare
-0x001F9380,136,_rwFileSystemOpen,,RenderWare
-0x001F9408,8,_rwFileSystemClose,,RenderWare
-0x001F9410,12,RwOsGetFileInterface,,RenderWare
-0x001F9420,88,rwfexist,,RenderWare
 0x001F9478,284,_rwImageOpen,,RenderWare
 0x001F9598,296,_rwImageClose,,RenderWare
 0x001F96C0,300,RwImageAllocatePixels,,RenderWare
@@ -768,20 +748,6 @@ address,size,name,file,what
 0x001FD078,484,BMPwriterow,,RenderWare
 0x001FD260,264,BMPEncode,,RenderWare
 0x001FD368,112,RwImageWriteBMP,,RenderWare
-0x001FD3D8,12,RwIm2DGetNearScreenZ,,RenderWare
-0x001FD3E8,12,RwIm2DGetFarScreenZ,,RenderWare
-0x001FD3F8,36,RwRenderStateGet,,RenderWare
-0x001FD420,88,RwRenderStateSet,,RenderWare
-0x001FD478,36,RwIm2DRenderLine,,RenderWare
-0x001FD4A0,36,RwIm2DRenderTriangle,,RenderWare
-0x001FD4C8,36,RwIm2DRenderPrimitive,,RenderWare
-0x001FD4F0,36,RwIm2DRenderIndexedPrimitive,,RenderWare
-0x001FD518,276,RwRGBAGetRasterPixel,,RenderWare
-0x001FD630,192,RwRasterRead,,RenderWare
-0x001FD6F0,212,RwRasterReadMaskedRaster,,RenderWare
-0x001FD7C8,100,RwImageSetFromRaster,,RenderWare
-0x001FD830,100,RwRasterSetFromImage,,RenderWare
-0x001FD898,160,RwImageFindRasterFormat,,RenderWare
 0x001FD938,260,rwSListGetNewEntry,,RenderWare
 0x001FDA40,236,rwSListCreate,,RenderWare
 0x001FDB30,104,rwSListDestroy,,RenderWare
@@ -877,11 +843,6 @@ address,size,name,file,what
 0x00201B78,316,RwStreamSkip,,RenderWare
 0x00201CB8,100,_rwStreamModuleOpen,,RenderWare
 0x00201D20,84,_rwStreamModuleClose,,RenderWare
-0x00201D78,336,rwFrameSyncDirty,,RenderWare
-0x00201EC8,216,_rwFrameSyncHierarchyLTM,,RenderWare
-0x00201FA0,48,_rwSyncObject,,RenderWare
-0x00201FD0,144,_rwFrameSyncHierarchyRecurse,,RenderWare
-0x00202060,124,_rwFrameSyncHierarchyLTMRecurse,,RenderWare
 0x002020E0,272,_rwTextureOpen,,RenderWare
 0x002021F0,284,_rwTextureClose,,RenderWare
 0x00202310,172,RwTexDictionaryCreate,,RenderWare
@@ -926,14 +887,6 @@ address,size,name,file,what
 0x002035F8,300,rwPluginRegistryWriteDataChunks,,RenderWare
 0x00203728,160,rwPluginRegistrySkipDataChunks,,RenderWare
 0x002037C8,116,rwPluginRegistryGetSize,,RenderWare
-0x00203840,44,rwDestroyEntry,,RenderWare
-0x00203870,48,_rwPluginRegistryOpen,,RenderWare
-0x002038A0,60,_rwPluginRegistryClose,,RenderWare
-0x002038E0,412,rwPluginRegistryAddPlugin,,RenderWare
-0x00203A80,48,rwPluginRegistryGetPluginOffset,,RenderWare
-0x00203AB0,152,rwPluginRegistryInitObject,,RenderWare
-0x00203B48,96,rwPluginRegistryDeInitObject,,RenderWare
-0x00203BA8,112,rwPluginRegistryCopyObject,,RenderWare
 0x00203C18,8,_rwPluginDefaultConstructor,,RenderWare
 0x00203C20,8,_rwPluginDefaultDestructor,,RenderWare
 0x00203C28,8,_rwPluginDefaultCopy,,RenderWare
@@ -955,8 +908,6 @@ address,size,name,file,what
 0x002044D8,56,rwVectorSetMultFn,,RenderWare
 0x00204510,184,_rwVectorMultPoint,,RenderWare
 0x002045C8,160,_rwVectorMultVector,,RenderWare
-0x00204668,240,_rwStringOpen,,RenderWare
-0x00204758,8,_rwStringClose,,RenderWare
 0x00204760,112,_rwStrICmp,,RenderWare
 0x002047D0,68,_rwStrUpr,,RenderWare
 0x00204818,68,_rwStrLwr,,RenderWare
@@ -1045,9 +996,6 @@ address,size,name,file,what
 0x0020B850,8,_sweReadTimer,,RenderWare
 0x0020B858,140,_sweAppendPktToDispatchList,,RenderWare
 0x0020B8E8,184,sweFlushPURef,,RenderWare
-0x0020B9A0,156,matrixASMMult,,RenderWare
-0x0020BA40,140,vectorASMMultPoint,,RenderWare
-0x0020BAD0,132,vectorASMMultVector,,RenderWare
 0x0020BB58,580,buildPktForUpLoadAlignedContiguousRectangle,,RenderWare
 0x0020BDA0,384,dispatchUpLoadAlignedContiguousRectangle,,RenderWare
 0x0020BF20,680,upLoadAlignedRectangle,,RenderWare
@@ -1174,10 +1122,6 @@ address,size,name,file,what
 0x0021D430,384,rwMipmapRasterSetFromImage4444,,RenderWare
 0x0021D5B0,388,rwMipmapRasterSetFromImage1555,,RenderWare
 0x0021D738,372,rwMipmapRasterSetFromImage565,,RenderWare
-0x0021D8B0,68,_rwpathisabsolute,,RenderWare
-0x0021D8F8,140,_rwgetcurrenttime,,RenderWare
-0x0021D988,20,_rwColorOpen,,RenderWare
-0x0021D9A0,20,_rwColorClose,,RenderWare
 0x0021D9B8,928,_rwImageResampleGetSpan,,RenderWare
 0x0021DD58,672,_rwImageResampleGetAvgPixel,,RenderWare
 0x0021DFF8,576,RwImageResample,,RenderWare
@@ -1380,7 +1324,6 @@ address,size,name,file,what
 0x00247E40,336,sceTtyWrite,,"Sony, C library, GCC"
 0x00247F90,208,sceTtyRead,,"Sony, C library, GCC"
 0x00248060,188,sceTtyInit,,"Sony, C library, GCC"
-0x00248B10,640,sceSifInitCmd,,"Sony, C library, GCC"
 0x00248D90,52,sceSifExitCmd,,"Sony, C library, GCC"
 0x00248DC8,24,sceSifSetCmdBuffer,,"Sony, C library, GCC"
 0x00248DE0,24,sceSifSetSysCmdBuffer,,"Sony, C library, GCC"
@@ -1389,11 +1332,9 @@ address,size,name,file,what
 0x00248E50,308,_sceSifSendCmd,,"Sony, C library, GCC"
 0x00248F88,60,sceSifSendCmd,,"Sony, C library, GCC"
 0x00248FC8,60,isceSifSendCmd,,"Sony, C library, GCC"
-0x00249008,296,_sceSifCmdIntrHdlr,,"Sony, C library, GCC"
 0x00249130,176,sceSifWriteBackDCache,,"Sony, C library, GCC"
 0x0024E978,40,sceSifIsAliveIop,,"Sony, C library, GCC"
 0x0024E9D8,272,sceSifRebootIop,,"Sony, C library, GCC"
-0x0024EAE8,72,DIntr,,"Sony, C library, GCC"
 0x0024EB30,24,EIntr,,"Sony, C library, GCC"
 0x0024EE08,8,TerminateLibrary,,"Sony, C library, GCC"
 0x0024EEB8,40,Exit,,"Sony, C library, GCC"
